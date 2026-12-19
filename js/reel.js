@@ -1,154 +1,349 @@
-/* =========================================
-   REEL CONFIG
-========================================= */
+/**
+ * Case Opening Reel Controller (#reel)
+ * - Synchronized tab re-rendering with instant transform/transition reset (P0 fix)
+ * - Smooth CS:GO cubic-bezier spin animation with zero pre-spin freeze
+ * - requestAnimationFrame center-pointer crossing detector for synced tick SFX
+ * - Skip-to-winner support & responsive resize realignment
+ */
 
-const REEL_SIZE = 120;
-const WINNER_INDEX = 100;
-let isSpinning = false;
+import { bindThumbnail, getDisplayGroup, getRarityClass } from './utils.js';
 
-/* =========================================
-   CREATE SONG CARD (GACHA STYLE)
-========================================= */
+const SPIN_DURATION_MS = 4600;
+const REDUCED_MOTION_DURATION_MS = 250;
+const TRACK_LENGTH = 60;
+const WINNER_INDEX = 45;
+const IDLE_CARD_COUNT = 14;
 
-function createSongCard(song) {
-    const card = document.createElement("div");
-    card.className = `song-card rarity-${song.rarity || "blue"}`;
-    card.dataset.id = song.id ?? "";
+export class ReelController {
+    constructor() {
+        this.caseContainer = document.getElementById('caseContainer');
+        this.reelWindow = this.caseContainer?.querySelector('.reel-window') || null;
+        this.reelEl = document.getElementById('reel');
 
-    const thumbnailUrl = typeof getYoutubeThumbnail === "function" 
-        ? getYoutubeThumbnail(song.youtube) 
-        : "";
+        this._isSpinning = false;
+        this._rafId = null;
+        this._finishTimer = null;
+        this._transitionEndHandler = null;
+        this._activeSkipFn = null;
 
-    card.innerHTML = `
-        <div class="card-preview">
-            <img 
-                src="${thumbnailUrl || 'https://placehold.co/320x180/161a22/ffffff?text=No+Cover'}" 
-                alt="${song.title || 'Song'}"
-                loading="lazy"
-                onerror="this.onerror=null; this.src='https://placehold.co/320x180/161a22/ffffff?text=K-POP';"
-            >
-        </div>
-        <div class="card-details">
-            <span class="song-group">${song.group || "K-POP"}</span>
-            <span class="song-title" title="${song.title || 'Unknown Song'}">${song.title || "Unknown Song"}</span>
-            <div class="card-footer">
-                <span class="song-badge">${(song.rarity || "NORMAL").toUpperCase()}</span>
-            </div>
-        </div>
-    `;
+        this._landedIndex = null;
+        this._landedJitterRatio = 0;
 
-    return card;
-}
-
-/* =========================================
-   GENERATE REEL
-========================================= */
-
-function generateReel(winner) {
-    const reel = document.getElementById("reel");
-    if (!reel) {
-        console.error("Không tìm thấy #reel");
-        return;
+        this._onResize = this._handleResize.bind(this);
+        window.addEventListener('resize', this._onResize, { passive: true });
     }
 
-    reel.innerHTML = "";
+    isSpinning() {
+        return this._isSpinning;
+    }
 
-    // 1. Lọc danh sách bài hát nền (filler cards) theo thể loại đang chọn
-    let genrePool = typeof songs !== "undefined" ? songs : [];
-    if (typeof currentMode !== "undefined") {
-        const filtered = genrePool.filter(song => song.genre === currentMode);
-        if (filtered.length > 0) {
-            genrePool = filtered;
+    /**
+     * Build a single `.song-card` DOM node matching Designer's exact markup contract.
+     * @param {object} song
+     * @returns {HTMLDivElement}
+     */
+    _createCardElement(song) {
+        const rarity = String(song?.rarity || 'PURPLE').toUpperCase();
+        const card = document.createElement('div');
+        card.className = `song-card ${getRarityClass(rarity)}`;
+
+        const preview = document.createElement('div');
+        preview.className = 'card-preview';
+
+        const thumbWrap = document.createElement('div');
+        thumbWrap.className = 'thumb-wrap is-loading';
+
+        const img = document.createElement('img');
+        img.alt = `${song?.title || 'Song'} - ${song?.artist || ''}`.trim();
+        img.decoding = 'async';
+        thumbWrap.appendChild(img);
+        preview.appendChild(thumbWrap);
+        card.appendChild(preview);
+
+        bindThumbnail(img, thumbWrap, song?.youtubeId || '', 'hqdefault');
+
+        const details = document.createElement('div');
+        details.className = 'card-details';
+
+        const displayGroup = getDisplayGroup(song);
+        if (displayGroup) {
+            const groupEl = document.createElement('div');
+            groupEl.className = 'song-group';
+            groupEl.textContent = displayGroup;
+            details.appendChild(groupEl);
+        }
+
+        const titleEl = document.createElement('div');
+        titleEl.className = 'song-title';
+        titleEl.textContent = song?.title || 'Unknown';
+        details.appendChild(titleEl);
+
+        const footer = document.createElement('div');
+        footer.className = 'card-footer';
+
+        const artistEl = document.createElement('span');
+        artistEl.className = 'song-artist';
+        artistEl.textContent = song?.artist || '';
+
+        const badgeEl = document.createElement('span');
+        badgeEl.className = 'song-badge';
+        badgeEl.textContent = rarity;
+
+        footer.appendChild(artistEl);
+        footer.appendChild(badgeEl);
+        details.appendChild(footer);
+        card.appendChild(details);
+
+        return card;
+    }
+
+    /**
+     * Measure actual rendered outer width of a `.song-card` (width + left/right margins).
+     */
+    _measureCardStep() {
+        const firstCard = this.reelEl?.querySelector('.song-card');
+        if (!firstCard) return 174;
+        const style = window.getComputedStyle(firstCard);
+        const marginLeft = parseFloat(style.marginLeft) || 0;
+        const marginRight = parseFloat(style.marginRight) || 0;
+        return firstCard.offsetWidth + marginLeft + marginRight;
+    }
+
+    /**
+     * Compute translateX offset that aligns card at `index` under the center pointer.
+     */
+    _computeTargetOffset(index, jitterRatio = 0) {
+        if (!this.reelWindow || !this.reelEl) return 0;
+        const cards = this.reelEl.children;
+        const targetCard = cards[index];
+        const windowCenter = this.reelWindow.clientWidth / 2;
+
+        if (targetCard) {
+            const cardCenter = targetCard.offsetLeft + targetCard.offsetWidth / 2;
+            const jitterPx = jitterRatio * targetCard.offsetWidth;
+            return Math.max(0, cardCenter - windowCenter + jitterPx);
+        }
+
+        const step = this._measureCardStep();
+        return Math.max(0, index * step + step / 2 - windowCenter);
+    }
+
+    /**
+     * Cancel any in-flight spin timers, rAF loops, or transition listeners.
+     */
+    cancel() {
+        if (this._rafId !== null) {
+            cancelAnimationFrame(this._rafId);
+            this._rafId = null;
+        }
+        if (this._finishTimer !== null) {
+            clearTimeout(this._finishTimer);
+            this._finishTimer = null;
+        }
+        if (this._transitionEndHandler && this.reelEl) {
+            this.reelEl.removeEventListener('transitionend', this._transitionEndHandler);
+            this._transitionEndHandler = null;
+        }
+        this._activeSkipFn = null;
+        this._isSpinning = false;
+        this.caseContainer?.classList.remove('is-spinning');
+    }
+
+    /**
+     * Immediately jump the active spin to its winner card and fire onComplete.
+     */
+    skip() {
+        if (typeof this._activeSkipFn === 'function') {
+            this._activeSkipFn();
         }
     }
 
-    // 2. Rải thẻ bài lên băng chuyền
-    for (let i = 0; i < REEL_SIZE; i++) {
-        let song;
+    /**
+     * Synchronously reset and render idle showcase cards for the selected case.
+     * Fixes P0 stale `#reel` state when switching tabs.
+     *
+     * @param {Array<object>} songs
+     */
+    renderIdleReel(songs) {
+        if (!this.reelEl) return;
 
-        if (i === WINNER_INDEX) {
-            song = winner;
-        } else {
-            song = genrePool[Math.floor(Math.random() * genrePool.length)];
+        this.cancel();
+        this._landedIndex = null;
+        this._landedJitterRatio = 0;
+
+        this.reelEl.style.transition = 'none';
+        this.reelEl.style.transform = 'translateX(0px)';
+        this.reelEl.innerHTML = '';
+
+        if (!Array.isArray(songs) || songs.length === 0) {
+            return;
         }
 
-        const card = createSongCard(song);
-        reel.appendChild(card);
-    }
-}
+        // Build a diverse preview strip from the current case's songs
+        const pool = [...songs];
+        const frag = document.createDocumentFragment();
+        const count = Math.max(IDLE_CARD_COUNT, Math.min(18, pool.length));
 
-/* =========================================
-   SPIN REEL (THÊM 1S CHUẨN BỊ & 7S QUAY)
-========================================= */
+        for (let i = 0; i < count; i += 1) {
+            const song = pool[i % pool.length];
+            frag.appendChild(this._createCardElement(song));
+        }
 
-function spinReel(winner) {
-    if (isSpinning) return;
-
-    if (!winner) {
-        console.error("Winner không tồn tại");
-        return;
+        this.reelEl.appendChild(frag);
+        // Force layout reflow so transform reset is committed cleanly before next spin
+        void this.reelEl.offsetWidth;
     }
 
-    isSpinning = true;
-    const reel = document.getElementById("reel");
+    /**
+     * Spin the reel smoothly to land on `winnerSong`.
+     *
+     * @param {Array<object>} songs
+     * @param {object} winnerSong
+     * @param {{ onTick?: () => void, onComplete?: () => void }} [callbacks={}]
+     */
+    spinToWinner(songs, winnerSong, { onTick, onComplete } = {}) {
+        if (!this.reelEl || !this.reelWindow || !winnerSong || !Array.isArray(songs) || songs.length === 0) {
+            onComplete?.();
+            return;
+        }
 
-    if (!reel) {
-        console.error("Không tìm thấy #reel");
-        isSpinning = false;
-        return;
-    }
+        this.cancel();
+        this._isSpinning = true;
+        this._landedIndex = null;
+        this.caseContainer?.classList.add('is-spinning');
 
-    // 1. Reset vị trí ban đầu
-    reel.style.transition = "none";
-    reel.style.transform = "translateX(0px)";
+        // Reset track immediately
+        this.reelEl.style.transition = 'none';
+        this.reelEl.style.transform = 'translateX(0px)';
+        this.reelEl.innerHTML = '';
 
-    // 2. Tạo danh sách thẻ cho lượt quay mới
-    generateReel(winner);
+        const frag = document.createDocumentFragment();
+        for (let i = 0; i < TRACK_LENGTH; i += 1) {
+            const cardSong = i === WINNER_INDEX
+                ? winnerSong
+                : songs[Math.floor(Math.random() * songs.length)];
+            frag.appendChild(this._createCardElement(cardSong));
+        }
+        this.reelEl.appendChild(frag);
 
-    requestAnimationFrame(() => {
+        // Commit initial layout before computing geometry & launching transition
+        void this.reelEl.offsetWidth;
+
+        // Subtle organic jitter within ±22% of winner card width (always clearly inside winner)
+        const jitterRatio = (Math.random() * 0.44) - 0.22;
+        const targetOffset = this._computeTargetOffset(WINNER_INDEX, jitterRatio);
+        const cardStep = this._measureCardStep();
+        const windowCenter = this.reelWindow.clientWidth / 2;
+
+        const prefersReducedMotion =
+            typeof window.matchMedia === 'function' &&
+            window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        const durationMs = prefersReducedMotion ? REDUCED_MOTION_DURATION_MS : SPIN_DURATION_MS;
+
+        let finished = false;
+        let lastCardIndex = -1;
+
+        const finalize = (wasSkipped = false) => {
+            if (finished) return;
+            finished = true;
+
+            if (this._rafId !== null) {
+                cancelAnimationFrame(this._rafId);
+                this._rafId = null;
+            }
+            if (this._finishTimer !== null) {
+                clearTimeout(this._finishTimer);
+                this._finishTimer = null;
+            }
+            if (this._transitionEndHandler && this.reelEl) {
+                this.reelEl.removeEventListener('transitionend', this._transitionEndHandler);
+                this._transitionEndHandler = null;
+            }
+
+            if (wasSkipped && this.reelEl) {
+                this.reelEl.style.transition = 'none';
+                this.reelEl.style.transform = `translateX(-${targetOffset}px)`;
+                void this.reelEl.offsetWidth;
+            }
+
+            this._isSpinning = false;
+            this._activeSkipFn = null;
+            this._landedIndex = WINNER_INDEX;
+            this._landedJitterRatio = jitterRatio;
+            this.caseContainer?.classList.remove('is-spinning');
+
+            const winnerCard = this.reelEl?.children[WINNER_INDEX];
+            if (winnerCard) {
+                winnerCard.classList.add('is-winner');
+            }
+
+            onComplete?.();
+        };
+
+        this._activeSkipFn = () => finalize(true);
+
+        // Track card crossings under center pointer via rAF
+        const trackTicks = () => {
+            if (finished || !this.reelEl) return;
+            try {
+                const transformStr = window.getComputedStyle(this.reelEl).transform;
+                let tx = 0;
+                if (transformStr && transformStr !== 'none') {
+                    if (typeof DOMMatrixReadOnly === 'function') {
+                        tx = new DOMMatrixReadOnly(transformStr).m41;
+                    } else {
+                        const match = transformStr.match(/matrix\(([^)]+)\)/);
+                        if (match) {
+                            const parts = match[1].split(',');
+                            tx = parseFloat(parts[4]) || 0;
+                        }
+                    }
+                }
+
+                const pointerPosInReel = Math.abs(tx) + windowCenter;
+                const currentIdx = Math.floor(pointerPosInReel / Math.max(1, cardStep));
+                if (currentIdx !== lastCardIndex && currentIdx >= 0) {
+                    if (lastCardIndex !== -1) {
+                        onTick?.();
+                    }
+                    lastCardIndex = currentIdx;
+                }
+            } catch {
+                // Non-fatal
+            }
+
+            if (!finished) {
+                this._rafId = requestAnimationFrame(trackTicks);
+            }
+        };
+
+        this._transitionEndHandler = (e) => {
+            if (e.target === this.reelEl && e.propertyName === 'transform') {
+                finalize(false);
+            }
+        };
+        this.reelEl.addEventListener('transitionend', this._transitionEndHandler);
+
+        // Launch spin animation on next paint frame (zero dead freeze!)
         requestAnimationFrame(() => {
-            const firstCard = reel.querySelector(".song-card");
-            if (!firstCard) {
-                isSpinning = false;
-                return;
-            }
-
-            // Tính toán khoảng cách chính xác theo card thực tế
-            const cardWidth = firstCard.offsetWidth;
-            const computedStyle = window.getComputedStyle(firstCard);
-            const cardMargin = parseFloat(computedStyle.marginLeft) + parseFloat(computedStyle.marginRight);
-            const itemWidth = cardWidth + cardMargin;
-
-            const reelWindow = document.querySelector(".reel-window");
-            const windowWidth = reelWindow ? reelWindow.offsetWidth : 960;
-            const center = windowWidth / 2;
-
-            const winnerPosition = WINNER_INDEX * itemWidth;
-            const finalPosition = -(winnerPosition - center + cardWidth / 2 + parseFloat(computedStyle.marginLeft));
-
-            // PHÁT ÂM THANH NGAY LẬP TỨC KHI BẤM
-            if (typeof playOpenSound === "function") {
-                playOpenSound();
-            }
-
-            // ĐỢI ĐÚNG 2 GIÂY (2000ms) SAU ĐÓ VÒNG QUAY MỚI BẮT ĐẦU CHẠY (Thời gian quay giữ nguyên 7 giây)
-            setTimeout(() => {
-                reel.style.transition = "transform 6s cubic-bezier(0.08, 0.6, 0.1, 1)";
-                reel.style.transform = `translateX(${finalPosition}px)`;
-            }, 2000);
-
-            // TỔNG THỜI GIAN CHỜ MỞ POP-UP: 2000ms (đợi) + 7000ms (quay) + 200ms (dừng ổn định) = 9200ms
-            setTimeout(() => {
-                isSpinning = false;
-
-                if (typeof playResultSound === "function") {
-                    playResultSound(winner.rarity);
-                }
-
-                if (typeof showResult === "function") {
-                    showResult(winner);
-                }
-            }, 8200);
+            if (finished || !this.reelEl) return;
+            this.reelEl.style.transition = `transform ${durationMs}ms cubic-bezier(0.08, 0.84, 0.14, 1)`;
+            this.reelEl.style.transform = `translateX(-${targetOffset}px)`;
+            this._rafId = requestAnimationFrame(trackTicks);
         });
-    });
+
+        // Fallback safety timer in case tab was backgrounded and transitionend didn't fire
+        this._finishTimer = setTimeout(() => {
+            finalize(false);
+        }, durationMs + 220);
+    }
+
+    _handleResize() {
+        if (this._isSpinning || this._landedIndex === null || !this.reelEl) return;
+        const offset = this._computeTargetOffset(this._landedIndex, this._landedJitterRatio);
+        this.reelEl.style.transition = 'none';
+        this.reelEl.style.transform = `translateX(-${offset}px)`;
+    }
 }
+
+export default ReelController;

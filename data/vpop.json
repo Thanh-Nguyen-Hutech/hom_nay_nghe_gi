@@ -1,0 +1,502 @@
+[
+  {
+    "id": "vpop-001",
+    "legacyId": 101,
+    "title": "Waiting For You",
+    "artist": "MONO",
+    "group": "",
+    "youtubeId": "okz5RIZRT0U",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-002",
+    "legacyId": 102,
+    "title": "Anh Nhà Ở Đâu Thế",
+    "artist": "AMEE",
+    "group": "",
+    "youtubeId": "iE52-XXnQqs",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-003",
+    "legacyId": 103,
+    "title": "Nơi Này Có Anh",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "FN7ALfpGxiI",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-004",
+    "legacyId": 104,
+    "title": "Hãy Trao Cho Anh",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "knW7-x7Y7RE",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-005",
+    "legacyId": 105,
+    "title": "Lạc Trôi",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "Llw9Q6akRo4",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-006",
+    "legacyId": 106,
+    "title": "Chúng Ta Không Thuộc Về Nhau",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "qGRU3sRbaYw",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-007",
+    "legacyId": 107,
+    "title": "Muộn Rồi Mà Sao Còn",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "xypzmu5mMPY",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-008",
+    "legacyId": 108,
+    "title": "Có Chắc Yêu Là Đây",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "6t-MjBazs3o",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-009",
+    "legacyId": 109,
+    "title": "Đừng Làm Trái Tim Anh Đau",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "abPmZCZZrFA",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-010",
+    "legacyId": 110,
+    "title": "Buông Đôi Tay Nhau Ra",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "LCyo565N_5w",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-011",
+    "legacyId": 111,
+    "title": "Chạy Ngay Đi",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "32sYGCOYJUM",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-012",
+    "legacyId": 112,
+    "title": "Em Của Ngày Hôm Qua",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "Vt4kAu-ziRY",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-013",
+    "legacyId": 113,
+    "title": "Chúng Ta Của Hiện Tại",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "psZ1g9fMfeo",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-014",
+    "legacyId": 114,
+    "title": "Chúng Ta Của Tương Lai",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "zoEtcR5EW08",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-015",
+    "legacyId": 115,
+    "title": "Chắc Ai Đó Sẽ Về",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "PdbsnGuduvo",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-016",
+    "legacyId": 116,
+    "title": "Nắng Ấm Xa Dần",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "488ceQWoGGw",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-017",
+    "legacyId": 117,
+    "title": "Âm Thầm Bên Em",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "30KI5SuECuc",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-018",
+    "legacyId": 118,
+    "title": "Ấn Nút Nhớ… Thả Giấc Mơ",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "2jeqQ6Py-o8",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-019",
+    "legacyId": 119,
+    "title": "Sau Tất Cả",
+    "artist": "ERIK",
+    "group": "",
+    "youtubeId": "wHF3Jv6Gk2o",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-020",
+    "legacyId": 120,
+    "title": "Em Không Sai, Chúng Ta Sai",
+    "artist": "ERIK",
+    "group": "",
+    "youtubeId": "iwGuiSnr2Qc",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-021",
+    "legacyId": 121,
+    "title": "Bốn Chữ Lắm",
+    "artist": "Trúc Nhân",
+    "group": "",
+    "youtubeId": "i724lraI93s",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-022",
+    "legacyId": 122,
+    "title": "Sáng Mắt Chưa?",
+    "artist": "Trúc Nhân",
+    "group": "",
+    "youtubeId": "rDhx4ejrPPA",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-023",
+    "legacyId": 123,
+    "title": "AIIII Chuyện Cũ Bán Hông?",
+    "artist": "Trúc Nhân",
+    "group": "",
+    "youtubeId": "vPDVFJO17Ps",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-024",
+    "legacyId": 124,
+    "title": "Thật Bất Ngờ",
+    "artist": "Trúc Nhân",
+    "group": "",
+    "youtubeId": "YUAmi7Q2F0Y",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-025",
+    "legacyId": 125,
+    "title": "Lớn Rồi Còn Khóc Nhè",
+    "artist": "Trúc Nhân",
+    "group": "",
+    "youtubeId": "pFSQh_5QE40",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-026",
+    "legacyId": 126,
+    "title": "Có Không Giữ Mất Đừng Tìm",
+    "artist": "Trúc Nhân",
+    "group": "",
+    "youtubeId": "kdVeYgGtO3Q",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-027",
+    "legacyId": 127,
+    "title": "Người Ta Có Thương Mình Đâu",
+    "artist": "Trúc Nhân",
+    "group": "",
+    "youtubeId": "Ya-btLv0WG0",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-028",
+    "legacyId": 128,
+    "title": "Vạn Sự Như Ý",
+    "artist": "Trúc Nhân",
+    "group": "",
+    "youtubeId": "hjYOanJelUs",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-029",
+    "legacyId": 129,
+    "title": "Vợ Người Ta",
+    "artist": "Phan Mạnh Quỳnh",
+    "group": "",
+    "youtubeId": "WwEISi0Ktu4",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-030",
+    "legacyId": 130,
+    "title": "Hãy Ra Khỏi Người Đó Đi",
+    "artist": "Phan Mạnh Quỳnh",
+    "group": "",
+    "youtubeId": "PXyXzHIZlBo",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-031",
+    "legacyId": 131,
+    "title": "Nhạt",
+    "artist": "Phan Mạnh Quỳnh",
+    "group": "",
+    "youtubeId": "M8U7PR6fQNA",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-032",
+    "legacyId": 132,
+    "title": "Có Chàng Trai Viết Lên Cây",
+    "artist": "Phan Mạnh Quỳnh",
+    "group": "",
+    "youtubeId": "EUEUZDV-in0",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-033",
+    "legacyId": 133,
+    "title": "Sau Lời Từ Khước",
+    "artist": "Phan Mạnh Quỳnh",
+    "group": "",
+    "youtubeId": "mzqvF_rIOx8",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-034",
+    "legacyId": 134,
+    "title": "Khi Người Mình Yêu Khóc",
+    "artist": "Phan Mạnh Quỳnh",
+    "group": "",
+    "youtubeId": "0zMI3X9_hb0",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-035",
+    "legacyId": 135,
+    "title": "Đàn Ông Không Nói",
+    "artist": "Phan Mạnh Quỳnh",
+    "group": "",
+    "youtubeId": "uxCok1PhHr8",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-036",
+    "legacyId": 136,
+    "title": "Tri Kỷ",
+    "artist": "Phan Mạnh Quỳnh",
+    "group": "",
+    "youtubeId": "7K3tW1tWIro",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-037",
+    "legacyId": 137,
+    "title": "Bùa Yêu",
+    "artist": "Bích Phương",
+    "group": "",
+    "youtubeId": "FkOt19CUC30",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-038",
+    "legacyId": 138,
+    "title": "Bao Giờ Lấy Chồng",
+    "artist": "Bích Phương",
+    "group": "",
+    "youtubeId": "Hzbr4jMxvBk",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-039",
+    "legacyId": 139,
+    "title": "Tình Yêu Màu Nắng",
+    "artist": "Đoàn Thúy Trang ft. BigDaddy",
+    "group": "",
+    "youtubeId": "D-6JDufCJ1Y",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-040",
+    "legacyId": 140,
+    "title": "Em Gì Ơi",
+    "artist": "K-ICM & Jack",
+    "group": "",
+    "youtubeId": "cBClD7jylos",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-041",
+    "legacyId": 141,
+    "title": "Bạc Phận",
+    "artist": "K-ICM & Jack",
+    "group": "",
+    "youtubeId": "WX7dUj14Z00",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-042",
+    "legacyId": 142,
+    "title": "Sóng Gió",
+    "artist": "K-ICM & Jack",
+    "group": "",
+    "youtubeId": "j8U06veqxdU",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-043",
+    "legacyId": 143,
+    "title": "Buồn Của Anh",
+    "artist": "K-ICM & ĐạtG",
+    "group": "",
+    "youtubeId": "1-Zee9ZJH7o",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-044",
+    "legacyId": 144,
+    "title": "Thanh Xuân",
+    "artist": "Da LAB",
+    "group": "",
+    "youtubeId": "GgQFO8dL5XQ",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-045",
+    "legacyId": 145,
+    "title": "Gác Lại Âu Lo",
+    "artist": "Da LAB ft. Miu Lê",
+    "group": "",
+    "youtubeId": "ECxVfrwwTp0",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-046",
+    "legacyId": 146,
+    "title": "N-SAO?",
+    "artist": "Suboi",
+    "group": "",
+    "youtubeId": "ulECLsjJCKE",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-047",
+    "legacyId": 147,
+    "title": "Yêu 5",
+    "artist": "Rhymastic",
+    "group": "",
+    "youtubeId": "fRAr0pj0gGE",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-048",
+    "legacyId": 148,
+    "title": "Mượn Rượu Tỏ Tình",
+    "artist": "BigDaddy & Emily",
+    "group": "",
+    "youtubeId": "aGUQsb31TEw",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-049",
+    "legacyId": 149,
+    "title": "Người Im Lặng Gặp Người Hay Nói",
+    "artist": "HIEUTHUHAI",
+    "group": "",
+    "youtubeId": "8sVtL0o-v7U",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-050",
+    "legacyId": 150,
+    "title": "Túy Âm",
+    "artist": "Xesi, Masew, Nhatnguyen",
+    "group": "",
+    "youtubeId": "VIDzyOAmbeo",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  }
+]

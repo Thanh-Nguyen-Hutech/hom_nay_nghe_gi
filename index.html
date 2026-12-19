@@ -4,11 +4,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MIXXTOPIA</title>
+    <title>Hôm Nay Nghe Gì?</title>
+    <meta name="description" content="Mở hòm nhạc gacha phong cách CS:GO để khám phá ngẫu nhiên K-Pop, V-Pop, Viet-Rap, US-UK, Chill & Focus mỗi ngày. Hỗ trợ quay x5, bảo hiểm GOLD, bộ sưu tập và tạo hòm nhạc tự chọn.">
+    <meta name="theme-color" content="#090b10">
 
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <!-- Open Graph / Social Meta -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="vi_VN">
+    <meta property="og:site_name" content="Hôm Nay Nghe Gì?">
+    <meta property="og:url" content="https://thanh-nguyen-hutech.github.io/hom_nay_nghe_gi/">
+    <meta property="og:title" content="Hôm Nay Nghe Gì? — Case Opening Nhạc Đa Thể Loại">
+    <meta property="og:description" content="Không biết hôm nay nghe gì? Mở hòm gacha 298+ bản hit K-Pop, V-Pop, Viet-Rap, US-UK, Chill & Focus hoặc tự tạo hòm nhạc chia sẻ cùng bạn bè!">
+    <meta property="og:image" content="assets/og-cover.svg">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Hôm Nay Nghe Gì? — Case Opening Nhạc Đa Thể Loại">
+    <meta name="twitter:description" content="Mở hòm nhạc ngẫu nhiên K-Pop, V-Pop, Viet-Rap, US-UK, Chill & Focus với hệ thống Pity GOLD, Quay x5 và Hòm Tự Tạo.">
+    <meta name="twitter:image" content="assets/og-cover.svg">
+
+    <!-- Stylesheets -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/reel.css">
     <link rel="stylesheet" href="css/animation.css">
+    <link rel="stylesheet" href="css/modals.css">
 </head>
 
 <body>
@@ -18,88 +40,433 @@
     ========================== -->
     <header class="app-header">
         <div class="header-container">
-            <div class="logo">
-                <h1>HÔM NAY NGHE GÌ :3</h1>
-                <p>ĐẠO HỮU XIN DỪNG BƯỚC</p>
-            </div>
-            
-            <nav class="header-nav">
-                <a href="#" class="github-link" target="_blank">
+            <a class="brand" href="./" aria-label="Hôm Nay Nghe Gì? - Trang chủ">
+                <img class="brand-icon" src="assets/favicon.svg" alt="" width="38" height="38">
+                <div class="brand-text">
+                    <h1 class="brand-title">HÔM NAY NGHE GÌ?</h1>
+                    <p class="brand-subtitle">CASE OPENING NHẠC ĐA THỂ LOẠI</p>
+                </div>
+            </a>
+
+            <nav class="header-actions" aria-label="Thanh công cụ">
+                <span id="streakBadge" class="header-pill streak-badge" title="Chuỗi ngày mở hòm liên tiếp">
+                    🔥 0 ngày
+                </span>
+                <button id="openCollectionBtn" class="header-btn" type="button">
+                    🏆 Bộ sưu tập (0/298)
+                </button>
+                <button id="openCustomCaseBtn" class="header-btn" type="button">
+                    ✨ Tạo Hòm
+                </button>
+                <button id="soundToggleBtn" class="header-btn icon-btn" type="button" aria-label="Bật hoặc tắt âm thanh" aria-pressed="true" title="Âm thanh: Bật">
+                    🔊
+                </button>
+                <a id="githubLink" class="github-link" href="https://github.com/thanh-nguyen-hutech/hom_nay_nghe_gi" target="_blank" rel="noopener noreferrer">
                     ⭐ Star on GitHub
                 </a>
             </nav>
         </div>
     </header>
 
-
     <!-- =========================
-         MODE SELECTOR (THỂ LOẠI NHẠC)
+         MODE SELECTOR (CASE TABS)
     ========================== -->
-    <section class="mode-section">
-        <button class="mode-btn active" data-mode="kpop">K-POP</button>
-        <button class="mode-btn" data-mode="vpop">V-POP</button>
-        <button class="mode-btn" data-mode="rapviet">VIET-RAP</button>
-        <button class="mode-btn" data-mode="usuk">US-UK</button>
+    <section class="mode-section" aria-label="Chọn hòm thể loại nhạc">
+        <div class="mode-tabs" role="tablist">
+            <button class="mode-btn active" type="button" role="tab" aria-selected="true" data-mode="kpop">💖 K-POP</button>
+            <button class="mode-btn" type="button" role="tab" aria-selected="false" data-mode="vpop">🌟 V-POP</button>
+            <button class="mode-btn" type="button" role="tab" aria-selected="false" data-mode="vietrap">🔥 VIET-RAP</button>
+            <button class="mode-btn" type="button" role="tab" aria-selected="false" data-mode="usuk">🎧 US-UK</button>
+            <button class="mode-btn" type="button" role="tab" aria-selected="false" data-mode="chill">🌙 CHILL</button>
+            <button class="mode-btn" type="button" role="tab" aria-selected="false" data-mode="focus">🎧 FOCUS</button>
+            <button class="mode-btn" type="button" role="tab" aria-selected="false" data-mode="custom">✨ CUSTOM</button>
+        </div>
     </section>
 
-
-    <!-- =========================
-         CASE / REEL
-    ========================== -->
     <main>
-        <section class="case-container">
-            <div class="pointer"></div>
+        <!-- =========================
+             CASE OPENING REEL
+        ========================== -->
+        <section id="caseContainer" class="case-container" aria-label="Vòng quay mở hòm nhạc">
+            <div class="pointer" aria-hidden="true"></div>
             <div class="reel-window">
                 <div id="reel" class="reel">
-                    <!-- JS generate -->
+                    <!-- JS rendered -->
                 </div>
             </div>
         </section>
 
+        <!-- =========================
+             SPIN CONTROL DECK
+        ========================== -->
+        <section class="spin-deck" aria-label="Điều khiển quay nhạc">
+            <div class="spin-actions">
+                <button id="spinOneBtn" class="spin-btn spin-btn-primary" type="button">
+                    🎲 QUAY x1
+                </button>
+                <button id="spinFiveBtn" class="spin-btn spin-btn-secondary" type="button">
+                    ⚡ QUAY x5
+                </button>
+                <button id="skipSpinBtn" class="spin-btn spin-btn-skip hidden" type="button">
+                    ⏭ Bỏ qua
+                </button>
+            </div>
+
+            <div class="deck-status-bar">
+                <div id="pityBar" class="pity-meter">
+                    <div class="pity-header">
+                        <span id="pityText">⭐ Bảo hiểm GOLD: 0/10</span>
+                    </div>
+                    <div class="pity-track" role="progressbar" aria-label="Tiến độ bảo hiểm GOLD" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
+                        <div id="pityFill" class="pity-fill"></div>
+                    </div>
+                </div>
+
+                <div class="nodup-control">
+                    <label class="toggle-switch" for="noDupToggle">
+                        <input id="noDupToggle" type="checkbox">
+                        <span class="toggle-slider" aria-hidden="true"></span>
+                        <span>Không trùng</span>
+                    </label>
+                    <span id="noDupStatus" class="nodup-status hidden">Còn 0/0</span>
+                    <button id="resetNoDupBtn" class="btn-micro hidden" type="button" title="Làm mới danh sách đã quay">
+                        ↺ Reset
+                    </button>
+                </div>
+            </div>
+        </section>
 
         <!-- =========================
-             RANDOM BUTTON
+             INVENTORY SECTION
         ========================== -->
-        <div class="random-section">
-            <button id="randomBtn" class="random-btn">
-                🎲 ÚM BA LA XÌ BÙM
-            </button>
-        </div>
+        <section class="inventory-section" aria-label="Danh sách bài hát trong hòm">
+            <div class="inventory-header">
+                <div class="inventory-title-group">
+                    <h2 id="inventoryHeading" class="section-title">Vật phẩm trong hòm</h2>
+                    <span id="inventoryCount" class="inventory-count">0 bài hát</span>
+                </div>
+                <button id="toggleInventoryBtn" class="inventory-toggle-btn" type="button" aria-expanded="true" aria-controls="inventoryBody">
+                    <span id="toggleInventoryLabel">Thu gọn</span>
+                    <span class="toggle-chevron" aria-hidden="true">▾</span>
+                </button>
+            </div>
 
+            <div id="inventoryBody" class="inventory-body">
+                <div class="inventory-toolbar">
+                    <div class="search-box">
+                        <span class="search-icon" aria-hidden="true">🔍</span>
+                        <input id="inventorySearch" class="search-input" type="search" placeholder="Tìm bài hát, nghệ sĩ, nhóm..." autocomplete="off" aria-label="Tìm kiếm bài hát trong hòm">
+                        <button id="clearSearchBtn" class="search-clear-btn hidden" type="button" aria-label="Xóa từ khóa tìm kiếm">&times;</button>
+                    </div>
 
-        <!-- =========================
-             INVENTORY (SHOW ALL THẺ TRONG HÒM)
-        ========================== -->
-        <section class="inventory-section">
-            <h2 class="section-title">Vật phẩm trong hòm</h2>
-            <div id="inventory" class="inventory-grid">
-                <!-- JS render tất cả bài hát -->
+                    <div class="rarity-filters" role="group" aria-label="Lọc theo độ hiếm">
+                        <button class="rarity-filter-btn active" type="button" data-rarity="ALL" aria-pressed="true">Tất cả</button>
+                        <button class="rarity-filter-btn" type="button" data-rarity="GOLD" aria-pressed="false">GOLD</button>
+                        <button class="rarity-filter-btn" type="button" data-rarity="RED" aria-pressed="false">RED</button>
+                        <button class="rarity-filter-btn" type="button" data-rarity="PINK" aria-pressed="false">PINK</button>
+                        <button class="rarity-filter-btn" type="button" data-rarity="PURPLE" aria-pressed="false">PURPLE</button>
+                    </div>
+                </div>
+
+                <div id="inventoryGridWrap" class="inventory-grid-wrap">
+                    <div id="inventory" class="inventory-grid">
+                        <!-- JS rendered -->
+                    </div>
+                </div>
+
+                <div class="inventory-footer-actions">
+                    <button id="expandAllInventoryBtn" class="expand-all-btn hidden" type="button">
+                        Mở rộng toàn bộ
+                    </button>
+                </div>
             </div>
         </section>
     </main>
 
-
     <!-- =========================
-         RESULT MODAL (POP-UP GACHA)
+         1. RESULT MODAL (#resultModal)
     ========================== -->
-    <div id="resultModal" class="modal-overlay hidden">
+    <div id="resultModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
         <div class="modal-content">
-            <button id="closeModalBtn" class="close-btn" type="button" aria-label="Đóng">&times;</button>
             <div class="modal-header">
-                <span id="modalRarity" class="modal-rarity">RARITY</span>
+                <div class="modal-header-left">
+                    <span id="modalRarity" class="modal-rarity">RARITY</span>
+                    <div class="result-badges">
+                        <span id="badgePity" class="badge-pity hidden">⭐ PITY GOLD</span>
+                        <span id="badgeNew" class="badge-new hidden">✨ MỚI</span>
+                        <span id="badgePreview" class="summary-pill hidden">👁 Xem trước</span>
+                    </div>
+                </div>
+                <button id="closeModalBtn" class="close-btn" type="button" aria-label="Đóng">&times;</button>
             </div>
 
             <div class="modal-body">
-                <img id="modalImage" src="" alt="Result Card">
-                <h1 id="modalTitle">SONG TITLE</h1>
-                <h2 id="modalSubtitle">GROUP NAME</h2>
+                <div class="player-frame">
+                    <iframe id="modalPlayer" title="Trình phát YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                    <img id="modalImage" class="hidden" src="assets/og-cover.svg" alt="Ảnh bìa bài hát">
+                </div>
+
+                <h2 id="modalTitle" class="result-song-title">SONG TITLE</h2>
+                <p id="modalSubtitle" class="result-song-subtitle">ARTIST</p>
+
+                <div class="quick-links">
+                    <a id="modalYoutubeBtn" class="ext-link-btn ext-btn-youtube" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">
+                        ▶ YouTube
+                    </a>
+                    <a id="modalSpotifyBtn" class="ext-link-btn ext-btn-spotify" href="https://open.spotify.com" target="_blank" rel="noopener noreferrer">
+                        🎵 Spotify
+                    </a>
+                    <a id="modalZingBtn" class="ext-link-btn ext-btn-zing" href="https://zingmp3.vn" target="_blank" rel="noopener noreferrer">
+                        🎧 Zing MP3
+                    </a>
+                </div>
+
+                <div class="modal-actions">
+                    <button id="acceptModalBtn" class="accept-btn" type="button">XÁC NHẬN</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================
+         2. SPIN x5 MODAL (#spinFiveModal)
+    ========================== -->
+    <div id="spinFiveModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="spinFiveHeading">
+        <div class="modal-content modal-xl">
+            <div class="modal-header">
+                <div class="modal-header-left">
+                    <h2 id="spinFiveHeading" class="modal-heading">⚡ Kết Quả Quay x5</h2>
+                </div>
+                <button id="closeSpinFiveBtn" class="close-btn" type="button" aria-label="Đóng">&times;</button>
             </div>
 
-            <div class="modal-actions">
-                <a id="modalLinkBtn" href="#" target="_blank" class="link-btn">
-                    ▶ NGHE TRÊN YOUTUBE
-                </a>
-                <button id="acceptModalBtn" class="accept-btn" type="button">XÁC NHẬN</button>
+            <div class="modal-body">
+                <div class="spin5-summary">
+                    <div id="spinFiveBadges" class="spin5-badges"></div>
+                    <span class="form-hint">Nhấn vào bất kỳ thẻ nào để nghe thử ngay</span>
+                </div>
+
+                <div id="spinFiveGrid" class="spin5-grid"></div>
+
+                <div class="spin5-actions">
+                    <a id="openPlaylistBtn" class="btn-primary" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">
+                        ▶ Mở Playlist 5 bài trên YouTube
+                    </a>
+                    <button id="copyPlaylistBtn" class="btn-secondary" type="button">
+                        📋 Sao chép link Playlist
+                    </button>
+                    <button id="spinFiveAgainBtn" class="btn-secondary" type="button">
+                        🎲 Quay x5 tiếp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================
+         3. COLLECTION & HISTORY MODAL (#collectionModal)
+    ========================== -->
+    <div id="collectionModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="collectionHeading">
+        <div class="modal-content modal-lg">
+            <div class="modal-header">
+                <div class="modal-header-left">
+                    <h2 id="collectionHeading" class="modal-heading">🏆 Bộ Sưu Tập &amp; Lịch Sử</h2>
+                </div>
+                <button id="closeCollectionBtn" class="close-btn" type="button" aria-label="Đóng">&times;</button>
+            </div>
+
+            <div class="modal-tabs" role="tablist">
+                <button class="modal-tab-btn active" type="button" role="tab" aria-selected="true" data-tab="stats">📊 Tổng quan</button>
+                <button class="modal-tab-btn" type="button" role="tab" aria-selected="false" data-tab="history">🕒 Lịch sử quay</button>
+                <button class="modal-tab-btn" type="button" role="tab" aria-selected="false" data-tab="backup">💾 Sao lưu &amp; Khôi phục</button>
+            </div>
+
+            <div class="modal-body">
+                <!-- Tab: Stats -->
+                <div id="tabPanelStats" class="modal-tab-panel active" role="tabpanel">
+                    <div class="progress-card">
+                        <div class="progress-card-head">
+                            <span>Tiến độ sưu tập toàn bộ</span>
+                            <span id="collectionProgressText">0 / 298 (0%)</span>
+                        </div>
+                        <div class="progress-track">
+                            <div id="collectionProgressFill" class="progress-fill"></div>
+                        </div>
+                    </div>
+
+                    <div class="stats-grid">
+                        <div class="stat-tile">
+                            <span id="statCurrentStreak" class="stat-value">🔥 0</span>
+                            <span class="stat-label">Streak hiện tại</span>
+                        </div>
+                        <div class="stat-tile">
+                            <span id="statBestStreak" class="stat-value">🏅 0</span>
+                            <span class="stat-label">Streak cao nhất</span>
+                        </div>
+                        <div class="stat-tile">
+                            <span id="statPityCount" class="stat-value">0/10</span>
+                            <span class="stat-label">Bảo hiểm GOLD</span>
+                        </div>
+                        <div class="stat-tile">
+                            <span id="statTotalSpins" class="stat-value">0</span>
+                            <span class="stat-label">Lịch sử đã lưu</span>
+                        </div>
+                    </div>
+
+                    <h3 class="section-subhead">Tiến độ theo từng hòm nhạc</h3>
+                    <div id="caseBreakdownList" class="case-breakdown-list"></div>
+                </div>
+
+                <!-- Tab: History -->
+                <div id="tabPanelHistory" class="modal-tab-panel" role="tabpanel">
+                    <div class="history-header-bar">
+                        <span id="historyCountText" class="form-hint">0 lượt quay gần nhất</span>
+                        <button id="clearHistoryBtn" class="btn-danger" type="button">🗑 Xóa lịch sử</button>
+                    </div>
+                    <div id="historyList" class="history-list"></div>
+                </div>
+
+                <!-- Tab: Backup -->
+                <div id="tabPanelBackup" class="modal-tab-panel" role="tabpanel">
+                    <div class="backup-section">
+                        <div class="backup-card">
+                            <h4>Xuất mã sao lưu (Export)</h4>
+                            <p>Tạo mã sao lưu chứa toàn bộ Bộ sưu tập, Streak, Pity, Lịch sử và Hòm tự tạo để chuyển sang thiết bị khác.</p>
+                            <textarea id="exportCodeInput" class="form-textarea" rows="3" readonly placeholder="Nhấn 'Tạo mã sao lưu' để lấy mã..."></textarea>
+                            <div class="backup-actions">
+                                <button id="generateBackupBtn" class="btn-primary" type="button">⚙ Tạo mã sao lưu</button>
+                                <button id="copyBackupBtn" class="btn-secondary" type="button">📋 Sao chép mã</button>
+                            </div>
+                        </div>
+
+                        <div class="backup-card">
+                            <h4>Khôi phục dữ liệu (Import)</h4>
+                            <p>Dán mã sao lưu bắt đầu bằng <code>HNNG2:</code> để khôi phục lại tiến trình của bạn.</p>
+                            <textarea id="importCodeInput" class="form-textarea" rows="3" placeholder="Dán mã sao lưu HNNG2:... vào đây"></textarea>
+                            <div class="backup-actions">
+                                <button id="restoreBackupBtn" class="btn-primary" type="button">📥 Khôi phục dữ liệu</button>
+                            </div>
+                            <div id="backupStatusMsg" class="status-message" role="status"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================
+         4. CUSTOM CASE MODAL (#customCaseModal)
+    ========================== -->
+    <div id="customCaseModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="customCaseHeading">
+        <div class="modal-content modal-lg">
+            <div class="modal-header">
+                <div class="modal-header-left">
+                    <h2 id="customCaseHeading" class="modal-heading">✨ Tạo Hòm Nhạc Tự Chọn</h2>
+                </div>
+                <button id="closeCustomCaseBtn" class="close-btn" type="button" aria-label="Đóng">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="customCaseNameInput" class="form-label">Tên hòm nhạc</label>
+                    <input id="customCaseNameInput" class="form-input" type="text" maxlength="50" placeholder="VD: Playlist chạy deadline đêm khuya...">
+                </div>
+
+                <div class="form-group">
+                    <label for="customCaseLinksInput" class="form-label">Danh sách link YouTube (tối đa 50 bài, mỗi dòng 1 bài)</label>
+                    <textarea id="customCaseLinksInput" class="form-textarea" placeholder="https://www.youtube.com/watch?v=dQw4w9WgXcQ&#10;Hoặc: Tên bài tự đặt | https://youtu.be/dQw4w9WgXcQ"></textarea>
+                    <p class="form-hint">Hỗ trợ link youtube.com, youtu.be, shorts, music.youtube.com hoặc YouTube ID 11 ký tự. Có thể ghi <code>Tên bài | Link YouTube</code> để tự đặt tiêu đề.</p>
+                </div>
+
+                <div id="customCaseStatusMsg" class="status-message" role="status"></div>
+
+                <div class="custom-actions">
+                    <button id="saveCustomCaseBtn" class="btn-primary" type="button">💾 Lưu &amp; Mở Hòm</button>
+                    <button id="shareCustomCaseBtn" class="btn-secondary" type="button">🔗 Tạo link chia sẻ</button>
+                    <button id="resetCustomCaseBtn" class="btn-danger" type="button">🗑 Xóa hòm tự tạo</button>
+                </div>
+
+                <div id="customShareBox" class="share-box hidden">
+                    <input id="customShareUrlInput" class="form-input" type="text" readonly aria-label="Link chia sẻ hòm nhạc tự tạo">
+                    <button id="copyCustomShareBtn" class="btn-primary" type="button">📋 Sao chép</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================
+         5. ABOUT MODAL (#aboutModal)
+    ========================== -->
+    <div id="aboutModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="aboutHeading">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-header-left">
+                    <h2 id="aboutHeading" class="modal-heading">🎵 Về Hôm Nay Nghe Gì?</h2>
+                </div>
+                <button id="closeAboutBtn" class="close-btn" type="button" aria-label="Đóng">&times;</button>
+            </div>
+
+            <div class="modal-body">
+                <p class="about-intro">
+                    <strong>Hôm Nay Nghe Gì?</strong> là ứng dụng chọn nhạc ngẫu nhiên lấy cảm hứng từ cảm giác mở hòm CS:GO, giúp bạn khám phá nhanh những bản hit thuộc 6 thể loại: <strong>K-Pop, V-Pop, Viet-Rap, US-UK, Chill &amp; Focus</strong> cùng khả năng tự tạo hòm YouTube riêng để chia sẻ với bạn bè.
+                </p>
+
+                <h3 class="section-subhead">Tỉ lệ rơi thẻ theo độ hiếm</h3>
+                <table class="drop-rate-table">
+                    <thead>
+                        <tr>
+                            <th>Độ hiếm</th>
+                            <th>Tỉ lệ</th>
+                            <th>Ý nghĩa</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="rate-pill gold">GOLD</span></td>
+                            <td><strong>10%</strong></td>
+                            <td>Siêu phẩm huyền thoại / Jackpot</td>
+                        </tr>
+                        <tr>
+                            <td><span class="rate-pill red">RED</span></td>
+                            <td><strong>20%</strong></td>
+                            <td>Bản hit bùng nổ / Top Chart</td>
+                        </tr>
+                        <tr>
+                            <td><span class="rate-pill pink">PINK</span></td>
+                            <td><strong>30%</strong></td>
+                            <td>Giai điệu nổi bật / Được yêu thích</td>
+                        </tr>
+                        <tr>
+                            <td><span class="rate-pill purple">PURPLE</span></td>
+                            <td><strong>40%</strong></td>
+                            <td>Lựa chọn đa dạng / Khám phá mới</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="callout-gold">
+                    ⭐ <strong>Hệ thống Bảo hiểm GOLD (Pity 10):</strong> Mỗi lượt quay không trúng GOLD sẽ tích lũy +1 điểm bảo hiểm. Khi đạt <strong>9/10</strong>, lượt quay kế tiếp chắc chắn 100% rơi thẻ <strong>GOLD</strong>!
+                </div>
+
+                <h3 class="section-subhead">Tính năng nổi bật</h3>
+                <ul class="about-features">
+                    <li>Quay x1 và Quay x5 kèm link tạo Playlist YouTube phát liên tục chỉ với 1 chạm.</li>
+                    <li>Chế độ Không trùng, tìm kiếm tiếng Việt không dấu &amp; lọc độ hiếm ngay trong kho bài hát.</li>
+                    <li>Nghe thử trực tiếp bằng trình phát YouTube nhúng + mở nhanh Spotify và Zing MP3.</li>
+                    <li>Bộ sưu tập, chuỗi ngày (Streak) &amp; mã sao lưu offline chuyển đổi giữa mọi thiết bị.</li>
+                </ul>
+
+                <div class="about-links">
+                    <a class="btn-primary" href="https://github.com/thanh-nguyen-hutech/hom_nay_nghe_gi" target="_blank" rel="noopener noreferrer">
+                        ⭐ GitHub Repository
+                    </a>
+                    <a class="btn-secondary" href="https://github.com/thanh-nguyen-hutech/hom_nay_nghe_gi/issues/new?labels=song-request&title=%5BSong%20Request%5D%20" target="_blank" rel="noopener noreferrer">
+                        🎵 Đóng góp bài hát
+                    </a>
+                    <a class="btn-ghost" href="https://github.com/thanh-nguyen-hutech/hom_nay_nghe_gi/issues/new?labels=bug&title=%5BBug%5D%20" target="_blank" rel="noopener noreferrer">
+                        🐛 Báo lỗi
+                    </a>
+                </div>
             </div>
         </div>
     </div>
@@ -109,28 +476,23 @@
     ========================== -->
     <footer class="app-footer">
         <div class="footer-container">
-            <p>&copy; 2026 K-Pop Randomizer. All rights reserved.</p>
-            
+            <p>&copy; 2026 Hôm Nay Nghe Gì? — Open-source Music Case Opening.</p>
+
             <div class="footer-links">
-                <a href="#">Về dự án</a>
-                <a href="#">Đóng góp bài hát</a>
-                <a href="#">Báo lỗi</a>
+                <button id="openAboutBtn" class="footer-link-btn" type="button">Về dự án</button>
+                <a id="contributeLink" href="https://github.com/thanh-nguyen-hutech/hom_nay_nghe_gi/issues/new?labels=song-request&title=%5BSong%20Request%5D%20" target="_blank" rel="noopener noreferrer">Đóng góp bài hát</a>
+                <a id="reportBugLink" href="https://github.com/thanh-nguyen-hutech/hom_nay_nghe_gi/issues/new?labels=bug&title=%5BBug%5D%20" target="_blank" rel="noopener noreferrer">Báo lỗi</a>
             </div>
-            
-            <p class="footer-subtext">Designed with 💖 for K-Pop fans.</p>
+
+            <p class="footer-subtext">Khám phá ngẫu nhiên K-Pop, V-Pop, Viet-Rap, US-UK, Chill &amp; Focus mỗi ngày.</p>
         </div>
     </footer>
 
+    <!-- Toast Notification Container -->
+    <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
 
-    <!-- =========================
-         JAVASCRIPT
-    ========================== -->
-    <script src="data/songs.js"></script>
-    <script src="js/random.js"></script>
-    <script src="js/sound.js"></script>
-    <script src="js/inventory.js"></script>
-    <script src="js/reel.js"></script>
-    <script src="js/app.js"></script>
+    <!-- Frontend Entrypoint (ES Modules, Zero Build Step) -->
+    <script type="module" src="js/app.js"></script>
 
 </body>
 

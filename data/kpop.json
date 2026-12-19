@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "kpop-001",
+    "legacyId": 1,
+    "title": "O.O",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "3GWscde8rM8",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-002",
+    "legacyId": 2,
+    "title": "DICE",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "p1bjnyDqI9k",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-003",
+    "legacyId": 3,
+    "title": "Love Me Like This",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "EDnwWcFpObo",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-004",
+    "legacyId": 4,
+    "title": "Party O'Clock",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "Rd2wppggYxo",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-005",
+    "legacyId": 5,
+    "title": "DASH",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "7UecFm_bSTU",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-006",
+    "legacyId": 6,
+    "title": "See that?",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "_Q8Jskeps9w",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-007",
+    "legacyId": 7,
+    "title": "KNOW ABOUT ME",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "aFrQIJ5cbRc",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-008",
+    "legacyId": 8,
+    "title": "Love Is Lonely",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "zhrT1cmQ9zA",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-009",
+    "legacyId": 9,
+    "title": "Young, Dumb, Stupid",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "5eh6Vj_vVg4",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-010",
+    "legacyId": 10,
+    "title": "Soñar (Breaker)",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "MMtRxcy8PX0",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-011",
+    "legacyId": 11,
+    "title": "Tank",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "kY1zVcDhUSU",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-012",
+    "legacyId": 12,
+    "title": "LOUD",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "e7t8JzqVXcs",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-013",
+    "legacyId": 13,
+    "title": "Cool (Your Rainbow)",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "4wKU9oIXnTI",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-014",
+    "legacyId": 14,
+    "title": "Ocean",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "JLUqbQJswyA",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-015",
+    "legacyId": 15,
+    "title": "Papillon",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "qQhEwaHszKo",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-016",
+    "legacyId": 16,
+    "title": "My Gosh",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "4q3JKyLc4xA",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-017",
+    "legacyId": 17,
+    "title": "Phoenix",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "dgeH9vxwYss",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-018",
+    "legacyId": 18,
+    "title": "Roller Coaster",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "fqBAzCH4-9g",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-019",
+    "legacyId": 19,
+    "title": "Run For Roses",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "h00DpJn_ldM",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-020",
+    "legacyId": 20,
+    "title": "BOOM",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "h-7ag-IkUdE",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-021",
+    "legacyId": 21,
+    "title": "LATATA",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "9mQk7Evt6Vs",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-022",
+    "legacyId": 22,
+    "title": "HANN (Alone)",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "OKNXn2qCEws",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-023",
+    "legacyId": 23,
+    "title": "Senorita",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "2cevbhEqQF4",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-024",
+    "legacyId": 24,
+    "title": "Oh my god",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "om3n2ni8luE",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-025",
+    "legacyId": 25,
+    "title": "HWAA",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "z3szNvgQxHo",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-026",
+    "legacyId": 26,
+    "title": "TOMBOY",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "Jh4QFaPmdss",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-027",
+    "legacyId": 27,
+    "title": "Nxde",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "fCO7f0SmrDc",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-028",
+    "legacyId": 28,
+    "title": "Queencard",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "7HDeem-JaSY",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-029",
+    "legacyId": 29,
+    "title": "Super Lady",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "6f3RzjXPQwA",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-030",
+    "legacyId": 30,
+    "title": "Klaxon",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "rTKqSmX9XhQ",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-031",
+    "legacyId": 31,
+    "title": "Maze",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "klKKrmRY2R8",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-032",
+    "legacyId": 32,
+    "title": "What's in Your House?",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "ehXwFRCvTa8",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-033",
+    "legacyId": 33,
+    "title": "Put It Straight",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "SBtF_e6XWnc",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-034",
+    "legacyId": 34,
+    "title": "Maybe",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "k8pEDdNUvzI",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-035",
+    "legacyId": 35,
+    "title": "Dahlia",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "adl0yFg8Ntc",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-036",
+    "legacyId": 36,
+    "title": "Already",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "_2iwrMT2r5s",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-037",
+    "legacyId": 37,
+    "title": "Villain Dies",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "jYkvghyX_mo",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-038",
+    "legacyId": 38,
+    "title": "Escape",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "7UQ7AVKsYvc",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-039",
+    "legacyId": 39,
+    "title": "All Night",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "iOoeLYqx3yI",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-040",
+    "legacyId": 40,
+    "title": "Fate",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "ATK7gAaZTOM",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-041",
+    "legacyId": 41,
+    "title": "Like OOH-AHH",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "904UMBcnaC4",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-042",
+    "legacyId": 42,
+    "title": "CHEER UP",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "8tgs9Oq-7a4",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-043",
+    "legacyId": 43,
+    "title": "TT",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "0kFysgVv9ZQ",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-044",
+    "legacyId": 44,
+    "title": "KNOCK KNOCK",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "yi_OCnQIL_g",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-045",
+    "legacyId": 45,
+    "title": "SIGNAL",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "TRijPlol9D8",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-046",
+    "legacyId": 46,
+    "title": "What is Love?",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "8FiRcFUurNE",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-047",
+    "legacyId": 47,
+    "title": "Dance The Night Away",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "Fm5iP0S1z9w",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-048",
+    "legacyId": 48,
+    "title": "YES or YES",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "mAKsZ26SabQ",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-049",
+    "legacyId": 49,
+    "title": "FANCY",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "kOHB85vDuow",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-050",
+    "legacyId": 50,
+    "title": "Feel Special",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "3ymwOvzhwHs",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-051",
+    "legacyId": 51,
+    "title": "Like a Fool",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "DFdjt6ykwTY",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-052",
+    "legacyId": 52,
+    "title": "Touchdown",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "a2rRdbSRbRM",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-053",
+    "legacyId": 53,
+    "title": "1 to 10",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "wXlrZpTWKgM",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-054",
+    "legacyId": 54,
+    "title": "Turtle",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "tVv_C2fYStU",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-055",
+    "legacyId": 55,
+    "title": "WOW",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "ngpGqFCioUI",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-056",
+    "legacyId": 56,
+    "title": "HO!",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "3pcCmShOGes",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-057",
+    "legacyId": 57,
+    "title": "Shot Thru the Heart",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "G0Rg1fOn9kk",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-058",
+    "legacyId": 58,
+    "title": "LOVE FOOLISH",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "PeFXRIJXYZo",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-059",
+    "legacyId": 59,
+    "title": "UP NO MORE",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "bq8kFdQbrNU",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-060",
+    "legacyId": 60,
+    "title": "ICON",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "wfXETdOzYos",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-061",
+    "legacyId": 61,
+    "title": "ELEVEN",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "--FmExEAsM8",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-062",
+    "legacyId": 62,
+    "title": "LOVE DIVE",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "Y8JFxS1HlDo",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-063",
+    "legacyId": 63,
+    "title": "After LIKE",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "F0B7HDiY-10",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-064",
+    "legacyId": 64,
+    "title": "I AM",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "6ZUIwj3FgUY",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-065",
+    "legacyId": 65,
+    "title": "Baddie",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "Da4P2uT4mVc",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-066",
+    "legacyId": 66,
+    "title": "HEYA",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "07EzMbVH3QE",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-067",
+    "legacyId": 67,
+    "title": "Accendio",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "PGLx4V680J8",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-068",
+    "legacyId": 68,
+    "title": "REBEL HEART",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "g36q0ZLvygQ",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-069",
+    "legacyId": 69,
+    "title": "ATTITUDE",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "38xYeot-ciM",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-070",
+    "legacyId": 70,
+    "title": "XOXZ",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "B1ShLiq3EVc",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-071",
+    "legacyId": 71,
+    "title": "Take It",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "4pjWi5POJvI",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-072",
+    "legacyId": 72,
+    "title": "ROYAL",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "pXbugSyo0tI",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-073",
+    "legacyId": 73,
+    "title": "My Satisfaction",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "K_ONXvktaIY",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-074",
+    "legacyId": 74,
+    "title": "Blue Blood",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "8ZcfwNisYso",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-075",
+    "legacyId": 75,
+    "title": "Kitsch",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "pG6iaOMV46I",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-076",
+    "legacyId": 76,
+    "title": "Hypnosis",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "27Tvv1JE3QU",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-077",
+    "legacyId": 77,
+    "title": "Holy Moly",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "YttVotuZ_Wo",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-078",
+    "legacyId": 78,
+    "title": "Off The Record",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "_ApV7Lm87cg",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-079",
+    "legacyId": 79,
+    "title": "Either Way",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "_Hu4GYtye5U",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-080",
+    "legacyId": 80,
+    "title": "Ice Queen",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "dL5nxJHIlgU",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-081",
+    "legacyId": 81,
+    "title": "Attention",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "js1CtxSY38I",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-082",
+    "legacyId": 82,
+    "title": "Hype Boy",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "11cta61wi0g",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-083",
+    "legacyId": 83,
+    "title": "Cookie",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "VOmIplFAGeg",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-084",
+    "legacyId": 84,
+    "title": "Ditto",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "pSUydWEqKwE",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-085",
+    "legacyId": 85,
+    "title": "OMG",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "sVTy_wmn5SU",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-086",
+    "legacyId": 86,
+    "title": "Super Shy",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "ArmDp-zijuc",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-087",
+    "legacyId": 87,
+    "title": "ETA",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "jOTfBlKSQYY",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-088",
+    "legacyId": 88,
+    "title": "Cool With You",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "zsYSSVoQnP4",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-089",
+    "legacyId": 89,
+    "title": "How Sweet",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "Q3K0TOvTOno",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-090",
+    "legacyId": 90,
+    "title": "Supernatural",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "ZncbtRo7RXs",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-091",
+    "legacyId": 91,
+    "title": "Hurt",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "tVIXY14aJms",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-092",
+    "legacyId": 92,
+    "title": "New Jeans",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "kcelgrGY1h8",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-093",
+    "legacyId": 93,
+    "title": "ASAP",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "dJdqn5v4Dkw",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-094",
+    "legacyId": 94,
+    "title": "Get Up",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "SXM1q0CTfew",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-095",
+    "legacyId": 95,
+    "title": "Zero",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "XIOoqJyx8E4",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-096",
+    "legacyId": 96,
+    "title": "Gods",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "C3GouGa0noM",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-097",
+    "legacyId": 97,
+    "title": "Right Now",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "m6pTbEz4w3o",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-098",
+    "legacyId": 98,
+    "title": "Bubble Gum",
+    "artist": "NewJeans",
+    "group": "",
+    "youtubeId": "ft70sAYrFyY",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-099",
+    "legacyId": 99,
+    "title": "Heavy Serenade",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "6Ycn9qZK09I",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-100",
+    "legacyId": 100,
+    "title": "Blue Valentine",
+    "artist": "NMIXX",
+    "group": "",
+    "youtubeId": "EmeW6li6bbo",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  }
+]

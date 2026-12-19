@@ -1,0 +1,502 @@
+[
+  {
+    "id": "usuk-001",
+    "legacyId": 201,
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "group": "",
+    "youtubeId": "ic8j13piAhQ",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-002",
+    "legacyId": 202,
+    "title": "Anti-Hero",
+    "artist": "Taylor Swift",
+    "group": "",
+    "youtubeId": "b1kbLwvqugk",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-003",
+    "legacyId": 203,
+    "title": "Blank Space",
+    "artist": "Taylor Swift",
+    "group": "",
+    "youtubeId": "e-ORhEE9VVg",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-004",
+    "legacyId": 204,
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "group": "",
+    "youtubeId": "4NRXx6U8ABQ",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-005",
+    "legacyId": 205,
+    "title": "Starboy",
+    "artist": "The Weeknd ft. Daft Punk",
+    "group": "",
+    "youtubeId": "34Na4j8AVgA",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-006",
+    "legacyId": 206,
+    "title": "Save Your Tears",
+    "artist": "The Weeknd",
+    "group": "",
+    "youtubeId": "XXYlFuWEuKI",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-007",
+    "legacyId": 207,
+    "title": "Call Out My Name",
+    "artist": "The Weeknd",
+    "group": "",
+    "youtubeId": "M4ZoCHID9GI",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-008",
+    "legacyId": 208,
+    "title": "Die For You",
+    "artist": "The Weeknd",
+    "group": "",
+    "youtubeId": "uPD0QOGTmMI",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-009",
+    "legacyId": 209,
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "group": "",
+    "youtubeId": "TUVcZfQe-Kw",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-010",
+    "legacyId": 210,
+    "title": "Don't Start Now",
+    "artist": "Dua Lipa",
+    "group": "",
+    "youtubeId": "oygrmJFKYZY",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-011",
+    "legacyId": 211,
+    "title": "New Rules",
+    "artist": "Dua Lipa",
+    "group": "",
+    "youtubeId": "k2qgadSvNyU",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-012",
+    "legacyId": 212,
+    "title": "Houdini",
+    "artist": "Dua Lipa",
+    "group": "",
+    "youtubeId": "suAR1PYFNYA",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-013",
+    "legacyId": 213,
+    "title": "we can't be friends (wait for your love)",
+    "artist": "Ariana Grande",
+    "group": "",
+    "youtubeId": "KNtJGQkC-WI",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-014",
+    "legacyId": 214,
+    "title": "7 rings",
+    "artist": "Ariana Grande",
+    "group": "",
+    "youtubeId": "QYh6mYIJG2Y",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-015",
+    "legacyId": 215,
+    "title": "Into You",
+    "artist": "Ariana Grande",
+    "group": "",
+    "youtubeId": "1ekZEVeXwek",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-016",
+    "legacyId": 216,
+    "title": "positions",
+    "artist": "Ariana Grande",
+    "group": "",
+    "youtubeId": "tcYodQoapMg",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-017",
+    "legacyId": 217,
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson ft. Bruno Mars",
+    "group": "",
+    "youtubeId": "OPf0YbXqDm0",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-018",
+    "legacyId": 218,
+    "title": "That's What I Like",
+    "artist": "Bruno Mars",
+    "group": "",
+    "youtubeId": "PMivT7MJ41M",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-019",
+    "legacyId": 219,
+    "title": "Grenade",
+    "artist": "Bruno Mars",
+    "group": "",
+    "youtubeId": "SR6iYWJxHqs",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-020",
+    "legacyId": 220,
+    "title": "Just the Way You Are",
+    "artist": "Bruno Mars",
+    "group": "",
+    "youtubeId": "LjhCEhWiKXk",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-021",
+    "legacyId": 221,
+    "title": "Locked Out of Heaven",
+    "artist": "Bruno Mars",
+    "group": "",
+    "youtubeId": "e-fA-gBCkj0",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-022",
+    "legacyId": 222,
+    "title": "bad guy",
+    "artist": "Billie Eilish",
+    "group": "",
+    "youtubeId": "DyDfgMOUjCI",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-023",
+    "legacyId": 223,
+    "title": "lovely",
+    "artist": "Billie Eilish, Khalid",
+    "group": "",
+    "youtubeId": "V1Pl8CzNzCw",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-024",
+    "legacyId": 224,
+    "title": "Happier Than Ever",
+    "artist": "Billie Eilish",
+    "group": "",
+    "youtubeId": "5GJWxDKyk3A",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-025",
+    "legacyId": 225,
+    "title": "BIRDS OF A FEATHER",
+    "artist": "Billie Eilish",
+    "group": "",
+    "youtubeId": "V9PVRfjEBTI",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-026",
+    "legacyId": 226,
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "group": "",
+    "youtubeId": "ZmDBbnmKpqQ",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-027",
+    "legacyId": 227,
+    "title": "vampire",
+    "artist": "Olivia Rodrigo",
+    "group": "",
+    "youtubeId": "RlPNh_PBZb4",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-028",
+    "legacyId": 228,
+    "title": "good 4 u",
+    "artist": "Olivia Rodrigo",
+    "group": "",
+    "youtubeId": "gNi_6U5Pm_o",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-029",
+    "legacyId": 229,
+    "title": "deja vu",
+    "artist": "Olivia Rodrigo",
+    "group": "",
+    "youtubeId": "cii6ruuycQA",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-030",
+    "legacyId": 230,
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "group": "",
+    "youtubeId": "JGwWNGJdvx8",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-031",
+    "legacyId": 231,
+    "title": "Bad Habits",
+    "artist": "Ed Sheeran",
+    "group": "",
+    "youtubeId": "orJSJGHjBLI",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-032",
+    "legacyId": 232,
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "group": "",
+    "youtubeId": "2Vv-BfVoq4g",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-033",
+    "legacyId": 233,
+    "title": "Photograph",
+    "artist": "Ed Sheeran",
+    "group": "",
+    "youtubeId": "nSDgHBxUbVQ",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-034",
+    "legacyId": 234,
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "group": "",
+    "youtubeId": "H5v3kku4y6Q",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-035",
+    "legacyId": 235,
+    "title": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "group": "",
+    "youtubeId": "E07s5ZYygMg",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-036",
+    "legacyId": 236,
+    "title": "Sign of the Times",
+    "artist": "Harry Styles",
+    "group": "",
+    "youtubeId": "qN4ooNx77u0",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-037",
+    "legacyId": 237,
+    "title": "Peaches",
+    "artist": "Justin Bieber ft. Daniel Caesar, Giveon",
+    "group": "",
+    "youtubeId": "tQ0yjYUFKAE",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-038",
+    "legacyId": 238,
+    "title": "Sorry",
+    "artist": "Justin Bieber",
+    "group": "",
+    "youtubeId": "fRh_vgS2dFE",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-039",
+    "legacyId": 239,
+    "title": "Love Yourself",
+    "artist": "Justin Bieber",
+    "group": "",
+    "youtubeId": "oyEuk8j8imI",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-040",
+    "legacyId": 240,
+    "title": "Hello",
+    "artist": "Adele",
+    "group": "",
+    "youtubeId": "YQHsXMglC9A",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-041",
+    "legacyId": 241,
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "group": "",
+    "youtubeId": "hLQl3WQQoQ0",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-042",
+    "legacyId": 242,
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "group": "",
+    "youtubeId": "rYEDA3JcQqw",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-043",
+    "legacyId": 243,
+    "title": "Easy On Me",
+    "artist": "Adele",
+    "group": "",
+    "youtubeId": "U3ASj1L6_sY",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-044",
+    "legacyId": 244,
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "group": "",
+    "youtubeId": "G7KNmW9a75Y",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-045",
+    "legacyId": 245,
+    "title": "Roar",
+    "artist": "Katy Perry",
+    "group": "",
+    "youtubeId": "CevxZvSJLk8",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-046",
+    "legacyId": 246,
+    "title": "Shallow",
+    "artist": "Lady Gaga, Bradley Cooper",
+    "group": "",
+    "youtubeId": "bo_efYhYU2A",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-047",
+    "legacyId": 247,
+    "title": "Sugar",
+    "artist": "Maroon 5",
+    "group": "",
+    "youtubeId": "09R8_2nJtjg",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-048",
+    "legacyId": 248,
+    "title": "Sunflower",
+    "artist": "Post Malone, Swae Lee",
+    "group": "",
+    "youtubeId": "ApXoWvfEYVU",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-049",
+    "legacyId": 249,
+    "title": "Circles",
+    "artist": "Post Malone",
+    "group": "",
+    "youtubeId": "wXhTHyIgQ_U",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "usuk-050",
+    "legacyId": 250,
+    "title": "Attention",
+    "artist": "Charlie Puth",
+    "group": "",
+    "youtubeId": "nfs8NYg7yQM",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  }
+]

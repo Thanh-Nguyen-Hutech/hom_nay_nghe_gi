@@ -1,0 +1,502 @@
+[
+  {
+    "id": "vietrap-001",
+    "legacyId": 151,
+    "title": "Ngủ Một Mình",
+    "artist": "HIEUTHUHAI, Negav",
+    "group": "GERDNANG",
+    "youtubeId": "STjzkjnLlZ4",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-002",
+    "legacyId": 152,
+    "title": "Không Thể Say",
+    "artist": "HIEUTHUHAI",
+    "group": "GERDNANG",
+    "youtubeId": "i0nd3NPJ4MI",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-003",
+    "legacyId": 153,
+    "title": "Mang Tiền Về Cho Mẹ",
+    "artist": "Đen, Nguyên Thảo",
+    "group": "",
+    "youtubeId": "UVbv-PJXm14",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-004",
+    "legacyId": 154,
+    "title": "Trốn Tìm",
+    "artist": "Đen, MTV Band",
+    "group": "",
+    "youtubeId": "Ws-QlpSltr8",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-005",
+    "legacyId": 155,
+    "title": "Bài Này Chill Phết",
+    "artist": "Đen, MIN",
+    "group": "",
+    "youtubeId": "ddaEtFOsFeM",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-006",
+    "legacyId": 156,
+    "title": "Hai Triệu Năm",
+    "artist": "Đen, Biên",
+    "group": "",
+    "youtubeId": "LSMDNL4n0kM",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-007",
+    "legacyId": 157,
+    "title": "Chìm Sâu",
+    "artist": "MCK, Trung Trần",
+    "group": "",
+    "youtubeId": "Yw9Ra2UiVLw",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-008",
+    "legacyId": 158,
+    "title": "Tại Vì Sao",
+    "artist": "MCK",
+    "group": "",
+    "youtubeId": "U0Vr1zotKIo",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-009",
+    "legacyId": 159,
+    "title": "Anh Đã Ổn Hơn",
+    "artist": "MCK",
+    "group": "",
+    "youtubeId": "dz6xe0xXqYE",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-010",
+    "legacyId": 160,
+    "title": "Nếu Lúc Đó",
+    "artist": "tlinh, 2pillz",
+    "group": "",
+    "youtubeId": "fyMgBQioTLo",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-011",
+    "legacyId": 161,
+    "title": "Gái Độc Thân",
+    "artist": "tlinh",
+    "group": "",
+    "youtubeId": "kFJd7U7vQ3o",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-012",
+    "legacyId": 162,
+    "title": "Bigcityboi",
+    "artist": "Binz, Touliver",
+    "group": "SpaceSpeakers",
+    "youtubeId": "jgZkrA8E5do",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-013",
+    "legacyId": 163,
+    "title": "Don't Break My Heart",
+    "artist": "Binz, Touliver",
+    "group": "SpaceSpeakers",
+    "youtubeId": "Rrr-5-4wcEs",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-014",
+    "legacyId": 164,
+    "title": "Ex's Hate Me",
+    "artist": "B Ray, Masew, AMEE",
+    "group": "",
+    "youtubeId": "95ahbau-rJk",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-015",
+    "legacyId": 165,
+    "title": "Con Trai Cưng",
+    "artist": "B Ray",
+    "group": "",
+    "youtubeId": "l4RyIm0dZyo",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-016",
+    "legacyId": 166,
+    "title": "Người Lạ Ơi",
+    "artist": "Karik, Orange, Superbrothers",
+    "group": "",
+    "youtubeId": "g20t_K9dlhU",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-017",
+    "legacyId": 167,
+    "title": "Quan Trọng Là Thần Thái",
+    "artist": "Only C, Karik",
+    "group": "",
+    "youtubeId": "JqWuzvSMs08",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-018",
+    "legacyId": 168,
+    "title": "N-SAO?",
+    "artist": "Suboi",
+    "group": "",
+    "youtubeId": "ulECLsjJCKE",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-019",
+    "legacyId": 169,
+    "title": "Yêu 5",
+    "artist": "Rhymastic",
+    "group": "SpaceSpeakers",
+    "youtubeId": "fRAr0pj0gGE",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-020",
+    "legacyId": 170,
+    "title": "Nến Và Hoa",
+    "artist": "Rhymastic",
+    "group": "SpaceSpeakers",
+    "youtubeId": "D164TFHeOcI",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-021",
+    "legacyId": 171,
+    "title": "Mượn Rượu Tỏ Tình",
+    "artist": "BigDaddy, Emily",
+    "group": "",
+    "youtubeId": "aGUQsb31TEw",
+    "rarity": "GOLD",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-022",
+    "legacyId": 173,
+    "title": "Vaicaunoicokhiennguoithaydoi",
+    "artist": "GREY D, tlinh",
+    "group": "",
+    "youtubeId": "2iidlwQ-NfU",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-023",
+    "legacyId": 177,
+    "title": "Đưa Em Về Nhà",
+    "artist": "GREY D, Chillies",
+    "group": "",
+    "youtubeId": "wvcSGGdnnII",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-024",
+    "legacyId": 185,
+    "title": "Người Im Lặng Gặp Người Hay Nói",
+    "artist": "HIEUTHUHAI",
+    "group": "GERDNANG",
+    "youtubeId": "8sVtL0o-v7U",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-025",
+    "legacyId": 200,
+    "title": "Em iu",
+    "artist": "Andree Right Hand, Wxrdie, Bình Gold, 2pillz",
+    "group": "",
+    "youtubeId": "p7YGAKeDPkM",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-026",
+    "legacyId": null,
+    "title": "Cắt Kéo Trên Lênin",
+    "artist": "Low G",
+    "group": "Rap Nhà Làm",
+    "youtubeId": "u933bUFjV80",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-027",
+    "legacyId": null,
+    "title": "An Thần",
+    "artist": "Low G ft. Thắng",
+    "group": "Rap Nhà Làm",
+    "youtubeId": "J7eYhM6wXPo",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-028",
+    "legacyId": null,
+    "title": "Simple Love",
+    "artist": "Obito x Seachains x Davis x Lena",
+    "group": "OTD",
+    "youtubeId": "lUrmyU1cnxU",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-029",
+    "legacyId": null,
+    "title": "Đánh Đổi",
+    "artist": "Obito ft. MCK",
+    "group": "OTD",
+    "youtubeId": "vPz8ftK_4bk",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-030",
+    "legacyId": null,
+    "title": "Thiên Đàng",
+    "artist": "Wowy ft. JoliPoli",
+    "group": "",
+    "youtubeId": "7jQipab-Ddc",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-031",
+    "legacyId": null,
+    "title": "OK",
+    "artist": "Binz",
+    "group": "SpaceSpeakers",
+    "youtubeId": "SNES5Y-tYxM",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-032",
+    "legacyId": null,
+    "title": "Đi Về Nhà",
+    "artist": "Đen x JustaTee",
+    "group": "",
+    "youtubeId": "vTJdVE_gjI0",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-033",
+    "legacyId": null,
+    "title": "Đưa Nhau Đi Trốn",
+    "artist": "Đen ft. Linh Cáo",
+    "group": "",
+    "youtubeId": "5e7e_KZINA4",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-034",
+    "legacyId": null,
+    "title": "Lối Nhỏ",
+    "artist": "Đen ft. Phương Anh Đào",
+    "group": "",
+    "youtubeId": "KKc_RMln5UY",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-035",
+    "legacyId": null,
+    "title": "À Lôi",
+    "artist": "Double2T",
+    "group": "",
+    "youtubeId": "86tDEt7IH40",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-036",
+    "legacyId": null,
+    "title": "Exit Sign",
+    "artist": "HIEUTHUHAI ft. marzuz",
+    "group": "GERDNANG",
+    "youtubeId": "sJt_i0hOugA",
+    "rarity": "RED",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-037",
+    "legacyId": null,
+    "title": "Vệ Tinh",
+    "artist": "HIEUTHUHAI ft. Hoàng Tôn",
+    "group": "GERDNANG",
+    "youtubeId": "TTwlhJzXHo4",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-038",
+    "legacyId": null,
+    "title": "Đã Lỡ Yêu Em Nhiều",
+    "artist": "JustaTee",
+    "group": "SpaceSpeakers",
+    "youtubeId": "KhTCatAKVpk",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-039",
+    "legacyId": null,
+    "title": "Chịu Cách Mình Nói Thua",
+    "artist": "RHYDER ft. BAN, COOLKID",
+    "group": "",
+    "youtubeId": "dm5-tn1Rug0",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-040",
+    "legacyId": null,
+    "title": "ghệ iu dấu của em ơi",
+    "artist": "tlinh ft. 2pillz, wokeup",
+    "group": "",
+    "youtubeId": "qeirSHIiErc",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-041",
+    "legacyId": null,
+    "title": "Bật Nhạc Lên",
+    "artist": "HIEUTHUHAI ft. Harmonie",
+    "group": "GERDNANG",
+    "youtubeId": "O2ZfBvJAt94",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-042",
+    "legacyId": null,
+    "title": "Mười Năm",
+    "artist": "Đen ft. Ngọc Linh",
+    "group": "",
+    "youtubeId": "L0NZW6pgSLc",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-043",
+    "legacyId": null,
+    "title": "Đừng Tin Her",
+    "artist": "Young H x B Ray x Masew",
+    "group": "",
+    "youtubeId": "2tU6E0TxQ9Q",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-044",
+    "legacyId": null,
+    "title": "Anh Không Đòi Quà",
+    "artist": "Only C ft. Karik",
+    "group": "",
+    "youtubeId": "BurYzEr9CpA",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-045",
+    "legacyId": null,
+    "title": "Gene",
+    "artist": "Binz, Touliver",
+    "group": "SpaceSpeakers",
+    "youtubeId": "cX-Oqdt7gmc",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-046",
+    "legacyId": null,
+    "title": "Chỉ Một Đêm Nữa Thôi",
+    "artist": "MCK ft. tlinh",
+    "group": "",
+    "youtubeId": "5WkwBKu1le0",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-047",
+    "legacyId": null,
+    "title": "Simp Gái 808",
+    "artist": "Low G",
+    "group": "Rap Nhà Làm",
+    "youtubeId": "6aBnhxRvmok",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-048",
+    "legacyId": null,
+    "title": "Hà Nội",
+    "artist": "Obito ft. VSTRA",
+    "group": "OTD",
+    "youtubeId": "OerAX-zKyvg",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-049",
+    "legacyId": null,
+    "title": "Thằng Điên",
+    "artist": "JustaTee x Phương Ly",
+    "group": "",
+    "youtubeId": "HXkh7EOqcQ4",
+    "rarity": "PINK",
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-050",
+    "legacyId": null,
+    "title": "Cho Tôi Lang Thang",
+    "artist": "Đen x Ngọt",
+    "group": "",
+    "youtubeId": "gUr4qp6YGLs",
+    "rarity": "PURPLE",
+    "spotifyUrl": ""
+  }
+]

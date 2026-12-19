@@ -1,179 +1,387 @@
-/* =========================================
-   INVENTORY & SONG COLLECTION
-========================================= */
+/**
+ * Inventory Controller (#inventory)
+ * - Live accent-insensitive Vietnamese search & rarity filter pills
+ * - Collapsible section persisted via StorageService + compact/expand-all grid viewport
+ * - Clickable & keyboard-accessible song cards that open #resultModal in preview mode
+ * - Collection unlocked checkmarks + mqdefault 16:9 thumbnails with shimmer cleanup
+ */
 
-const INVENTORY_KEY = "kpop_randomizer_inventory";
+import {
+    bindThumbnail,
+    getDisplayGroup,
+    getRarityClass,
+    normalizeText
+} from './utils.js';
 
-function getInventory() {
-    const data = localStorage.getItem(INVENTORY_KEY);
-    if (!data) return [];
-    try {
-        return JSON.parse(data);
-    } catch (error) {
-        console.error("Inventory data bị lỗi:", error);
-        return [];
-    }
-}
+export class InventoryController {
+    /**
+     * @param {{
+     *   onSelectSong?: (song: object) => void,
+     *   onCollapseChange?: (collapsed: boolean) => void
+     * }} [callbacks={}]
+     */
+    constructor({ onSelectSong, onCollapseChange } = {}) {
+        this.onSelectSong = onSelectSong;
+        this.onCollapseChange = onCollapseChange;
 
-function saveToInventory(song) {
-    if (!song) return;
-    const inventory = getInventory();
-    inventory.push({
-        ...song,
-        obtainedAt: new Date().toISOString()
-    });
-    localStorage.setItem(INVENTORY_KEY, JSON.stringify(inventory));
-}
+        this.headingEl = document.getElementById('inventoryHeading');
+        this.countEl = document.getElementById('inventoryCount');
+        this.toggleBtn = document.getElementById('toggleInventoryBtn');
+        this.toggleLabelEl = document.getElementById('toggleInventoryLabel');
+        this.bodyEl = document.getElementById('inventoryBody');
 
-/* =========================================
-   RENDER ALL SONGS (SHOW TOÀN BỘ BÀI TRONG HÒM)
-========================================= */
-function renderInventory() {
-    const container = document.getElementById("inventory");
-    if (!container) {
-        console.warn("Không tìm thấy #inventory");
-        return;
-    }
+        this.searchInput = document.getElementById('inventorySearch');
+        this.clearSearchBtn = document.getElementById('clearSearchBtn');
+        this.rarityButtons = Array.from(document.querySelectorAll('.rarity-filter-btn'));
 
-    container.innerHTML = "";
+        this.gridWrapEl = document.getElementById('inventoryGridWrap');
+        this.gridEl = document.getElementById('inventory');
+        this.expandAllBtn = document.getElementById('expandAllInventoryBtn');
 
-    const songList = typeof songs !== "undefined" ? songs : [];
+        this._songs = [];
+        this._songById = new Map();
+        this._unlockedSet = new Set();
+        this._searchQuery = '';
+        this._rarityFilter = 'ALL';
+        this._isCollapsed = false;
+        this._isExpanded = false;
 
-    // 1. LỌC DANH SÁCH THEO THỂ LOẠI HIỆN TẠI (currentMode)
-    let filteredSongs = songList;
-    if (typeof currentMode !== "undefined") {
-        filteredSongs = songList.filter(song => song.genre === currentMode);
-    }
-
-    // 2. HIỂN THỊ THÔNG BÁO NẾU KHÔNG CÓ BÀI NÀO
-    if (filteredSongs.length === 0) {
-        container.innerHTML = `
-            <div style="grid-column: 1/-1; text-align: center; color: #64748b; padding: 40px;">
-                Chưa có dữ liệu bài hát cho thể loại này.
-            </div>
-        `;
-        return;
+        this._bindEvents();
     }
 
-    // 3. RENDER CÁC THẺ ĐÃ ĐƯỢC LỌC
-    filteredSongs.forEach(song => {
-        const card = createInventoryCard(song);
-        container.appendChild(card);
-    });
-}
+    _bindEvents() {
+        // Collapsible inventory header toggle
+        this.toggleBtn?.addEventListener('click', () => {
+            this.setCollapsed(!this._isCollapsed, true);
+        });
 
-/* =========================================
-   CREATE CARD ITEM (CHUẨN GACHA GRID)
-========================================= */
-function createInventoryCard(song) {
-    const card = document.createElement("div");
-    card.className = `inventory-card rarity-${song.rarity || "blue"}`;
+        // Search input
+        this.searchInput?.addEventListener('input', () => {
+            this._searchQuery = this.searchInput.value;
+            this._updateClearSearchVisibility();
+            this._renderGrid();
+        });
 
-    const thumbnailUrl = typeof getYoutubeThumbnail === "function" 
-        ? getYoutubeThumbnail(song.youtube) 
-        : "";
-
-    card.innerHTML = `
-        <div class="card-preview">
-            <img 
-                src="${thumbnailUrl || 'https://placehold.co/320x180/13171f/ffffff?text=No+Cover'}" 
-                alt="${song.title || 'Song'}"
-                loading="lazy"
-                onerror="if(this.src.includes('maxresdefault')) { this.src = this.src.replace('maxresdefault', 'hqdefault'); } else { this.onerror = null; this.src = 'https://placehold.co/320x180/13171f/ffffff?text=K-POP'; }"
-            >
-        </div>
-
-        <div class="card-details">
-            <span class="card-category">${song.group || "K-POP"}</span>
-            <h3 class="card-title" title="${song.title || 'Unknown'}">${song.title || "Unknown"}</h3>
-            
-            <div class="card-footer">
-                <span class="card-sub">${song.artist || song.album || "Track"}</span>
-                <span class="card-badge">${(song.rarity || "NORMAL").toUpperCase()}</span>
-            </div>
-        </div>
-    `;
-
-    return card;
-}
-
-/* =========================================
-   POP-UP RESULT MODAL
-========================================= */
-function showResult(song) {
-    const modal = document.getElementById("resultModal");
-    const image = document.getElementById("modalImage");
-    const title = document.getElementById("modalTitle");
-    const subtitle = document.getElementById("modalSubtitle");
-    const rarity = document.getElementById("modalRarity");
-    const linkBtn = document.getElementById("modalLinkBtn"); // ĐÃ THÊM KHAI BÁO TẠI ĐÂY
-
-    if (!modal) return;
-
-    const thumbnailUrl = typeof getYoutubeThumbnail === "function" 
-        ? getYoutubeThumbnail(song.youtube) 
-        : "";
-
-    if (image) {
-        image.src = thumbnailUrl || "https://placehold.co/640x360/1a1a1a/ffffff?text=No+Cover";
-        image.alt = song.title || "Result Card";
-        image.onerror = function() {
-            if (this.src.includes("maxresdefault")) {
-                this.src = this.src.replace("maxresdefault", "hqdefault");
-            } else {
-                this.onerror = null;
-                this.src = "https://placehold.co/640x360/1a1a1a/ffffff?text=K-POP";
+        // Clear search button
+        this.clearSearchBtn?.addEventListener('click', () => {
+            this._searchQuery = '';
+            if (this.searchInput) {
+                this.searchInput.value = '';
+                this.searchInput.focus();
             }
-        };
-    }
+            this._updateClearSearchVisibility();
+            this._renderGrid();
+        });
 
-    if (title) title.textContent = song.title || "Unknown Song";
-    if (subtitle) subtitle.textContent = song.group || "";
-    
-    if (rarity) {
-        rarity.textContent = (song.rarity || "COMMON").toUpperCase();
-    }
+        // Rarity filter pills
+        this.rarityButtons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                const rarity = btn.dataset.rarity || 'ALL';
+                this.setRarityFilter(rarity);
+            });
+        });
 
-    // Xử lý nút Link YouTube
-    if (linkBtn) {
-        let url = song.youtube || "";
-        if (url && !url.startsWith("http://") && !url.startsWith("https://")) {
-            url = "https://" + url;
-        }
-        
-        if (url) {
-            linkBtn.href = url;
-            linkBtn.style.display = "inline-block"; // Hiện nút nếu có link
-        } else {
-            linkBtn.style.display = "none"; // Ẩn nút nếu không có link
-        }
-    }
+        // Expand / Collapse full scrollable grid
+        this.expandAllBtn?.addEventListener('click', () => {
+            this._isExpanded = !this._isExpanded;
+            this._syncExpandAllButton();
+        });
 
-    modal.className = `modal-overlay rarity-${song.rarity || "blue"} show`;
-    modal.classList.remove("hidden");
+        // Event delegation for card click & keyboard activation
+        this.gridEl?.addEventListener('click', (e) => {
+            const resetBtn = e.target.closest('[data-action="reset-filters"]');
+            if (resetBtn) {
+                this.resetFilters();
+                return;
+            }
 
-    saveToInventory(song);
-}
+            const card = e.target.closest('.inventory-card');
+            if (!card) return;
+            const song = this._songById.get(card.dataset.songId);
+            if (song) {
+                this.onSelectSong?.(song);
+            }
+        });
 
-function closeModal() {
-    const modal = document.getElementById("resultModal");
-    if (modal) {
-        modal.classList.remove("show");
-        modal.classList.add("hidden");
-    }
-}
-
-document.addEventListener("DOMContentLoaded", () => {
-    const closeBtn = document.getElementById("closeModalBtn");
-    const acceptBtn = document.getElementById("acceptModalBtn");
-
-    if (closeBtn) closeBtn.addEventListener("click", closeModal);
-    if (acceptBtn) acceptBtn.addEventListener("click", closeModal);
-
-    const modal = document.getElementById("resultModal");
-    if (modal) {
-        modal.addEventListener("click", (e) => {
-            if (e.target === modal) closeModal();
+        this.gridEl?.addEventListener('keydown', (e) => {
+            if (e.key !== 'Enter' && e.key !== ' ') return;
+            const card = e.target.closest('.inventory-card');
+            if (!card) return;
+            e.preventDefault();
+            const song = this._songById.get(card.dataset.songId);
+            if (song) {
+                this.onSelectSong?.(song);
+            }
         });
     }
-});
+
+    /**
+     * Load a new case's songs and render inventory.
+     * @param {Array<object>} songs
+     * @param {{ caseName?: string, unlockedIds?: string[] }} [options={}]
+     */
+    setSongs(songs, { caseName, unlockedIds } = {}) {
+        this._songs = Array.isArray(songs) ? songs : [];
+        this._songById.clear();
+        for (const song of this._songs) {
+            if (song?.id) {
+                this._songById.set(song.id, song);
+            }
+        }
+
+        if (Array.isArray(unlockedIds)) {
+            this._unlockedSet = new Set(unlockedIds);
+        }
+
+        if (this.headingEl) {
+            this.headingEl.textContent = caseName
+                ? `Vật phẩm trong hòm — ${caseName}`
+                : 'Vật phẩm trong hòm';
+        }
+
+        // Reset scroll & expand state on case switch for tidy layout
+        this._isExpanded = false;
+        if (this.gridWrapEl) {
+            this.gridWrapEl.scrollTop = 0;
+        }
+
+        this._renderGrid();
+    }
+
+    /**
+     * Update unlocked collection badges without rebuilding search/filter state.
+     * @param {string[]} unlockedIds
+     */
+    setUnlockedIds(unlockedIds) {
+        this._unlockedSet = new Set(Array.isArray(unlockedIds) ? unlockedIds : []);
+        if (!this.gridEl) return;
+
+        const cards = this.gridEl.querySelectorAll('.inventory-card');
+        cards.forEach((card) => {
+            const id = card.dataset.songId;
+            const isUnlocked = Boolean(id && this._unlockedSet.has(id));
+            const existingBadge = card.querySelector('.unlocked-badge');
+            if (isUnlocked && !existingBadge) {
+                const preview = card.querySelector('.card-preview');
+                if (preview) {
+                    const badge = document.createElement('span');
+                    badge.className = 'unlocked-badge';
+                    badge.title = 'Đã mở khóa trong bộ sưu tập';
+                    badge.textContent = '✓';
+                    preview.appendChild(badge);
+                }
+            } else if (!isUnlocked && existingBadge) {
+                existingBadge.remove();
+            }
+        });
+    }
+
+    setCollapsed(collapsed, notify = false) {
+        this._isCollapsed = Boolean(collapsed);
+        this.bodyEl?.classList.toggle('is-collapsed', this._isCollapsed);
+        this.toggleBtn?.setAttribute('aria-expanded', String(!this._isCollapsed));
+        if (this.toggleLabelEl) {
+            this.toggleLabelEl.textContent = this._isCollapsed ? 'Mở rộng' : 'Thu gọn';
+        }
+        if (notify) {
+            this.onCollapseChange?.(this._isCollapsed);
+        }
+    }
+
+    setRarityFilter(rarity) {
+        this._rarityFilter = String(rarity || 'ALL').toUpperCase();
+        this.rarityButtons.forEach((btn) => {
+            const isActive = (btn.dataset.rarity || 'ALL').toUpperCase() === this._rarityFilter;
+            btn.classList.toggle('active', isActive);
+            btn.setAttribute('aria-pressed', String(isActive));
+        });
+        this._renderGrid();
+    }
+
+    resetFilters() {
+        this._searchQuery = '';
+        if (this.searchInput) {
+            this.searchInput.value = '';
+        }
+        this._updateClearSearchVisibility();
+        this.setRarityFilter('ALL');
+    }
+
+    _updateClearSearchVisibility() {
+        this.clearSearchBtn?.classList.toggle('hidden', !this._searchQuery.trim());
+    }
+
+    _getFilteredSongs() {
+        const query = normalizeText(this._searchQuery);
+        return this._songs.filter((song) => {
+            if (!song) return false;
+
+            if (this._rarityFilter !== 'ALL') {
+                const songRarity = String(song.rarity || 'PURPLE').toUpperCase();
+                if (songRarity !== this._rarityFilter) return false;
+            }
+
+            if (query) {
+                const haystack = normalizeText(
+                    `${song.title || ''} ${song.artist || ''} ${song.group || ''}`
+                );
+                if (!haystack.includes(query)) return false;
+            }
+
+            return true;
+        });
+    }
+
+    _syncExpandAllButton(filteredCount) {
+        if (!this.expandAllBtn || !this.gridWrapEl) return;
+        const count = typeof filteredCount === 'number' ? filteredCount : this._getFilteredSongs().length;
+
+        if (count <= 10) {
+            this.expandAllBtn.classList.add('hidden');
+            this.gridWrapEl.classList.remove('is-expanded');
+            return;
+        }
+
+        this.expandAllBtn.classList.remove('hidden');
+        this.gridWrapEl.classList.toggle('is-expanded', this._isExpanded);
+        this.expandAllBtn.textContent = this._isExpanded
+            ? 'Thu gọn danh sách'
+            : `Mở rộng toàn bộ (${count} bài)`;
+    }
+
+    _createInventoryCard(song) {
+        const rarity = String(song.rarity || 'PURPLE').toUpperCase();
+        const card = document.createElement('div');
+        card.className = `inventory-card ${getRarityClass(rarity)}`;
+        card.tabIndex = 0;
+        card.setAttribute('role', 'button');
+        card.setAttribute('aria-label', `Nghe thử ${song.title || ''} - ${song.artist || ''}`.trim());
+        card.dataset.songId = song.id || '';
+
+        const preview = document.createElement('div');
+        preview.className = 'card-preview';
+
+        const thumbWrap = document.createElement('div');
+        thumbWrap.className = 'thumb-wrap is-loading';
+
+        const img = document.createElement('img');
+        img.alt = `${song.title || 'Song'} - ${song.artist || ''}`.trim();
+        img.loading = 'lazy';
+        img.decoding = 'async';
+
+        const playOverlay = document.createElement('div');
+        playOverlay.className = 'card-play-overlay';
+        const playIcon = document.createElement('span');
+        playIcon.className = 'card-play-icon';
+        playIcon.setAttribute('aria-hidden', 'true');
+        playIcon.textContent = '▶';
+        playOverlay.appendChild(playIcon);
+
+        thumbWrap.appendChild(img);
+        thumbWrap.appendChild(playOverlay);
+        preview.appendChild(thumbWrap);
+
+        // Unlocked badge
+        if (song.id && this._unlockedSet.has(song.id)) {
+            const badge = document.createElement('span');
+            badge.className = 'unlocked-badge';
+            badge.title = 'Đã mở khóa trong bộ sưu tập';
+            badge.textContent = '✓';
+            preview.appendChild(badge);
+        }
+
+        card.appendChild(preview);
+
+        // Fast 16:9 mqdefault thumbnail with fallback & shimmer cleanup
+        bindThumbnail(img, thumbWrap, song.youtubeId || '', 'mqdefault');
+
+        const details = document.createElement('div');
+        details.className = 'card-details';
+
+        // Only render .card-group when distinct from artist (fixes US-UK duplicate lines)
+        const displayGroup = getDisplayGroup(song);
+        if (displayGroup) {
+            const groupEl = document.createElement('div');
+            groupEl.className = 'card-group';
+            groupEl.textContent = displayGroup;
+            details.appendChild(groupEl);
+        }
+
+        const titleEl = document.createElement('h3');
+        titleEl.className = 'card-title';
+        titleEl.textContent = song.title || 'Unknown';
+        titleEl.title = song.title || '';
+        details.appendChild(titleEl);
+
+        const footer = document.createElement('div');
+        footer.className = 'card-footer';
+
+        const artistEl = document.createElement('span');
+        artistEl.className = 'card-artist';
+        artistEl.textContent = song.artist || '';
+        artistEl.title = song.artist || '';
+
+        const badgeEl = document.createElement('span');
+        badgeEl.className = 'card-badge';
+        badgeEl.textContent = rarity;
+
+        footer.appendChild(artistEl);
+        footer.appendChild(badgeEl);
+        details.appendChild(footer);
+        card.appendChild(details);
+
+        return card;
+    }
+
+    _renderGrid() {
+        if (!this.gridEl) return;
+
+        const filtered = this._getFilteredSongs();
+        const total = this._songs.length;
+
+        if (this.countEl) {
+            this.countEl.textContent =
+                filtered.length === total
+                    ? `${total} bài hát`
+                    : `${filtered.length} / ${total} bài hát`;
+        }
+
+        this.gridEl.innerHTML = '';
+
+        if (filtered.length === 0) {
+            const empty = document.createElement('div');
+            empty.className = 'inventory-empty';
+
+            const msg = document.createElement('p');
+            msg.style.margin = '0 0 12px';
+            msg.textContent =
+                total === 0
+                    ? 'Hòm nhạc này chưa có bài hát nào. Hãy tạo hòm tự chọn để bắt đầu!'
+                    : 'Không tìm thấy bài hát phù hợp với từ khóa hoặc bộ lọc độ hiếm.';
+            empty.appendChild(msg);
+
+            if (total > 0) {
+                const resetBtn = document.createElement('button');
+                resetBtn.type = 'button';
+                resetBtn.className = 'btn-secondary';
+                resetBtn.dataset.action = 'reset-filters';
+                resetBtn.textContent = '↺ Đặt lại bộ lọc';
+                empty.appendChild(resetBtn);
+            }
+
+            this.gridEl.appendChild(empty);
+            this._syncExpandAllButton(0);
+            return;
+        }
+
+        const frag = document.createDocumentFragment();
+        for (const song of filtered) {
+            frag.appendChild(this._createInventoryCard(song));
+        }
+        this.gridEl.appendChild(frag);
+
+        this._syncExpandAllButton(filtered.length);
+    }
+}
+
+export default InventoryController;

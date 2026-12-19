@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <defs>
+    <linearGradient id="canvasBg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0f18"/>
+      <stop offset="50%" stop-color="#090b10"/>
+      <stop offset="100%" stop-color="#111625"/>
+    </linearGradient>
+    <radialGradient id="blueGlow" cx="25%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="goldGlow" cx="72%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#ffd700" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#ffd700" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpleGlow" cx="85%" cy="18%" r="45%">
+      <stop offset="0%" stop-color="#8847ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#8847ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="titleGrad" x1="100" y1="100" x2="860" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="52%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#ffd700"/>
+    </linearGradient>
+    <linearGradient id="goldBar" x1="0" y1="0" x2="210" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#ffd700"/>
+      <stop offset="100%" stop-color="#fef08a"/>
+    </linearGradient>
+    <filter id="cardGlowGold" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="14" flood-color="#ffd700" flood-opacity="0.38"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#canvasBg)"/>
+  <rect width="1200" height="630" fill="url(#blueGlow)"/>
+  <rect width="1200" height="630" fill="url(#purpleGlow)"/>
+  <rect width="1200" height="630" fill="url(#goldGlow)"/>
+
+  <!-- Subtle Outer Frame -->
+  <rect x="28" y="28" width="1144" height="574" rx="26" stroke="#334155" stroke-opacity="0.45" stroke-width="2"/>
+
+  <!-- Brand Pill -->
+  <rect x="86" y="76" width="286" height="40" rx="20" fill="#151b26" stroke="#ffd700" stroke-opacity="0.5"/>
+  <text x="112" y="102" fill="#fde047" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" letter-spacing="1.5">MUSIC GACHA ROULETTE</text>
+
+  <!-- Main Heading -->
+  <text x="86" y="196" fill="url(#titleGrad)" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="74" font-weight="900" letter-spacing="2">HÔM NAY NGHE GÌ?</text>
+
+  <!-- Subtitle -->
+  <text x="86" y="248" fill="#94a3b8" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="26" font-weight="600">Mở hòm nhạc phong cách CS:GO • K-POP • V-POP • VIET-RAP • US-UK • CHILL • FOCUS</text>
+
+  <!-- Mock Reel Window -->
+  <rect x="86" y="302" width="1028" height="224" rx="20" fill="#07090e" stroke="#334155" stroke-width="2"/>
+
+  <!-- Card 1: PURPLE -->
+  <g transform="translate(124, 330)">
+    <rect width="180" height="168" rx="14" fill="#151b26" stroke="#8847ff" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="12" y="12" width="156" height="86" rx="8" fill="#1e2738"/>
+    <rect x="12" y="112" width="110" height="12" rx="4" fill="#e2e8f0" fill-opacity="0.85"/>
+    <rect x="12" y="132" width="72" height="9" rx="4" fill="#64748b"/>
+    <text x="122" y="143" fill="#b794ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="800">PURPLE</text>
+    <rect x="0" y="162" width="180" height="6" rx="3" fill="#8847ff"/>
+  </g>
+
+  <!-- Card 2: PINK -->
+  <g transform="translate(318, 330)">
+    <rect width="180" height="168" rx="14" fill="#151b26" stroke="#d32ce6" stroke-opacity="0.6" stroke-width="1.5"/>
+    <rect x="12" y="12" width="156" height="86" rx="8" fill="#231c33"/>
+    <rect x="12" y="112" width="124" height="12" rx="4" fill="#f1f5f9" fill-opacity="0.9"/>
+    <rect x="12" y="132" width="84" height="9" rx="4" fill="#64748b"/>
+    <text x="136" y="143" fill="#f472ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="800">PINK</text>
+    <rect x="0" y="162" width="180" height="6" rx="3" fill="#d32ce6"/>
+  </g>
+
+  <!-- Card 3: CENTER GOLD WINNER -->
+  <g transform="translate(510, 322)" filter="url(#cardGlowGold)">
+    <rect width="184" height="184" rx="16" fill="#1b1a14" stroke="#ffd700" stroke-width="2.5"/>
+    <rect x="12" y="12" width="160" height="94" rx="10" fill="#2b2412"/>
+    <circle cx="92" cy="59" r="24" fill="#ffd700" fill-opacity="0.92"/>
+    <path d="M86 49L103 59L86 69V49Z" fill="#090b10"/>
+    <rect x="12" y="120" width="136" height="13" rx="4" fill="#ffffff"/>
+    <rect x="12" y="142" width="86" height="10" rx="4" fill="#cbd5e1" fill-opacity="0.75"/>
+    <text x="136" y="154" fill="#ffd700" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="900">GOLD</text>
+    <rect x="0" y="177" width="184" height="7" rx="3" fill="url(#goldBar)"/>
+  </g>
+
+  <!-- Card 4: RED -->
+  <g transform="translate(708, 330)">
+    <rect width="180" height="168" rx="14" fill="#151b26" stroke="#eb4b4b" stroke-opacity="0.65" stroke-width="1.5"/>
+    <rect x="12" y="12" width="156" height="86" rx="8" fill="#2c1920"/>
+    <rect x="12" y="112" width="118" height="12" rx="4" fill="#f1f5f9" fill-opacity="0.9"/>
+    <rect x="12" y="132" width="76" height="9" rx="4" fill="#64748b"/>
+    <text x="142" y="143" fill="#ff7b7b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="800">RED</text>
+    <rect x="0" y="162" width="180" height="6" rx="3" fill="#eb4b4b"/>
+  </g>
+
+  <!-- Card 5: PURPLE -->
+  <g transform="translate(902, 330)">
+    <rect width="180" height="168" rx="14" fill="#151b26" stroke="#8847ff" stroke-opacity="0.55" stroke-width="1.5"/>
+    <rect x="12" y="12" width="156" height="86" rx="8" fill="#1c2233"/>
+    <rect x="12" y="112" width="106" height="12" rx="4" fill="#e2e8f0" fill-opacity="0.85"/>
+    <rect x="12" y="132" width="70" height="9" rx="4" fill="#64748b"/>
+    <text x="122" y="143" fill="#b794ff" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="800">PURPLE</text>
+    <rect x="0" y="162" width="180" height="6" rx="3" fill="#8847ff"/>
+  </g>
+
+  <!-- Center Golden Pointer Needle -->
+  <line x1="602" y1="296" x2="602" y2="532" stroke="#ffd700" stroke-width="3"/>
+  <polygon points="588,292 616,292 602,312" fill="#ffd700"/>
+  <polygon points="588,536 616,536 602,516" fill="#ffd700"/>
+
+  <!-- Bottom Feature Tagline -->
+  <text x="86" y="572" fill="#64748b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">🎲 Quay x1 &amp; x5 Playlist  •  ⭐ Bảo hiểm GOLD (Pity 10)  •  ✨ Tự tạo Hòm &amp; Chia sẻ  •  🏆 Bộ sưu tập</text>
+</svg>

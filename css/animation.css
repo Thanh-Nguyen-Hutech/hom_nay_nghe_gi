@@ -1,127 +1,160 @@
-/* =========================
-   BLUE
-========================= */
+/* ==========================================================================
+   ANIMATIONS & RARITY GLOW EFFECTS
+   Matches exact class contract: .rarity-gold, .rarity-red, .rarity-pink,
+   .rarity-purple, .rarity-blue
+   ========================================================================== */
 
-.song-card.blue {
+/* ==========================================================================
+   KEYFRAMES
+   ========================================================================== */
 
-    border-color:
-        #4b9cff;
-
-}
-
-
-/* =========================
-   PURPLE
-========================= */
-
-.song-card.purple {
-
-    border-color:
-        #9b59ff;
-
-    box-shadow:
-        0 0 10px
-        rgba(155, 89, 255, .4);
-
-}
-
-
-/* =========================
-   PINK
-========================= */
-
-.song-card.pink {
-
-    border-color:
-        #e85cff;
-
-    box-shadow:
-        0 0 10px
-        rgba(232, 92, 255, .5);
-
-}
-
-
-/* =========================
-   RED
-========================= */
-
-.song-card.red {
-
-    border-color:
-        #ff4655;
-
-    box-shadow:
-        0 0 15px
-        rgba(255, 70, 85, .6);
-
-}
-
-
-/* =========================
-   GOLD
-========================= */
-
-.song-card.gold {
-
-    border-color:
-        #ffd700;
-
-    box-shadow:
-        0 0 10px gold,
-        0 0 25px
-        rgba(255, 215, 0, .7);
-
-}
-
-.result-card {
-
-    animation:
-        resultReveal
-        .6s
-        ease-out;
-
-}
-
-
-@keyframes resultReveal {
-
+@keyframes shimmer {
     0% {
-
-        transform:
-            scale(.3);
-
-        opacity: 0;
-
+        background-position: 200% 0;
     }
-
-    60% {
-
-        transform:
-            scale(1.1);
-
-        opacity: 1;
-
-    }
-
     100% {
-
-        transform:
-            scale(1);
-
-        opacity: 1;
-
+        background-position: -200% 0;
     }
-
 }
 
-.result-card:has(
-    .result-rarity
-) {
+@keyframes goldPulse {
+    0%,
+    100% {
+        box-shadow:
+            0 0 12px rgba(255, 215, 0, 0.4),
+            0 0 28px rgba(255, 215, 0, 0.2);
+    }
+    50% {
+        box-shadow:
+            0 0 18px rgba(255, 215, 0, 0.78),
+            0 0 42px rgba(255, 215, 0, 0.42);
+    }
+}
 
+@keyframes modalPop {
+    0% {
+        opacity: 0;
+        transform: scale(0.92) translateY(14px);
+    }
+    70% {
+        opacity: 1;
+        transform: scale(1.015) translateY(-2px);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes pityGlow {
+    0%,
+    100% {
+        border-color: rgba(255, 215, 0, 0.45);
+        box-shadow: 0 0 10px rgba(255, 215, 0, 0.25);
+    }
+    50% {
+        border-color: rgba(255, 215, 0, 0.95);
+        box-shadow:
+            0 0 20px rgba(255, 215, 0, 0.55),
+            inset 0 0 12px rgba(255, 215, 0, 0.16);
+    }
+}
+
+@keyframes toastSlide {
+    0% {
+        opacity: 0;
+        transform: translateY(14px) scale(0.96);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@keyframes winnerHighlight {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.045);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* ==========================================================================
+   ACTIVE ANIMATION HOOKS
+   ========================================================================== */
+
+/* Guaranteed Pity Pulse (9/10) */
+#pityBar.is-guaranteed {
+    animation: pityGlow 1.8s ease-in-out infinite;
+}
+
+/* Gold Rarity Card Shimmer Glow */
+.song-card.rarity-gold,
+.spin5-card.rarity-gold {
+    animation: goldPulse 2.4s ease-in-out infinite;
+}
+
+/* Winner card landed pulse */
+.song-card.is-winner {
+    animation: winnerHighlight 520ms var(--ease-out) 1;
+    z-index: 4;
+}
+
+/* Result Modal Rarity Entrance & Glow */
+.modal-overlay.show .modal-content {
+    animation: modalPop 300ms var(--ease-out) both;
+}
+
+#resultModal.rarity-gold.show .modal-content {
+    border-color: rgba(255, 215, 0, 0.8);
     animation:
-        resultReveal
-        .6s
-        ease-out;
+        modalPop 300ms var(--ease-out) both,
+        goldPulse 2.4s ease-in-out 300ms infinite;
+}
 
+#resultModal.rarity-red.show .modal-content {
+    border-color: rgba(235, 75, 75, 0.72);
+    box-shadow:
+        0 20px 56px rgba(0, 0, 0, 0.78),
+        0 0 36px rgba(235, 75, 75, 0.32);
+}
+
+#resultModal.rarity-pink.show .modal-content {
+    border-color: rgba(211, 44, 230, 0.72);
+    box-shadow:
+        0 20px 56px rgba(0, 0, 0, 0.78),
+        0 0 34px rgba(211, 44, 230, 0.3);
+}
+
+#resultModal.rarity-purple.show .modal-content {
+    border-color: rgba(136, 71, 255, 0.72);
+    box-shadow:
+        0 20px 56px rgba(0, 0, 0, 0.78),
+        0 0 34px rgba(136, 71, 255, 0.3);
+}
+
+#resultModal.rarity-blue.show .modal-content {
+    border-color: rgba(56, 189, 248, 0.65);
+    box-shadow:
+        0 20px 56px rgba(0, 0, 0, 0.78),
+        0 0 28px rgba(56, 189, 248, 0.25);
+}
+
+/* ==========================================================================
+   ACCESSIBILITY: REDUCED MOTION
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
 }

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "kpop",
+    "name": "K-POP",
+    "shortName": "K-POP",
+    "icon": "💖",
+    "description": "100 bản hit K-Pop cực cháy từ NMIXX, (G)I-DLE, TWICE, IVE & NewJeans.",
+    "dataFile": "kpop.json",
+    "accentColor": "#FF2E93"
+  },
+  {
+    "id": "vpop",
+    "name": "V-POP",
+    "shortName": "V-POP",
+    "icon": "🌟",
+    "description": "50 ca khúc V-Pop quốc dân từ Sơn Tùng M-TP, Trúc Nhân, Phan Mạnh Quỳnh, Da LAB...",
+    "dataFile": "vpop.json",
+    "accentColor": "#F59E0B"
+  },
+  {
+    "id": "vietrap",
+    "name": "RAP VIỆT",
+    "shortName": "Rap Việt",
+    "icon": "🔥",
+    "description": "50 track Rap Việt chất lừ từ Đen, HIEUTHUHAI, MCK, tlinh, Low G, Binz, Obito...",
+    "dataFile": "vietrap.json",
+    "accentColor": "#EF4444"
+  },
+  {
+    "id": "usuk",
+    "name": "US-UK",
+    "shortName": "US-UK",
+    "icon": "🎧",
+    "description": "50 siêu phẩm Âu Mỹ đình đám từ Taylor Swift, The Weeknd, Bruno Mars, Billie Eilish, Adele...",
+    "dataFile": "usuk.json",
+    "accentColor": "#3B82F6"
+  },
+  {
+    "id": "chill",
+    "name": "CHILL & INDIE",
+    "shortName": "Chill",
+    "icon": "🌙",
+    "description": "24 bản nhạc Indie, Lo-Fi & Acoustic thư giãn từ Vũ., Ngọt, Chillies, Joji, Keshi, Laufey...",
+    "dataFile": "chill.json",
+    "accentColor": "#14B8A6"
+  },
+  {
+    "id": "focus",
+    "name": "FOCUS & STUDY",
+    "shortName": "Focus",
+    "icon": "🎹",
+    "description": "24 giai điệu Piano, OST & Instrumental tập trung sâu từ Hans Zimmer, Joe Hisaishi, C418, Yiruma...",
+    "dataFile": "focus.json",
+    "accentColor": "#8B5CF6"
+  }
+]
