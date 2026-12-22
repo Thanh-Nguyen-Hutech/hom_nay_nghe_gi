@@ -12,6 +12,7 @@ export const SCHEMA_VERSION = 2;
 export const STORAGE_KEY = DEFAULT_STORAGE_KEY;
 export const LEGACY_INVENTORY_KEY = 'kpop_randomizer_inventory';
 export const MAX_HISTORY = 100;
+export const DEFAULT_BGM_VOLUME = 0.32;
 export const VALID_RARITIES = ['GOLD', 'RED', 'PINK', 'PURPLE'];
 const DATE_REGEX = /^\d{4}-\d{2}-\d{2}$/;
 
@@ -125,6 +126,9 @@ export function createDefaultState() {
       lastSpinDate: null
     },
     settings: {
+      bgmEnabled: true,
+      bgmVolume: DEFAULT_BGM_VOLUME,
+      sfxEnabled: true,
       soundEnabled: true,
       noDuplicate: false,
       inventoryCollapsed: false
@@ -145,6 +149,22 @@ function deepClone(value) {
 function normalizeRarity(value) {
   const upper = typeof value === 'string' ? value.trim().toUpperCase() : '';
   return VALID_RARITIES.includes(upper) ? upper : 'PURPLE';
+}
+
+/**
+ * Clamp BGM volume strictly to [0, 1] rounded to 2 decimal places.
+ * @param {unknown} value
+ * @param {number} [fallback=DEFAULT_BGM_VOLUME]
+ * @returns {number}
+ */
+export function clampBgmVolume(value, fallback = DEFAULT_BGM_VOLUME) {
+  if (value === null || value === undefined || value === '' || typeof value === 'boolean') {
+    return fallback;
+  }
+  const num = Number(value);
+  if (!Number.isFinite(num)) return fallback;
+  const clamped = Math.max(0, Math.min(1, num));
+  return Math.round(clamped * 100) / 100;
 }
 
 function sanitizeHistoryEntry(entry) {
@@ -194,6 +214,8 @@ function sanitizeCustomCase(raw) {
       group: '',
       youtubeId: s.youtubeId,
       rarity: normalizeRarity(s.rarity),
+      subgenre: typeof s.subgenre === 'string' ? s.subgenre.trim().slice(0, 80) : '',
+      isBside: Boolean(s.isBside),
       spotifyUrl: typeof s.spotifyUrl === 'string' ? s.spotifyUrl.slice(0, 250) : ''
     });
   }
@@ -267,12 +289,22 @@ export function sanitizeState(raw) {
     };
   }
 
-  // settings
-  if (raw.settings && typeof raw.settings === 'object') {
+  // settings (backward-compatible migration from legacy `soundEnabled` -> `sfxEnabled`)
+  if (raw.settings && typeof raw.settings === 'object' && !Array.isArray(raw.settings)) {
+    const s = raw.settings;
+    const sfxEnabled = s.sfxEnabled !== undefined
+      ? Boolean(s.sfxEnabled)
+      : (s.soundEnabled !== undefined ? Boolean(s.soundEnabled) : true);
+    const bgmEnabled = s.bgmEnabled !== undefined ? Boolean(s.bgmEnabled) : true;
+    const bgmVolume = clampBgmVolume(s.bgmVolume, DEFAULT_BGM_VOLUME);
+
     base.settings = {
-      soundEnabled: raw.settings.soundEnabled !== undefined ? Boolean(raw.settings.soundEnabled) : true,
-      noDuplicate: Boolean(raw.settings.noDuplicate),
-      inventoryCollapsed: Boolean(raw.settings.inventoryCollapsed)
+      bgmEnabled,
+      bgmVolume,
+      sfxEnabled,
+      soundEnabled: sfxEnabled,
+      noDuplicate: Boolean(s.noDuplicate),
+      inventoryCollapsed: Boolean(s.inventoryCollapsed)
     };
   }
 
@@ -424,8 +456,12 @@ export class StorageService {
     const loaded = this.adapter.load();
     if (loaded) {
       const sanitized = sanitizeState(loaded);
-      // Persist upgraded schema if version changed
-      if (loaded.version !== SCHEMA_VERSION) {
+      const needsSettingsMigration = !loaded.settings
+        || loaded.settings.bgmEnabled === undefined
+        || loaded.settings.bgmVolume === undefined
+        || loaded.settings.sfxEnabled === undefined;
+      // Persist upgraded schema or newly migrated settings fields
+      if (loaded.version !== SCHEMA_VERSION || needsSettingsMigration) {
         this.adapter.save(sanitized);
       }
       return sanitized;
@@ -625,16 +661,90 @@ export class StorageService {
     };
   }
 
-  toggleSound() {
-    this._state.settings.soundEnabled = !this._state.settings.soundEnabled;
+  /**
+   * Toggle background music (BGM) enabled state.
+   * @returns {boolean}
+   */
+  toggleBgm() {
+    this._state.settings.bgmEnabled = !this._state.settings.bgmEnabled;
     this._commit();
-    return this._state.settings.soundEnabled;
+    return this._state.settings.bgmEnabled;
   }
 
-  setSoundEnabled(enabled) {
-    this._state.settings.soundEnabled = Boolean(enabled);
+  /**
+   * Explicitly set background music (BGM) enabled state.
+   * @param {boolean} enabled
+   * @returns {boolean}
+   */
+  setBgmEnabled(enabled) {
+    this._state.settings.bgmEnabled = Boolean(enabled);
     this._commit();
-    return this._state.settings.soundEnabled;
+    return this._state.settings.bgmEnabled;
+  }
+
+  /**
+   * Set BGM volume, clamped to [0, 1] and rounded to 2 decimal places.
+   * @param {number} volume
+   * @returns {number}
+   */
+  setBgmVolume(volume) {
+    this._state.settings.bgmVolume = clampBgmVolume(volume, this._state.settings.bgmVolume);
+    this._commit();
+    return this._state.settings.bgmVolume;
+  }
+
+  /**
+   * Toggle sound effects (SFX) enabled state (keeps legacy `soundEnabled` synced).
+   * @returns {boolean}
+   */
+  toggleSfx() {
+    const next = !this._state.settings.sfxEnabled;
+    this._state.settings.sfxEnabled = next;
+    this._state.settings.soundEnabled = next;
+    this._commit();
+    return next;
+  }
+
+  /**
+   * Explicitly set sound effects (SFX) enabled state (keeps legacy `soundEnabled` synced).
+   * @param {boolean} enabled
+   * @returns {boolean}
+   */
+  setSfxEnabled(enabled) {
+    const next = Boolean(enabled);
+    this._state.settings.sfxEnabled = next;
+    this._state.settings.soundEnabled = next;
+    this._commit();
+    return next;
+  }
+
+  /**
+   * Return current audio preferences snapshot.
+   * @returns {{ bgmEnabled: boolean, bgmVolume: number, sfxEnabled: boolean }}
+   */
+  getAudioSettings() {
+    return {
+      bgmEnabled: this._state.settings.bgmEnabled,
+      bgmVolume: this._state.settings.bgmVolume,
+      sfxEnabled: this._state.settings.sfxEnabled
+    };
+  }
+
+  /**
+   * Backward-compatible alias for `toggleSfx()`.
+   * @returns {boolean}
+   */
+  toggleSound() {
+    return this.toggleSfx();
+  }
+
+  /**
+   * Backward-compatible alias for `setSfxEnabled(enabled)`.
+   * @param {boolean} enabled
+   * @returns {boolean}
+   */
+  setSoundEnabled(enabled) {
+    return this.setSfxEnabled(enabled);
   }
 
   toggleNoDuplicate() {

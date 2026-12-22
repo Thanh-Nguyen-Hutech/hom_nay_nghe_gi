@@ -1,7 +1,8 @@
 /* ==========================================================================
-   ANIMATIONS & RARITY GLOW EFFECTS
+   ANIMATIONS, MOTION VFX & RARITY REVEAL EFFECTS
    Matches exact class contract: .rarity-gold, .rarity-red, .rarity-pink,
-   .rarity-purple, .rarity-blue
+   .rarity-purple, .rarity-blue, .is-spinning, .is-tick, .is-switching,
+   .is-winner, .is-active, .is-awaiting-gesture
    ========================================================================== */
 
 /* ==========================================================================
@@ -21,13 +22,124 @@
     0%,
     100% {
         box-shadow:
-            0 0 12px rgba(255, 215, 0, 0.4),
-            0 0 28px rgba(255, 215, 0, 0.2);
+            0 0 14px rgba(255, 215, 0, 0.42),
+            0 0 32px rgba(255, 215, 0, 0.22);
     }
     50% {
         box-shadow:
-            0 0 18px rgba(255, 215, 0, 0.78),
-            0 0 42px rgba(255, 215, 0, 0.42);
+            0 0 22px rgba(255, 215, 0, 0.82),
+            0 0 50px rgba(255, 215, 0, 0.45);
+    }
+}
+
+@keyframes goldBorderShimmer {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes goldRadialFlash {
+    0% {
+        opacity: 0;
+        transform: scale(0.35);
+    }
+    16% {
+        opacity: 0.94;
+        transform: scale(1.06);
+    }
+    46% {
+        opacity: 0.5;
+        transform: scale(1.3);
+    }
+    100% {
+        opacity: 0;
+        transform: scale(1.62);
+    }
+}
+
+@keyframes goldShockRing {
+    0% {
+        opacity: 0.95;
+        transform: translate(-50%, -50%) scale(0.14);
+    }
+    60% {
+        opacity: 0.45;
+        transform: translate(-50%, -50%) scale(1.35);
+    }
+    100% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(2.15);
+    }
+}
+
+@keyframes railSheen {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+@keyframes reelSpinGlow {
+    0%,
+    100% {
+        box-shadow:
+            inset 0 0 42px rgba(0, 0, 0, 0.92),
+            0 0 26px rgba(56, 189, 248, 0.22),
+            0 0 50px rgba(255, 215, 0, 0.12);
+    }
+    50% {
+        box-shadow:
+            inset 0 0 42px rgba(0, 0, 0, 0.92),
+            0 0 40px rgba(56, 189, 248, 0.36),
+            0 0 68px rgba(255, 215, 0, 0.22);
+    }
+}
+
+@keyframes pointerKick {
+    0% {
+        transform: translateX(-50%) rotate(0deg) scaleY(1);
+        filter: brightness(1);
+    }
+    30% {
+        transform: translateX(-50%) rotate(-3.5deg) scaleY(1.035);
+        filter: brightness(1.45);
+    }
+    70% {
+        transform: translateX(-50%) rotate(1.1deg) scaleY(1.01);
+        filter: brightness(1.18);
+    }
+    100% {
+        transform: translateX(-50%) rotate(0deg) scaleY(1);
+        filter: brightness(1);
+    }
+}
+
+@keyframes panelFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes bgmAwaitingPulse {
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 rgba(255, 215, 0, 0.45);
+    }
+    55% {
+        box-shadow: 0 0 0 5px rgba(255, 215, 0, 0);
     }
 }
 
@@ -43,6 +155,51 @@
     100% {
         opacity: 1;
         transform: scale(1) translateY(0);
+    }
+}
+
+@keyframes modalRevealGold {
+    0% {
+        opacity: 0;
+        transform: perspective(1200px) scale(0.8) rotateX(10deg) translateY(24px);
+    }
+    62% {
+        opacity: 1;
+        transform: perspective(1200px) scale(1.035) rotateX(-1.8deg) translateY(-3px);
+    }
+    100% {
+        opacity: 1;
+        transform: perspective(1200px) scale(1) rotateX(0deg) translateY(0);
+    }
+}
+
+@keyframes modalRevealEpic {
+    0% {
+        opacity: 0;
+        transform: perspective(1200px) rotateY(-14deg) scale(0.87) translateY(18px);
+    }
+    68% {
+        opacity: 1;
+        transform: perspective(1200px) rotateY(2.2deg) scale(1.02) translateY(-2px);
+    }
+    100% {
+        opacity: 1;
+        transform: perspective(1200px) rotateY(0deg) scale(1) translateY(0);
+    }
+}
+
+@keyframes modalRevealRare {
+    0% {
+        opacity: 0;
+        transform: perspective(1200px) rotateX(8deg) scale(0.9) translateY(16px);
+    }
+    72% {
+        opacity: 1;
+        transform: perspective(1200px) rotateX(-1deg) scale(1.012) translateY(-1px);
+    }
+    100% {
+        opacity: 1;
+        transform: perspective(1200px) rotateX(0deg) scale(1) translateY(0);
     }
 }
 
@@ -75,17 +232,101 @@
     0% {
         transform: scale(1);
     }
-    50% {
-        transform: scale(1.045);
+    45% {
+        transform: scale(1.06);
+    }
+    78% {
+        transform: scale(0.99);
     }
     100% {
-        transform: scale(1);
+        transform: scale(1.02);
     }
+}
+
+/* ==========================================================================
+   GLOBAL VFX OVERLAY LAYERS (GOLD RADIAL FLASH + CONFETTI CANVAS)
+   ========================================================================== */
+
+.gold-flash-overlay,
+#goldFlashOverlay {
+    position: fixed;
+    inset: 0;
+    z-index: var(--z-vfx-flash);
+    pointer-events: none;
+    opacity: 0;
+    visibility: hidden;
+    background: radial-gradient(
+        circle at 50% 50%,
+        rgba(255, 250, 205, 0.92) 0%,
+        rgba(255, 215, 0, 0.62) 22%,
+        rgba(245, 158, 11, 0.28) 52%,
+        rgba(255, 215, 0, 0) 78%
+    );
+    will-change: transform, opacity;
+}
+
+.gold-flash-overlay::after,
+#goldFlashOverlay::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: min(72vw, 540px);
+    height: min(72vw, 540px);
+    border-radius: 50%;
+    border: 3px solid rgba(255, 236, 140, 0.9);
+    box-shadow:
+        0 0 36px rgba(255, 215, 0, 0.8),
+        inset 0 0 28px rgba(255, 215, 0, 0.45);
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.14);
+    pointer-events: none;
+}
+
+.gold-flash-overlay.is-active,
+#goldFlashOverlay.is-active {
+    visibility: visible;
+    animation: goldRadialFlash 850ms var(--ease-out) forwards;
+}
+
+.gold-flash-overlay.is-active::after,
+#goldFlashOverlay.is-active::after {
+    animation: goldShockRing 780ms var(--ease-out) forwards;
+}
+
+.confetti-canvas,
+#confettiCanvas {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+    z-index: var(--z-vfx-confetti);
+    pointer-events: none;
+    display: block;
 }
 
 /* ==========================================================================
    ACTIVE ANIMATION HOOKS
    ========================================================================== */
+
+/* BGM Awaiting First User Gesture Pulse */
+#bgmToggleBtn.is-awaiting-gesture {
+    animation: bgmAwaitingPulse 1.8s ease-in-out infinite;
+}
+
+/* Reel Spinning Ambient Glow */
+.case-container.is-spinning .reel-window {
+    animation: reelSpinGlow 1.35s ease-in-out infinite;
+}
+
+/* Smooth Genre Tab-Switch Transition */
+#reel.is-switching,
+.reel.is-switching,
+#inventory.is-switching,
+.inventory-grid.is-switching,
+.inventory-body.is-switching {
+    animation: panelFadeIn 280ms var(--ease-out) both;
+}
 
 /* Guaranteed Pity Pulse (9/10) */
 #pityBar.is-guaranteed {
@@ -100,8 +341,8 @@
 
 /* Winner card landed pulse */
 .song-card.is-winner {
-    animation: winnerHighlight 520ms var(--ease-out) 1;
-    z-index: 4;
+    animation: winnerHighlight 560ms var(--ease-out) forwards;
+    z-index: 5;
 }
 
 /* Result Modal Rarity Entrance & Glow */
@@ -110,38 +351,41 @@
 }
 
 #resultModal.rarity-gold.show .modal-content {
-    border-color: rgba(255, 215, 0, 0.8);
     animation:
-        modalPop 300ms var(--ease-out) both,
-        goldPulse 2.4s ease-in-out 300ms infinite;
+        modalRevealGold 480ms var(--ease-out) both,
+        goldPulse 2.4s ease-in-out 480ms infinite;
 }
 
 #resultModal.rarity-red.show .modal-content {
-    border-color: rgba(235, 75, 75, 0.72);
+    border-color: rgba(235, 75, 75, 0.78);
     box-shadow:
-        0 20px 56px rgba(0, 0, 0, 0.78),
-        0 0 36px rgba(235, 75, 75, 0.32);
+        0 22px 60px rgba(0, 0, 0, 0.8),
+        0 0 42px rgba(235, 75, 75, 0.36);
+    animation: modalRevealEpic 440ms var(--ease-out) both;
 }
 
 #resultModal.rarity-pink.show .modal-content {
-    border-color: rgba(211, 44, 230, 0.72);
+    border-color: rgba(211, 44, 230, 0.78);
     box-shadow:
-        0 20px 56px rgba(0, 0, 0, 0.78),
-        0 0 34px rgba(211, 44, 230, 0.3);
+        0 22px 60px rgba(0, 0, 0, 0.8),
+        0 0 40px rgba(211, 44, 230, 0.34);
+    animation: modalRevealEpic 440ms var(--ease-out) both;
 }
 
 #resultModal.rarity-purple.show .modal-content {
-    border-color: rgba(136, 71, 255, 0.72);
+    border-color: rgba(136, 71, 255, 0.76);
     box-shadow:
-        0 20px 56px rgba(0, 0, 0, 0.78),
-        0 0 34px rgba(136, 71, 255, 0.3);
+        0 22px 60px rgba(0, 0, 0, 0.8),
+        0 0 38px rgba(136, 71, 255, 0.34);
+    animation: modalRevealRare 380ms var(--ease-out) both;
 }
 
 #resultModal.rarity-blue.show .modal-content {
-    border-color: rgba(56, 189, 248, 0.65);
+    border-color: rgba(56, 189, 248, 0.68);
     box-shadow:
-        0 20px 56px rgba(0, 0, 0, 0.78),
-        0 0 28px rgba(56, 189, 248, 0.25);
+        0 22px 60px rgba(0, 0, 0, 0.8),
+        0 0 30px rgba(56, 189, 248, 0.28);
+    animation: modalRevealRare 360ms var(--ease-out) both;
 }
 
 /* ==========================================================================
@@ -156,5 +400,40 @@
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
         scroll-behavior: auto !important;
+    }
+
+    /* Disable rapid fullscreen flash, rail motion sheen, pointer kick, and 3D modal flip */
+    .gold-flash-overlay,
+    #goldFlashOverlay,
+    .gold-flash-overlay.is-active,
+    #goldFlashOverlay.is-active {
+        display: none !important;
+        animation: none !important;
+    }
+
+    .pointer.is-tick {
+        animation: none !important;
+        transform: translateX(-50%) !important;
+    }
+
+    .pointer.is-tick::before,
+    .pointer.is-tick::after {
+        transform: translateX(-50%) !important;
+    }
+
+    .case-container.is-spinning::before,
+    .case-container.is-spinning::after,
+    .case-container.is-decelerating::before,
+    .case-container.is-decelerating::after {
+        animation: none !important;
+    }
+
+    #resultModal.rarity-gold .modal-content::before {
+        animation: none !important;
+    }
+
+    #resultModal.show .modal-content {
+        animation: none !important;
+        transform: none !important;
     }
 }

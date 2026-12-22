@@ -6,6 +6,7 @@
  * - Collection unlocked checkmarks + mqdefault 16:9 thumbnails with shimmer cleanup
  */
 
+import { getCaseSubgenres } from './services/dataService.js';
 import {
     bindThumbnail,
     getDisplayGroup,
@@ -33,6 +34,7 @@ export class InventoryController {
         this.searchInput = document.getElementById('inventorySearch');
         this.clearSearchBtn = document.getElementById('clearSearchBtn');
         this.rarityButtons = Array.from(document.querySelectorAll('.rarity-filter-btn'));
+        this.subgenreFiltersEl = document.getElementById('subgenreFilters');
 
         this.gridWrapEl = document.getElementById('inventoryGridWrap');
         this.gridEl = document.getElementById('inventory');
@@ -43,8 +45,11 @@ export class InventoryController {
         this._unlockedSet = new Set();
         this._searchQuery = '';
         this._rarityFilter = 'ALL';
+        this._subgenreFilter = 'ALL';
+        this._availableSubgenres = [];
         this._isCollapsed = false;
         this._isExpanded = false;
+        this._switchTimer = null;
 
         this._bindEvents();
     }
@@ -79,6 +84,14 @@ export class InventoryController {
                 const rarity = btn.dataset.rarity || 'ALL';
                 this.setRarityFilter(rarity);
             });
+        });
+
+        // Subgenre filter chips (event delegation)
+        this.subgenreFiltersEl?.addEventListener('click', (e) => {
+            const btn = e.target.closest('.subgenre-filter-btn');
+            if (!btn) return;
+            const subgenre = btn.dataset.subgenre || 'ALL';
+            this.setSubgenreFilter(subgenre);
         });
 
         // Expand / Collapse full scrollable grid
@@ -139,13 +152,35 @@ export class InventoryController {
                 : 'Vật phẩm trong hòm';
         }
 
-        // Reset scroll & expand state on case switch for tidy layout
+        // Reset subgenre, scroll & expand state on case switch for tidy layout
+        this._subgenreFilter = 'ALL';
+        this._availableSubgenres = getCaseSubgenres(this._songs);
+        this._renderSubgenreFilters();
+
         this._isExpanded = false;
         if (this.gridWrapEl) {
             this.gridWrapEl.scrollTop = 0;
         }
 
         this._renderGrid();
+    }
+
+    /**
+     * Trigger smooth fade/slide transition on #inventory when switching genre tabs.
+     */
+    triggerSwitchTransition() {
+        if (!this.gridEl) return;
+        if (this._switchTimer !== null) {
+            clearTimeout(this._switchTimer);
+            this._switchTimer = null;
+        }
+        this.gridEl.classList.remove('is-switching');
+        void this.gridEl.offsetWidth;
+        this.gridEl.classList.add('is-switching');
+        this._switchTimer = setTimeout(() => {
+            this._switchTimer = null;
+            this.gridEl?.classList.remove('is-switching');
+        }, 320);
     }
 
     /**
@@ -198,12 +233,66 @@ export class InventoryController {
         this._renderGrid();
     }
 
+    setSubgenreFilter(subgenre) {
+        this._subgenreFilter = subgenre && subgenre !== 'ALL' ? String(subgenre) : 'ALL';
+        this._syncSubgenreButtons();
+        this._renderGrid();
+    }
+
+    _renderSubgenreFilters() {
+        if (!this.subgenreFiltersEl) return;
+
+        if (this._availableSubgenres.length === 0) {
+            this.subgenreFiltersEl.innerHTML = '';
+            this.subgenreFiltersEl.classList.add('hidden');
+            return;
+        }
+
+        this.subgenreFiltersEl.classList.remove('hidden');
+        this.subgenreFiltersEl.innerHTML = '';
+
+        const frag = document.createDocumentFragment();
+
+        const allBtn = document.createElement('button');
+        allBtn.type = 'button';
+        allBtn.className = 'subgenre-filter-btn active';
+        allBtn.dataset.subgenre = 'ALL';
+        allBtn.setAttribute('aria-pressed', 'true');
+        allBtn.textContent = 'Tất cả nhánh';
+        frag.appendChild(allBtn);
+
+        for (const subgenre of this._availableSubgenres) {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'subgenre-filter-btn';
+            btn.dataset.subgenre = subgenre;
+            btn.setAttribute('aria-pressed', 'false');
+            btn.textContent = subgenre;
+            frag.appendChild(btn);
+        }
+
+        this.subgenreFiltersEl.appendChild(frag);
+        this._syncSubgenreButtons();
+    }
+
+    _syncSubgenreButtons() {
+        if (!this.subgenreFiltersEl) return;
+        const buttons = this.subgenreFiltersEl.querySelectorAll('.subgenre-filter-btn');
+        buttons.forEach((btn) => {
+            const isActive = (btn.dataset.subgenre || 'ALL') === this._subgenreFilter;
+            btn.classList.toggle('active', isActive);
+            btn.setAttribute('aria-pressed', String(isActive));
+        });
+    }
+
     resetFilters() {
         this._searchQuery = '';
+        this._subgenreFilter = 'ALL';
         if (this.searchInput) {
             this.searchInput.value = '';
         }
         this._updateClearSearchVisibility();
+        this._syncSubgenreButtons();
         this.setRarityFilter('ALL');
     }
 
@@ -221,9 +310,14 @@ export class InventoryController {
                 if (songRarity !== this._rarityFilter) return false;
             }
 
+            if (this._subgenreFilter !== 'ALL') {
+                const songSub = typeof song.subgenre === 'string' ? song.subgenre.trim() : '';
+                if (songSub !== this._subgenreFilter) return false;
+            }
+
             if (query) {
                 const haystack = normalizeText(
-                    `${song.title || ''} ${song.artist || ''} ${song.group || ''}`
+                    `${song.title || ''} ${song.artist || ''} ${song.group || ''} ${song.subgenre || ''}`
                 );
                 if (!haystack.includes(query)) return false;
             }
@@ -313,6 +407,25 @@ export class InventoryController {
         titleEl.title = song.title || '';
         details.appendChild(titleEl);
 
+        const rawSubgenre = typeof song.subgenre === 'string' ? song.subgenre.trim() : '';
+        if (rawSubgenre || song.isBside) {
+            let subLabel = rawSubgenre;
+            if (song.isBside) {
+                if (!subLabel) {
+                    subLabel = 'B-side';
+                } else if (!/b-?side/i.test(subLabel)) {
+                    subLabel = `${subLabel} • B-side`;
+                }
+            }
+            if (subLabel) {
+                const subEl = document.createElement('span');
+                subEl.className = 'card-subgenre';
+                subEl.textContent = subLabel;
+                subEl.title = subLabel;
+                details.appendChild(subEl);
+            }
+        }
+
         const footer = document.createElement('div');
         footer.className = 'card-footer';
 
@@ -357,7 +470,7 @@ export class InventoryController {
             msg.textContent =
                 total === 0
                     ? 'Hòm nhạc này chưa có bài hát nào. Hãy tạo hòm tự chọn để bắt đầu!'
-                    : 'Không tìm thấy bài hát phù hợp với từ khóa hoặc bộ lọc độ hiếm.';
+                    : 'Không tìm thấy bài hát phù hợp với từ khóa hoặc bộ lọc hiện tại.';
             empty.appendChild(msg);
 
             if (total > 0) {

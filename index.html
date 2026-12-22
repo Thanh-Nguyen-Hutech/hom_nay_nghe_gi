@@ -58,9 +58,14 @@
                 <button id="openCustomCaseBtn" class="header-btn" type="button">
                     ✨ Tạo Hòm
                 </button>
-                <button id="soundToggleBtn" class="header-btn icon-btn" type="button" aria-label="Bật hoặc tắt âm thanh" aria-pressed="true" title="Âm thanh: Bật">
-                    🔊
-                </button>
+                <div id="audioControls" class="audio-controls" role="group" aria-label="Điều khiển âm thanh">
+                    <button id="bgmToggleBtn" class="audio-btn is-active" type="button" aria-label="Bật hoặc tắt nhạc nền" aria-pressed="true" title="Nhạc nền: Bật">🎵</button>
+                    <div class="bgm-volume-wrap">
+                        <input id="bgmVolumeSlider" class="bgm-volume-slider" type="range" min="0" max="100" value="32" aria-label="Âm lượng nhạc nền" title="Âm lượng nhạc nền">
+                    </div>
+                    <span class="audio-divider" aria-hidden="true"></span>
+                    <button id="sfxToggleBtn" class="audio-btn is-active" type="button" aria-label="Bật hoặc tắt hiệu ứng âm thanh" aria-pressed="true" title="Hiệu ứng (SFX): Bật">🔊</button>
+                </div>
                 <a id="githubLink" class="github-link" href="https://github.com/thanh-nguyen-hutech/hom_nay_nghe_gi" target="_blank" rel="noopener noreferrer">
                     ⭐ Star on GitHub
                 </a>
@@ -167,6 +172,8 @@
                         <button class="rarity-filter-btn" type="button" data-rarity="PURPLE" aria-pressed="false">PURPLE</button>
                     </div>
                 </div>
+
+                <div id="subgenreFilters" class="subgenre-filters hidden" role="group" aria-label="Lọc theo nhánh thể loại"></div>
 
                 <div id="inventoryGridWrap" class="inventory-grid-wrap">
                     <div id="inventory" class="inventory-grid">
@@ -487,6 +494,10 @@
             <p class="footer-subtext">Khám phá ngẫu nhiên K-Pop, V-Pop, Viet-Rap, US-UK, Chill &amp; Focus mỗi ngày.</p>
         </div>
     </footer>
+
+    <!-- Global Rarity VFX Layers -->
+    <div id="goldFlashOverlay" class="gold-flash-overlay" aria-hidden="true"></div>
+    <canvas id="confettiCanvas" class="confetti-canvas" aria-hidden="true"></canvas>
 
     <!-- Toast Notification Container -->
     <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>

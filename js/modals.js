@@ -27,6 +27,7 @@ import {
     getRarityClass,
     showToast
 } from './utils.js';
+import { triggerGoldReveal } from './vfx.js';
 
 const RARITY_CLASSES = ['rarity-gold', 'rarity-red', 'rarity-pink', 'rarity-purple', 'rarity-blue'];
 
@@ -36,21 +37,28 @@ export class ModalController {
      *   onSpinFiveAgain?: () => void,
      *   onStateRestored?: () => void,
      *   onCustomCaseSaved?: (customCase: { name: string, songs: Array<object> }) => void,
-     *   onCustomCaseReset?: () => void
+     *   onCustomCaseReset?: () => void,
+     *   onResultOpen?: (song: object, meta: { hasValidYt: boolean, isPreview: boolean, isPity: boolean }) => void,
+     *   onResultClose?: () => void
      * }} [callbacks={}]
      */
     constructor({
         onSpinFiveAgain,
         onStateRestored,
         onCustomCaseSaved,
-        onCustomCaseReset
+        onCustomCaseReset,
+        onResultOpen,
+        onResultClose
     } = {}) {
         this.onSpinFiveAgain = onSpinFiveAgain;
         this.onStateRestored = onStateRestored;
         this.onCustomCaseSaved = onCustomCaseSaved;
         this.onCustomCaseReset = onCustomCaseReset;
+        this.onResultOpen = onResultOpen;
+        this.onResultClose = onResultClose;
 
         this._openStack = [];
+        this._isResultOpen = false;
         this._currentPlaylistUrl = '';
         this._isSavingCustomCase = false;
 
@@ -361,18 +369,33 @@ export class ModalController {
             this.acceptModalBtn.textContent = isPreview ? 'ĐÓNG XEM TRƯỚC' : 'XÁC NHẬN';
         }
 
+        this._isResultOpen = true;
         this._pushModal(this.resultModal);
+
+        // Smart Audio Ducking hook when #resultModal opens with YouTube player
+        this.onResultOpen?.(song, { hasValidYt, isPreview, isPity });
+
+        // Global GOLD reveal VFX (radial shockwave + 60fps confetti) on real GOLD spin wins
+        if (!isPreview && (rarity === 'GOLD' || isPity)) {
+            triggerGoldReveal();
+        }
     }
 
     /**
      * Close #resultModal and reliably stop YouTube iframe playback immediately.
      */
     closeResultModal() {
+        const wasOpen = this._isResultOpen;
+        this._isResultOpen = false;
         if (this.modalPlayer) {
             this.modalPlayer.src = 'about:blank';
             this.modalPlayer.removeAttribute('src');
         }
         this._popModal(this.resultModal);
+
+        if (wasOpen) {
+            this.onResultClose?.();
+        }
     }
 
     /* ======================================================================
@@ -536,6 +559,13 @@ export class ModalController {
         }
 
         this._pushModal(this.spinFiveModal);
+
+        const hitGold = results.some(
+            (item) => Boolean(item?.isPity) || String(item?.song?.rarity || '').toUpperCase() === 'GOLD'
+        );
+        if (hitGold) {
+            triggerGoldReveal();
+        }
     }
 
     closeSpinFiveModal() {

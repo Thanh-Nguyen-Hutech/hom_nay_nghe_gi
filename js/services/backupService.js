@@ -1,8 +1,9 @@
 /**
  * Backup Service
  * Exports and imports user state as portable, UTF-8-safe, URL-safe Base64 backup codes
- * prefixed with `HNNG2:`. Strictly validates schema, sanitizes types/bounds, supports
- * v1 -> v2 migration, and never mutates existing state on failure.
+ * prefixed with `HNNG2:`. Strictly validates schema, sanitizes types/bounds, preserves
+ * BGM + SFX audio settings (`bgmEnabled`, `bgmVolume`, `sfxEnabled`), supports legacy
+ * `soundEnabled` and v1 -> v2 migration, and never mutates existing state on failure.
  */
 
 import { SCHEMA_VERSION, sanitizeState } from './storageService.js';
@@ -131,8 +132,11 @@ export function importBackup(code) {
   if (parsed.pityCount !== undefined && (typeof parsed.pityCount !== 'number' || Number.isNaN(parsed.pityCount))) {
     return { ok: false, error: 'Trường pityCount trong mã sao lưu không hợp lệ.' };
   }
+  if (parsed.settings !== undefined && (!parsed.settings || typeof parsed.settings !== 'object' || Array.isArray(parsed.settings))) {
+    return { ok: false, error: 'Trường settings trong mã sao lưu bị hỏng.' };
+  }
 
-  // Sanitize & migrate cleanly to SCHEMA_VERSION = 2
+  // Sanitize & migrate cleanly to SCHEMA_VERSION = 2 (including legacy soundEnabled -> sfxEnabled + bgm defaults)
   const migratedState = sanitizeState(parsed);
   migratedState.version = SCHEMA_VERSION;
 

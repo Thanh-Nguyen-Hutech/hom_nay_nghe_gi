@@ -11,6 +11,7 @@ import {
     decodeCustomCaseFromUrlParam,
     fetchBatchYoutubeMetadata
 } from './services/customCaseService.js';
+import { bgmEngine } from './bgm.js';
 import { soundEngine } from './sound.js';
 import { ReelController } from './reel.js';
 import { InventoryController } from './inventory.js';
@@ -24,12 +25,16 @@ class App {
         this.caseManifest = [];
         this.totalBuiltInSongs = 298;
         this._switchToken = 0;
+        this._hasInitialModeRendered = false;
 
         // DOM references
         this.streakBadge = document.getElementById('streakBadge');
         this.openCollectionBtn = document.getElementById('openCollectionBtn');
         this.openCustomCaseBtn = document.getElementById('openCustomCaseBtn');
-        this.soundToggleBtn = document.getElementById('soundToggleBtn');
+        this.audioControls = document.getElementById('audioControls');
+        this.bgmToggleBtn = document.getElementById('bgmToggleBtn');
+        this.bgmVolumeSlider = document.getElementById('bgmVolumeSlider');
+        this.sfxToggleBtn = document.getElementById('sfxToggleBtn');
         this.openAboutBtn = document.getElementById('openAboutBtn');
 
         this.modeButtons = Array.from(document.querySelectorAll('.mode-btn'));
@@ -56,16 +61,37 @@ class App {
             onSpinFiveAgain: () => this.handleSpinFive(),
             onStateRestored: () => this._handleStateRestored(),
             onCustomCaseSaved: () => this._handleCustomCaseSaved(),
-            onCustomCaseReset: () => this._handleCustomCaseReset()
+            onCustomCaseReset: () => this._handleCustomCaseReset(),
+            onResultOpen: (_song, { hasValidYt }) => {
+                if (hasValidYt) {
+                    bgmEngine.duck();
+                }
+            },
+            onResultClose: () => {
+                bgmEngine.unduck();
+            }
         });
     }
 
     async init() {
         this._bindEvents();
 
-        // Hydrate saved state & settings
+        // Hydrate saved state & independent audio settings (BGM + SFX)
         const state = storageService.getState();
-        soundEngine.setEnabled(state.settings.soundEnabled);
+        const audioSettings = storageService.getAudioSettings();
+        soundEngine.setEnabled(audioSettings.sfxEnabled);
+        bgmEngine.init({
+            enabled: audioSettings.bgmEnabled,
+            volume: audioSettings.bgmVolume,
+            onStateChange: () => this._updateAudioUI()
+        });
+
+        // Lightweight read-only QA / diagnostics hook
+        window.__HNNG_AUDIO__ = Object.freeze({
+            getBgmState: () => bgmEngine.getState(),
+            getSfxEnabled: () => soundEngine.isEnabled()
+        });
+
         this.inventory.setCollapsed(state.settings.inventoryCollapsed, false);
 
         if (state.customCase && Array.isArray(state.customCase.songs) && state.customCase.songs.length > 0) {
@@ -119,15 +145,43 @@ class App {
             this.modals.openAboutModal();
         });
 
-        this.soundToggleBtn?.addEventListener('click', () => {
-            const enabled = storageService.toggleSound();
+        // Independent Audio Controls: BGM Toggle, BGM Volume Slider, SFX Toggle
+        this.bgmToggleBtn?.addEventListener('click', () => {
+            const bgmState = bgmEngine.getState();
+            if (bgmState.enabled && bgmState.awaitingGesture) {
+                bgmEngine.unlock();
+                this._updateAudioUI();
+                showToast('🎵 Đã bật nhạc nền!', 'info', 1800);
+                return;
+            }
+
+            const enabled = storageService.toggleBgm();
+            bgmEngine.setEnabled(enabled);
+            this._updateAudioUI();
+            showToast(enabled ? '🎵 Đã bật nhạc nền' : '🔇 Đã tắt nhạc nền', 'info', 1800);
+        });
+
+        const handleVolumeChange = () => {
+            if (!this.bgmVolumeSlider) return;
+            const rawVal = Number(this.bgmVolumeSlider.value);
+            const pct = Number.isFinite(rawVal) ? Math.max(0, Math.min(100, Math.round(rawVal))) : 32;
+            const vol01 = pct / 100;
+            this.bgmVolumeSlider.style.setProperty('--vol-pct', `${pct}%`);
+            storageService.setBgmVolume(vol01);
+            bgmEngine.setVolume(vol01);
+        };
+        this.bgmVolumeSlider?.addEventListener('input', handleVolumeChange);
+        this.bgmVolumeSlider?.addEventListener('change', handleVolumeChange);
+
+        this.sfxToggleBtn?.addEventListener('click', () => {
+            const enabled = storageService.toggleSfx();
             soundEngine.setEnabled(enabled);
             if (enabled) {
                 soundEngine.unlock();
-                soundEngine.playTickSound();
+                soundEngine.playTickSound(0.75);
             }
-            this._updateSoundUI();
-            showToast(enabled ? '🔊 Đã bật âm thanh' : '🔇 Đã tắt âm thanh', 'info', 1800);
+            this._updateAudioUI();
+            showToast(enabled ? '🔊 Đã bật hiệu ứng (SFX)' : '🔇 Đã tắt hiệu ứng (SFX)', 'info', 1800);
         });
 
         // Case tabs
@@ -288,6 +342,13 @@ class App {
             unlockedIds: state.collection
         });
 
+        if (this._hasInitialModeRendered) {
+            this.reel.triggerSwitchTransition();
+            this.inventory.triggerSwitchTransition();
+        } else {
+            this._hasInitialModeRendered = true;
+        }
+
         this._updateNoDupUI();
     }
 
@@ -340,7 +401,7 @@ class App {
         this._setSpinningControlsState(true);
 
         this.reel.spinToWinner(this.currentSongs, roll.song, {
-            onTick: () => soundEngine.playTickSound(),
+            onTick: (progress) => soundEngine.playTickSound(progress),
             onComplete: () => {
                 this._setSpinningControlsState(false);
 
@@ -408,7 +469,7 @@ class App {
         this._setSpinningControlsState(true);
 
         this.reel.spinToWinner(this.currentSongs, bestItem.song, {
-            onTick: () => soundEngine.playTickSound(),
+            onTick: (progress) => soundEngine.playTickSound(progress),
             onComplete: () => {
                 this._setSpinningControlsState(false);
 
@@ -444,7 +505,10 @@ class App {
 
     _handleStateRestored() {
         const state = storageService.getState();
-        soundEngine.setEnabled(state.settings.soundEnabled);
+        const audioSettings = storageService.getAudioSettings();
+        soundEngine.setEnabled(audioSettings.sfxEnabled);
+        bgmEngine.setVolume(audioSettings.bgmVolume);
+        bgmEngine.setEnabled(audioSettings.bgmEnabled);
         this.inventory.setCollapsed(state.settings.inventoryCollapsed, false);
 
         if (state.customCase && state.customCase.songs?.length > 0) {
@@ -471,7 +535,7 @@ class App {
 
     _refreshStatusUI() {
         this._updateHeaderUI();
-        this._updateSoundUI();
+        this._updateAudioUI();
         this._updatePityUI();
         this._updateNoDupUI();
 
@@ -494,13 +558,47 @@ class App {
         }
     }
 
-    _updateSoundUI() {
-        const enabled = storageService.getState().settings.soundEnabled;
-        if (this.soundToggleBtn) {
-            this.soundToggleBtn.textContent = enabled ? '🔊' : '🔇';
-            this.soundToggleBtn.classList.toggle('is-muted', !enabled);
-            this.soundToggleBtn.setAttribute('aria-pressed', String(enabled));
-            this.soundToggleBtn.title = enabled ? 'Âm thanh: Bật' : 'Âm thanh: Tắt';
+    _updateAudioUI() {
+        const { bgmEnabled, bgmVolume, sfxEnabled } = storageService.getAudioSettings();
+        const bgmState = bgmEngine.getState();
+        const isAwaiting = bgmEnabled && bgmState.awaitingGesture;
+
+        this.audioControls?.classList.toggle('is-bgm-muted', !bgmEnabled);
+
+        if (this.bgmToggleBtn) {
+            this.bgmToggleBtn.textContent = bgmEnabled ? '🎵' : '🔇';
+            this.bgmToggleBtn.classList.toggle('is-active', bgmEnabled && !isAwaiting);
+            this.bgmToggleBtn.classList.toggle('is-muted', !bgmEnabled);
+            this.bgmToggleBtn.classList.toggle('is-awaiting-gesture', isAwaiting);
+            this.bgmToggleBtn.setAttribute('aria-pressed', String(bgmEnabled));
+
+            if (!bgmEnabled) {
+                this.bgmToggleBtn.title = 'Nhạc nền: Tắt';
+            } else if (isAwaiting) {
+                this.bgmToggleBtn.title = 'Nhấn bất kỳ đâu để bật nhạc nền';
+            } else if (bgmState.isDucked) {
+                this.bgmToggleBtn.title = 'Nhạc nền: Tạm ẩn khi đang phát video';
+            } else {
+                this.bgmToggleBtn.title = 'Nhạc nền: Bật';
+            }
+        }
+
+        if (this.bgmVolumeSlider) {
+            const pct = Math.max(0, Math.min(100, Math.round(bgmVolume * 100)));
+            if (String(this.bgmVolumeSlider.value) !== String(pct)) {
+                this.bgmVolumeSlider.value = String(pct);
+            }
+            this.bgmVolumeSlider.style.setProperty('--vol-pct', `${pct}%`);
+            this.bgmVolumeSlider.setAttribute('aria-valuetext', `${pct}%`);
+            this.bgmVolumeSlider.title = `Âm lượng nhạc nền: ${pct}%`;
+        }
+
+        if (this.sfxToggleBtn) {
+            this.sfxToggleBtn.textContent = sfxEnabled ? '🔊' : '🔇';
+            this.sfxToggleBtn.classList.toggle('is-active', sfxEnabled);
+            this.sfxToggleBtn.classList.toggle('is-muted', !sfxEnabled);
+            this.sfxToggleBtn.setAttribute('aria-pressed', String(sfxEnabled));
+            this.sfxToggleBtn.title = sfxEnabled ? 'Hiệu ứng (SFX): Bật' : 'Hiệu ứng (SFX): Tắt';
         }
     }
 

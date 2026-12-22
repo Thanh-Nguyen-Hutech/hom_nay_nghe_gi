@@ -59,16 +59,23 @@ class SoundEngine {
 
     /**
      * Crisp mechanical tick sound when a reel card passes under the golden pointer.
-     * Throttled slightly (~28ms) so very fast early ticks never distort.
+     * Throttled slightly (~26ms) so very fast early ticks never distort.
+     * As `progress` approaches 1.0 (final deceleration), pitch/presence subtly sharpens for CS:GO tension.
+     * @param {number} [progress=0] - Normalized spin progress in [0..1]
      */
-    playTickSound() {
+    playTickSound(progress = 0) {
         if (!this._enabled) return;
         const nowPerf = performance.now();
-        if (nowPerf - this._lastTickTime < 28) return;
+        if (nowPerf - this._lastTickTime < 26) return;
         this._lastTickTime = nowPerf;
 
         const ctx = this._ensureContext();
         if (!ctx) return;
+
+        const p = Number.isFinite(progress) ? Math.max(0, Math.min(1, progress)) : 0;
+        const startFreq = 1120 + p * 220;
+        const endFreq = 320 + p * 60;
+        const peakGain = 0.095 + p * 0.032;
 
         try {
             const now = ctx.currentTime;
@@ -77,19 +84,19 @@ class SoundEngine {
             const osc = ctx.createOscillator();
             const gain = ctx.createGain();
             osc.type = 'triangle';
-            osc.frequency.setValueAtTime(1180, now);
-            osc.frequency.exponentialRampToValueAtTime(340, now + 0.026);
+            osc.frequency.setValueAtTime(startFreq, now);
+            osc.frequency.exponentialRampToValueAtTime(endFreq, now + 0.026);
 
             gain.gain.setValueAtTime(0.001, now);
-            gain.gain.linearRampToValueAtTime(0.11, now + 0.002);
-            gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.032);
+            gain.gain.linearRampToValueAtTime(peakGain, now + 0.002);
+            gain.gain.exponentialRampToValueAtTime(0.0008, now + 0.034);
 
             osc.connect(gain);
             gain.connect(ctx.destination);
 
             this._trackNode(osc);
             osc.start(now);
-            osc.stop(now + 0.036);
+            osc.stop(now + 0.038);
         } catch {
             // Silently ignore audio errors
         }

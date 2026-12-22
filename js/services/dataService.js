@@ -69,6 +69,40 @@ export function getExternalLinks(song) {
 }
 
 /**
+ * Normalize a song record so metadata fields (`subgenre`, `isBside`) are always present
+ * with strict types while preserving every existing field untouched.
+ * @param {object} song
+ * @returns {object}
+ */
+export function normalizeSong(song) {
+  if (!song || typeof song !== 'object') return song;
+  return {
+    ...song,
+    subgenre: typeof song.subgenre === 'string' ? song.subgenre.trim() : '',
+    isBside: Boolean(song.isBside)
+  };
+}
+
+/**
+ * Return the distinct, sorted list of non-empty `subgenre` strings from a case's song list.
+ * Enables FE to render subgenre filter chips cleanly per case.
+ * @param {Array<{ subgenre?: string }>} songs
+ * @returns {string[]}
+ */
+export function getCaseSubgenres(songs) {
+  if (!Array.isArray(songs) || songs.length === 0) return [];
+  const seen = new Set();
+  for (const song of songs) {
+    if (!song || typeof song.subgenre !== 'string') continue;
+    const trimmed = song.subgenre.trim();
+    if (trimmed) {
+      seen.add(trimmed);
+    }
+  }
+  return Array.from(seen).sort((a, b) => a.localeCompare(b, 'vi'));
+}
+
+/**
  * DataService class (supports configurable basePath and custom fetcher for unit tests).
  */
 export class DataService {
@@ -131,7 +165,12 @@ export class DataService {
    */
   registerCustomCase(customCase) {
     this._customCase = customCase && Array.isArray(customCase.songs)
-      ? { name: customCase.name, songs: [...customCase.songs] }
+      ? {
+          name: customCase.name,
+          songs: customCase.songs
+            .filter((s) => s && typeof s === 'object')
+            .map(normalizeSong)
+        }
       : null;
   }
 
@@ -158,7 +197,9 @@ export class DataService {
     const fileName = caseMeta?.dataFile || `${caseId}.json`;
 
     const raw = await this._fetchJson(fileName);
-    const songs = Array.isArray(raw) ? raw : [];
+    const songs = Array.isArray(raw)
+      ? raw.filter((s) => s && typeof s === 'object').map(normalizeSong)
+      : [];
 
     this._caseCache.set(caseId, songs);
     this._indexSongs(songs, caseId);
@@ -252,6 +293,14 @@ export class DataService {
 
   getExternalLinks(song) {
     return getExternalLinks(song);
+  }
+
+  normalizeSong(song) {
+    return normalizeSong(song);
+  }
+
+  getCaseSubgenres(songs) {
+    return getCaseSubgenres(songs);
   }
 }
 

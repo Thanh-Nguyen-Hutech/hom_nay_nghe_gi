@@ -8,8 +8,10 @@
 
 import { bindThumbnail, getDisplayGroup, getRarityClass } from './utils.js';
 
-const SPIN_DURATION_MS = 4600;
+const SPIN_DURATION_MS = 5200;
 const REDUCED_MOTION_DURATION_MS = 250;
+const SPIN_EASING = 'cubic-bezier(0.08, 0.92, 0.14, 1)';
+const DECEL_START_RATIO = 0.68; // Final ~32% switches rail sheen & glow to high-tension gold
 const TRACK_LENGTH = 60;
 const WINNER_INDEX = 45;
 const IDLE_CARD_COUNT = 14;
@@ -17,12 +19,15 @@ const IDLE_CARD_COUNT = 14;
 export class ReelController {
     constructor() {
         this.caseContainer = document.getElementById('caseContainer');
+        this.pointerEl = this.caseContainer?.querySelector('.pointer') || null;
         this.reelWindow = this.caseContainer?.querySelector('.reel-window') || null;
         this.reelEl = document.getElementById('reel');
 
         this._isSpinning = false;
         this._rafId = null;
         this._finishTimer = null;
+        this._decelTimer = null;
+        this._switchTimer = null;
         this._transitionEndHandler = null;
         this._activeSkipFn = null;
 
@@ -140,13 +145,43 @@ export class ReelController {
             clearTimeout(this._finishTimer);
             this._finishTimer = null;
         }
+        if (this._decelTimer !== null) {
+            clearTimeout(this._decelTimer);
+            this._decelTimer = null;
+        }
         if (this._transitionEndHandler && this.reelEl) {
             this.reelEl.removeEventListener('transitionend', this._transitionEndHandler);
             this._transitionEndHandler = null;
         }
         this._activeSkipFn = null;
         this._isSpinning = false;
-        this.caseContainer?.classList.remove('is-spinning');
+        this.caseContainer?.classList.remove('is-spinning', 'is-decelerating');
+        this.pointerEl?.classList.remove('is-tick');
+    }
+
+    /**
+     * Trigger smooth fade/slide transition on #reel when switching genre tabs.
+     */
+    triggerSwitchTransition() {
+        if (!this.reelEl) return;
+        if (this._switchTimer !== null) {
+            clearTimeout(this._switchTimer);
+            this._switchTimer = null;
+        }
+        this.reelEl.classList.remove('is-switching');
+        void this.reelEl.offsetWidth;
+        this.reelEl.classList.add('is-switching');
+        this._switchTimer = setTimeout(() => {
+            this._switchTimer = null;
+            this.reelEl?.classList.remove('is-switching');
+        }, 320);
+    }
+
+    _kickPointer() {
+        if (!this.pointerEl) return;
+        this.pointerEl.classList.remove('is-tick');
+        void this.pointerEl.offsetWidth;
+        this.pointerEl.classList.add('is-tick');
     }
 
     /**
@@ -242,6 +277,7 @@ export class ReelController {
 
         let finished = false;
         let lastCardIndex = -1;
+        let spinStartTime = 0;
 
         const finalize = (wasSkipped = false) => {
             if (finished) return;
@@ -254,6 +290,10 @@ export class ReelController {
             if (this._finishTimer !== null) {
                 clearTimeout(this._finishTimer);
                 this._finishTimer = null;
+            }
+            if (this._decelTimer !== null) {
+                clearTimeout(this._decelTimer);
+                this._decelTimer = null;
             }
             if (this._transitionEndHandler && this.reelEl) {
                 this.reelEl.removeEventListener('transitionend', this._transitionEndHandler);
@@ -270,7 +310,8 @@ export class ReelController {
             this._activeSkipFn = null;
             this._landedIndex = WINNER_INDEX;
             this._landedJitterRatio = jitterRatio;
-            this.caseContainer?.classList.remove('is-spinning');
+            this.caseContainer?.classList.remove('is-spinning', 'is-decelerating');
+            this.pointerEl?.classList.remove('is-tick');
 
             const winnerCard = this.reelEl?.children[WINNER_INDEX];
             if (winnerCard) {
@@ -283,9 +324,16 @@ export class ReelController {
         this._activeSkipFn = () => finalize(true);
 
         // Track card crossings under center pointer via rAF
-        const trackTicks = () => {
+        const _startTickLoop = () => {
             if (finished || !this.reelEl) return;
             try {
+                const elapsed = Math.max(0, performance.now() - spinStartTime);
+                const progress = Math.min(1, elapsed / Math.max(1, durationMs));
+
+                if (!prefersReducedMotion && progress >= DECEL_START_RATIO) {
+                    this.caseContainer?.classList.add('is-decelerating');
+                }
+
                 const transformStr = window.getComputedStyle(this.reelEl).transform;
                 let tx = 0;
                 if (transformStr && transformStr !== 'none') {
@@ -304,7 +352,10 @@ export class ReelController {
                 const currentIdx = Math.floor(pointerPosInReel / Math.max(1, cardStep));
                 if (currentIdx !== lastCardIndex && currentIdx >= 0) {
                     if (lastCardIndex !== -1) {
-                        onTick?.();
+                        onTick?.(progress);
+                        if (!prefersReducedMotion) {
+                            this._kickPointer();
+                        }
                     }
                     lastCardIndex = currentIdx;
                 }
@@ -313,7 +364,7 @@ export class ReelController {
             }
 
             if (!finished) {
-                this._rafId = requestAnimationFrame(trackTicks);
+                this._rafId = requestAnimationFrame(_startTickLoop);
             }
         };
 
@@ -327,9 +378,20 @@ export class ReelController {
         // Launch spin animation on next paint frame (zero dead freeze!)
         requestAnimationFrame(() => {
             if (finished || !this.reelEl) return;
-            this.reelEl.style.transition = `transform ${durationMs}ms cubic-bezier(0.08, 0.84, 0.14, 1)`;
+            spinStartTime = performance.now();
+            this.reelEl.style.transition = `transform ${durationMs}ms ${SPIN_EASING}`;
             this.reelEl.style.transform = `translateX(-${targetOffset}px)`;
-            this._rafId = requestAnimationFrame(trackTicks);
+
+            if (!prefersReducedMotion) {
+                this._decelTimer = setTimeout(() => {
+                    this._decelTimer = null;
+                    if (!finished && this._isSpinning) {
+                        this.caseContainer?.classList.add('is-decelerating');
+                    }
+                }, Math.round(durationMs * DECEL_START_RATIO));
+            }
+
+            this._rafId = requestAnimationFrame(_startTickLoop);
         });
 
         // Fallback safety timer in case tab was backgrounded and transitionend didn't fire
