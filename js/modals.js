@@ -308,9 +308,9 @@ export class ModalController {
     /**
      * Open #resultModal for a spin result or card preview.
      * @param {object} song
-     * @param {{ isPity?: boolean, isNew?: boolean, isPreview?: boolean }} [options={}]
+     * @param {{ isPity?: boolean, isNew?: boolean, isPreview?: boolean, skipVfx?: boolean }} [options={}]
      */
-    openResultModal(song, { isPity = false, isNew = false, isPreview = false } = {}) {
+    openResultModal(song, { isPity = false, isNew = false, isPreview = false, skipVfx = false } = {}) {
         if (!this.resultModal || !song) return;
 
         const rarity = String(song.rarity || 'PURPLE').toUpperCase();
@@ -376,7 +376,7 @@ export class ModalController {
         this.onResultOpen?.(song, { hasValidYt, isPreview, isPity });
 
         // Global GOLD reveal VFX (radial shockwave + 60fps confetti) on real GOLD spin wins
-        if (!isPreview && (rarity === 'GOLD' || isPity)) {
+        if (!isPreview && !skipVfx && (rarity === 'GOLD' || isPity)) {
             triggerGoldReveal();
         }
     }

@@ -9,7 +9,13 @@
     "rarity": "GOLD",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2019,
+    "tags": [
+      "national-hit",
+      "pop-anthem",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-002",
@@ -21,7 +27,12 @@
     "rarity": "GOLD",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2022,
+    "tags": [
+      "pop-anthem",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-003",
@@ -33,7 +44,12 @@
     "rarity": "GOLD",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2014,
+    "tags": [
+      "pop-anthem",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-004",
@@ -45,7 +61,13 @@
     "rarity": "GOLD",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2019,
+    "tags": [
+      "national-hit",
+      "synthpop",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-005",
@@ -57,7 +79,13 @@
     "rarity": "GOLD",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2016,
+    "tags": [
+      "national-hit",
+      "pop-anthem",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-006",
@@ -69,7 +97,12 @@
     "rarity": "GOLD",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2020,
+    "tags": [
+      "synthpop",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-007",
@@ -81,7 +114,13 @@
     "rarity": "PURPLE",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2018,
+    "tags": [
+      "rnb",
+      "emotional",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-008",
@@ -93,7 +132,13 @@
     "rarity": "PURPLE",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2016,
+    "tags": [
+      "rnb",
+      "emotional",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-009",
@@ -105,7 +150,13 @@
     "rarity": "GOLD",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2020,
+    "tags": [
+      "national-hit",
+      "disco-pop",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-010",
@@ -117,7 +168,12 @@
     "rarity": "GOLD",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2019,
+    "tags": [
+      "disco-pop",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-011",
@@ -129,7 +185,12 @@
     "rarity": "GOLD",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2017,
+    "tags": [
+      "pop-anthem",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-012",
@@ -141,7 +202,12 @@
     "rarity": "PURPLE",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2023,
+    "tags": [
+      "synthpop",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-013",
@@ -153,7 +219,13 @@
     "rarity": "RED",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2024,
+    "tags": [
+      "synthpop",
+      "emotional",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-014",
@@ -165,7 +237,13 @@
     "rarity": "RED",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2019,
+    "tags": [
+      "pop-anthem",
+      "trap-pop",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-015",
@@ -177,7 +255,12 @@
     "rarity": "RED",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2016,
+    "tags": [
+      "pop-anthem",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-016",
@@ -189,7 +272,12 @@
     "rarity": "PURPLE",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2020,
+    "tags": [
+      "rnb",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-017",
@@ -201,7 +289,14 @@
     "rarity": "RED",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2014,
+    "tags": [
+      "national-hit",
+      "funk",
+      "party",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-018",
@@ -213,7 +308,13 @@
     "rarity": "RED",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2016,
+    "tags": [
+      "funk",
+      "rnb",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-019",
@@ -225,7 +326,13 @@
     "rarity": "PURPLE",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2010,
+    "tags": [
+      "ballad",
+      "emotional",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-020",
@@ -237,7 +344,13 @@
     "rarity": "RED",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2010,
+    "tags": [
+      "ballad",
+      "romantic",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-021",
@@ -249,7 +362,12 @@
     "rarity": "RED",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2012,
+    "tags": [
+      "pop-rock",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-022",
@@ -261,7 +379,13 @@
     "rarity": "RED",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2019,
+    "tags": [
+      "national-hit",
+      "electropop",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-023",
@@ -273,7 +397,13 @@
     "rarity": "RED",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2018,
+    "tags": [
+      "ballad",
+      "emotional",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-024",
@@ -285,7 +415,13 @@
     "rarity": "PURPLE",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2021,
+    "tags": [
+      "alt-rock",
+      "emotional",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-025",
@@ -297,7 +433,13 @@
     "rarity": "RED",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2024,
+    "tags": [
+      "pop-anthem",
+      "romantic",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-026",
@@ -309,7 +451,13 @@
     "rarity": "RED",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2021,
+    "tags": [
+      "ballad",
+      "emotional",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-027",
@@ -321,7 +469,13 @@
     "rarity": "RED",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2023,
+    "tags": [
+      "ballad",
+      "pop-rock",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-028",
@@ -333,7 +487,12 @@
     "rarity": "RED",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2021,
+    "tags": [
+      "pop-punk",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-029",
@@ -345,7 +504,12 @@
     "rarity": "PURPLE",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2021,
+    "tags": [
+      "pop-rock",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-030",
@@ -357,7 +521,13 @@
     "rarity": "PINK",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2017,
+    "tags": [
+      "national-hit",
+      "pop-anthem",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-031",
@@ -369,7 +539,12 @@
     "rarity": "PURPLE",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2021,
+    "tags": [
+      "synthpop",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-032",
@@ -381,7 +556,14 @@
     "rarity": "PINK",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2017,
+    "tags": [
+      "national-hit",
+      "ballad",
+      "romantic",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-033",
@@ -393,7 +575,13 @@
     "rarity": "PINK",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2014,
+    "tags": [
+      "ballad",
+      "romantic",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-034",
@@ -405,7 +593,12 @@
     "rarity": "PINK",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2022,
+    "tags": [
+      "synthpop",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-035",
@@ -417,7 +610,13 @@
     "rarity": "PINK",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2019,
+    "tags": [
+      "summer",
+      "pop-anthem",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-036",
@@ -429,7 +628,13 @@
     "rarity": "PURPLE",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2017,
+    "tags": [
+      "soft-rock",
+      "emotional",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-037",
@@ -441,7 +646,13 @@
     "rarity": "PINK",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2021,
+    "tags": [
+      "rnb",
+      "chill",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-038",
@@ -453,7 +664,13 @@
     "rarity": "PINK",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2015,
+    "tags": [
+      "pop-anthem",
+      "dance",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-039",
@@ -465,7 +682,13 @@
     "rarity": "PINK",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2015,
+    "tags": [
+      "acoustic",
+      "ballad",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-040",
@@ -477,7 +700,13 @@
     "rarity": "PINK",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2015,
+    "tags": [
+      "ballad",
+      "vocal-powerhouse",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-041",
@@ -489,7 +718,14 @@
     "rarity": "PINK",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2011,
+    "tags": [
+      "national-hit",
+      "ballad",
+      "emotional",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-042",
@@ -501,7 +737,13 @@
     "rarity": "PINK",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2010,
+    "tags": [
+      "national-hit",
+      "soul-pop",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-043",
@@ -513,7 +755,13 @@
     "rarity": "PURPLE",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2021,
+    "tags": [
+      "ballad",
+      "piano",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-044",
@@ -525,7 +773,12 @@
     "rarity": "PINK",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2023,
+    "tags": [
+      "pop-anthem",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-045",
@@ -537,7 +790,12 @@
     "rarity": "PINK",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2013,
+    "tags": [
+      "pop-anthem",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-046",
@@ -549,7 +807,14 @@
     "rarity": "PINK",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "ost",
+      "ballad",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-047",
@@ -561,7 +826,13 @@
     "rarity": "PURPLE",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2014,
+    "tags": [
+      "funk",
+      "wedding",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-048",
@@ -573,7 +844,13 @@
     "rarity": "PURPLE",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2018,
+    "tags": [
+      "ost",
+      "chill",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-049",
@@ -585,7 +862,13 @@
     "rarity": "PURPLE",
     "subgenre": "Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2019,
+    "tags": [
+      "pop-rock",
+      "chill",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-050",
@@ -597,7 +880,13 @@
     "rarity": "PURPLE",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2017,
+    "tags": [
+      "funk",
+      "pop-anthem",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-051",
@@ -609,7 +898,13 @@
     "rarity": "GOLD",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2002,
+    "tags": [
+      "national-hit",
+      "hip-hop-classic",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-052",
@@ -621,7 +916,13 @@
     "rarity": "PINK",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2004,
+    "tags": [
+      "hip-hop-classic",
+      "emotional",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-053",
@@ -633,7 +934,12 @@
     "rarity": "RED",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2002,
+    "tags": [
+      "hip-hop-classic",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-054",
@@ -645,7 +951,13 @@
     "rarity": "GOLD",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2024,
+    "tags": [
+      "national-hit",
+      "hip-hop",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-055",
@@ -657,7 +969,12 @@
     "rarity": "RED",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2017,
+    "tags": [
+      "hip-hop",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-056",
@@ -669,7 +986,12 @@
     "rarity": "RED",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2018,
+    "tags": [
+      "hip-hop",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-057",
@@ -681,7 +1003,13 @@
     "rarity": "RED",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2018,
+    "tags": [
+      "trap",
+      "hip-hop",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-058",
@@ -693,7 +1021,13 @@
     "rarity": "PURPLE",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2023,
+    "tags": [
+      "trap",
+      "hype",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-059",
@@ -705,7 +1039,13 @@
     "rarity": "PURPLE",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2016,
+    "tags": [
+      "trap",
+      "hip-hop",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-060",
@@ -717,7 +1057,13 @@
     "rarity": "PINK",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2007,
+    "tags": [
+      "hip-hop-classic",
+      "workout",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-061",
@@ -729,7 +1075,12 @@
     "rarity": "PURPLE",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2007,
+    "tags": [
+      "hip-hop-classic",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-062",
@@ -741,7 +1092,13 @@
     "rarity": "PINK",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2003,
+    "tags": [
+      "hip-hop-classic",
+      "party",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-063",
@@ -753,7 +1110,12 @@
     "rarity": "RED",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1999,
+    "tags": [
+      "hip-hop-classic",
+      "90s"
+    ]
   },
   {
     "id": "usuk-064",
@@ -765,7 +1127,14 @@
     "rarity": "PINK",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2015,
+    "tags": [
+      "national-hit",
+      "ost",
+      "emotional",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-065",
@@ -777,7 +1146,12 @@
     "rarity": "PURPLE",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2018,
+    "tags": [
+      "emo-rap",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-066",
@@ -789,7 +1163,12 @@
     "rarity": "PURPLE",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2018,
+    "tags": [
+      "emo-rap",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-067",
@@ -801,7 +1180,13 @@
     "rarity": "PINK",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2017,
+    "tags": [
+      "trap",
+      "hip-hop",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-068",
@@ -813,7 +1198,13 @@
     "rarity": "PURPLE",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2021,
+    "tags": [
+      "hype",
+      "hip-hop",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-069",
@@ -825,7 +1216,13 @@
     "rarity": "RED",
     "subgenre": "Rap / Hip-Hop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1995,
+    "tags": [
+      "national-hit",
+      "hip-hop-classic",
+      "90s"
+    ]
   },
   {
     "id": "usuk-070",
@@ -837,7 +1234,13 @@
     "rarity": "GOLD",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1975,
+    "tags": [
+      "national-hit",
+      "classic-rock",
+      "70s"
+    ]
   },
   {
     "id": "usuk-071",
@@ -849,7 +1252,13 @@
     "rarity": "PINK",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1977,
+    "tags": [
+      "classic-rock",
+      "anthem",
+      "70s"
+    ]
   },
   {
     "id": "usuk-072",
@@ -861,7 +1270,14 @@
     "rarity": "GOLD",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1991,
+    "tags": [
+      "national-hit",
+      "grunge",
+      "rock-anthem",
+      "90s"
+    ]
   },
   {
     "id": "usuk-073",
@@ -873,7 +1289,13 @@
     "rarity": "RED",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2003,
+    "tags": [
+      "national-hit",
+      "rock-anthem",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-074",
@@ -885,7 +1307,13 @@
     "rarity": "RED",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2000,
+    "tags": [
+      "national-hit",
+      "rock-anthem",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-075",
@@ -897,7 +1325,14 @@
     "rarity": "PINK",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2017,
+    "tags": [
+      "national-hit",
+      "rock-anthem",
+      "workout",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-076",
@@ -909,7 +1344,12 @@
     "rarity": "PURPLE",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2012,
+    "tags": [
+      "alt-rock",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-077",
@@ -921,7 +1361,13 @@
     "rarity": "PINK",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2008,
+    "tags": [
+      "national-hit",
+      "rock-anthem",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-078",
@@ -933,7 +1379,13 @@
     "rarity": "PURPLE",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2000,
+    "tags": [
+      "alt-rock",
+      "romantic",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-079",
@@ -945,7 +1397,13 @@
     "rarity": "PURPLE",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2005,
+    "tags": [
+      "alt-rock",
+      "emotional",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-080",
@@ -957,7 +1415,12 @@
     "rarity": "RED",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1987,
+    "tags": [
+      "classic-rock",
+      "80s"
+    ]
   },
   {
     "id": "usuk-081",
@@ -969,7 +1432,13 @@
     "rarity": "GOLD",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1976,
+    "tags": [
+      "national-hit",
+      "classic-rock",
+      "70s"
+    ]
   },
   {
     "id": "usuk-082",
@@ -981,7 +1450,12 @@
     "rarity": "PINK",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1992,
+    "tags": [
+      "alt-rock",
+      "90s"
+    ]
   },
   {
     "id": "usuk-083",
@@ -993,7 +1467,13 @@
     "rarity": "PURPLE",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2004,
+    "tags": [
+      "pop-punk",
+      "rock-anthem",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-084",
@@ -1005,7 +1485,13 @@
     "rarity": "PINK",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2003,
+    "tags": [
+      "indie-rock",
+      "rock-anthem",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-085",
@@ -1017,7 +1503,12 @@
     "rarity": "PURPLE",
     "subgenre": "Rock",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2003,
+    "tags": [
+      "rock-anthem",
+      "2000s"
+    ]
   },
   {
     "id": "usuk-086",
@@ -1029,7 +1520,14 @@
     "rarity": "RED",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2013,
+    "tags": [
+      "national-hit",
+      "funk",
+      "disco",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-087",
@@ -1041,7 +1539,13 @@
     "rarity": "PURPLE",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2012,
+    "tags": [
+      "funk",
+      "retro",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-088",
@@ -1053,7 +1557,14 @@
     "rarity": "PINK",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2016,
+    "tags": [
+      "national-hit",
+      "funk",
+      "party",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-089",
@@ -1065,7 +1576,13 @@
     "rarity": "PINK",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2021,
+    "tags": [
+      "rnb",
+      "soul",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-090",
@@ -1077,7 +1594,13 @@
     "rarity": "PURPLE",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2018,
+    "tags": [
+      "funk",
+      "retro",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-091",
@@ -1089,7 +1612,14 @@
     "rarity": "GOLD",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1978,
+    "tags": [
+      "national-hit",
+      "funk",
+      "disco",
+      "70s"
+    ]
   },
   {
     "id": "usuk-092",
@@ -1101,7 +1631,13 @@
     "rarity": "PINK",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1972,
+    "tags": [
+      "funk",
+      "classic",
+      "70s"
+    ]
   },
   {
     "id": "usuk-093",
@@ -1113,7 +1649,13 @@
     "rarity": "GOLD",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1983,
+    "tags": [
+      "national-hit",
+      "pop-classic",
+      "80s"
+    ]
   },
   {
     "id": "usuk-094",
@@ -1125,7 +1667,13 @@
     "rarity": "RED",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1982,
+    "tags": [
+      "national-hit",
+      "pop-classic",
+      "80s"
+    ]
   },
   {
     "id": "usuk-095",
@@ -1137,7 +1685,13 @@
     "rarity": "PINK",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2013,
+    "tags": [
+      "funk",
+      "feel-good",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-096",
@@ -1149,7 +1703,13 @@
     "rarity": "PURPLE",
     "subgenre": "Funk",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2016,
+    "tags": [
+      "funk",
+      "feel-good",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-097",
@@ -1161,7 +1721,14 @@
     "rarity": "GOLD",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2024,
+    "tags": [
+      "national-hit",
+      "ballad",
+      "romantic",
+      "2020s"
+    ]
   },
   {
     "id": "usuk-098",
@@ -1173,7 +1740,14 @@
     "rarity": "RED",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2013,
+    "tags": [
+      "ballad",
+      "romantic",
+      "piano",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-099",
@@ -1185,7 +1759,14 @@
     "rarity": "PURPLE",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2012,
+    "tags": [
+      "ballad",
+      "piano",
+      "emotional",
+      "2010s"
+    ]
   },
   {
     "id": "usuk-100",
@@ -1197,6 +1778,12 @@
     "rarity": "PINK",
     "subgenre": "Ballad",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2018,
+    "tags": [
+      "ballad",
+      "emotional",
+      "2010s"
+    ]
   }
 ]

@@ -6,15 +6,76 @@
  * - Skip-to-winner support & responsive resize realignment
  */
 
+import { storageService } from './services/storageService.js';
 import { bindThumbnail, getDisplayGroup, getRarityClass } from './utils.js';
 
 const SPIN_DURATION_MS = 5200;
+const LITE_MODE_DURATION_MS = 2400;
 const REDUCED_MOTION_DURATION_MS = 250;
-const SPIN_EASING = 'cubic-bezier(0.08, 0.92, 0.14, 1)';
+const BEZIER_P1X = 0.08;
+const BEZIER_P1Y = 0.92;
+const BEZIER_P2X = 0.14;
+const BEZIER_P2Y = 1.0;
+const SPIN_EASING = `cubic-bezier(${BEZIER_P1X}, ${BEZIER_P1Y}, ${BEZIER_P2X}, ${BEZIER_P2Y})`;
 const DECEL_START_RATIO = 0.68; // Final ~32% switches rail sheen & glow to high-tension gold
 const TRACK_LENGTH = 60;
 const WINNER_INDEX = 45;
 const IDLE_CARD_COUNT = 14;
+
+/**
+ * Pure JS cubic-bezier solver matching CSS `cubic-bezier(0.08, 0.92, 0.14, 1)`
+ * for zero-layout-thrash 60fps card-crossing detection inside requestAnimationFrame.
+ */
+const _cx = 3 * BEZIER_P1X;
+const _bx = 3 * (BEZIER_P2X - BEZIER_P1X) - _cx;
+const _ax = 1 - _cx - _bx;
+const _cy = 3 * BEZIER_P1Y;
+const _by = 3 * (BEZIER_P2Y - BEZIER_P1Y) - _cy;
+const _ay = 1 - _cy - _by;
+
+function sampleCurveX(u) {
+    return ((_ax * u + _bx) * u + _cx) * u;
+}
+
+function sampleCurveY(u) {
+    return ((_ay * u + _by) * u + _cy) * u;
+}
+
+function sampleCurveDerivativeX(u) {
+    return (3 * _ax * u + 2 * _bx) * u + _cx;
+}
+
+function evaluateSpinEasing(t) {
+    if (t <= 0) return 0;
+    if (t >= 1) return 1;
+
+    // Fast Newton-Raphson solve for parameter u where B_x(u) = t
+    let u = t;
+    for (let i = 0; i < 6; i += 1) {
+        const err = sampleCurveX(u) - t;
+        if (Math.abs(err) < 1e-6) {
+            return sampleCurveY(u);
+        }
+        const d = sampleCurveDerivativeX(u);
+        if (Math.abs(d) < 1e-6) break;
+        u -= err / d;
+        if (u < 0 || u > 1) break;
+    }
+
+    // Guaranteed-convergence bisection fallback
+    let lo = 0;
+    let hi = 1;
+    u = t;
+    for (let i = 0; i < 14; i += 1) {
+        const x = sampleCurveX(u);
+        if (Math.abs(x - t) < 1e-6) break;
+        if (x < t) lo = u;
+        else hi = u;
+        u = (lo + hi) * 0.5;
+    }
+
+    return sampleCurveY(u);
+}
 
 export class ReelController {
     constructor() {
@@ -33,6 +94,7 @@ export class ReelController {
 
         this._landedIndex = null;
         this._landedJitterRatio = 0;
+        this._lastKickTime = 0;
 
         this._onResize = this._handleResize.bind(this);
         window.addEventListener('resize', this._onResize, { passive: true });
@@ -179,6 +241,9 @@ export class ReelController {
 
     _kickPointer() {
         if (!this.pointerEl) return;
+        const now = performance.now();
+        if (now - this._lastKickTime < 95) return;
+        this._lastKickTime = now;
         this.pointerEl.classList.remove('is-tick');
         void this.pointerEl.offsetWidth;
         this.pointerEl.classList.add('is-tick');
@@ -205,6 +270,7 @@ export class ReelController {
         this.cancel();
         this._landedIndex = null;
         this._landedJitterRatio = 0;
+        this._lastKickTime = 0;
 
         this.reelEl.style.transition = 'none';
         this.reelEl.style.transform = 'translateX(0px)';
@@ -273,11 +339,15 @@ export class ReelController {
         const prefersReducedMotion =
             typeof window.matchMedia === 'function' &&
             window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        const durationMs = prefersReducedMotion ? REDUCED_MOTION_DURATION_MS : SPIN_DURATION_MS;
+        const isLiteMode = storageService.getLiteMode();
+        const durationMs = prefersReducedMotion
+            ? REDUCED_MOTION_DURATION_MS
+            : (isLiteMode ? LITE_MODE_DURATION_MS : SPIN_DURATION_MS);
 
         let finished = false;
         let lastCardIndex = -1;
         let spinStartTime = 0;
+        let decelApplied = false;
 
         const finalize = (wasSkipped = false) => {
             if (finished) return;
@@ -323,48 +393,37 @@ export class ReelController {
 
         this._activeSkipFn = () => finalize(true);
 
-        // Track card crossings under center pointer via rAF
-        const _startTickLoop = () => {
+        // Track card crossings mathematically via cubic-bezier solver (ZERO getComputedStyle / layout thrash!)
+        const _startTickLoop = (now) => {
             if (finished || !this.reelEl) return;
-            try {
-                const elapsed = Math.max(0, performance.now() - spinStartTime);
-                const progress = Math.min(1, elapsed / Math.max(1, durationMs));
 
-                if (!prefersReducedMotion && progress >= DECEL_START_RATIO) {
-                    this.caseContainer?.classList.add('is-decelerating');
-                }
+            const elapsed = Math.max(0, (now || performance.now()) - spinStartTime);
+            const progress = Math.min(1, elapsed / Math.max(1, durationMs));
 
-                const transformStr = window.getComputedStyle(this.reelEl).transform;
-                let tx = 0;
-                if (transformStr && transformStr !== 'none') {
-                    if (typeof DOMMatrixReadOnly === 'function') {
-                        tx = new DOMMatrixReadOnly(transformStr).m41;
-                    } else {
-                        const match = transformStr.match(/matrix\(([^)]+)\)/);
-                        if (match) {
-                            const parts = match[1].split(',');
-                            tx = parseFloat(parts[4]) || 0;
-                        }
-                    }
-                }
-
-                const pointerPosInReel = Math.abs(tx) + windowCenter;
-                const currentIdx = Math.floor(pointerPosInReel / Math.max(1, cardStep));
-                if (currentIdx !== lastCardIndex && currentIdx >= 0) {
-                    if (lastCardIndex !== -1) {
-                        onTick?.(progress);
-                        if (!prefersReducedMotion) {
-                            this._kickPointer();
-                        }
-                    }
-                    lastCardIndex = currentIdx;
-                }
-            } catch {
-                // Non-fatal
+            if (!prefersReducedMotion && !isLiteMode && !decelApplied && progress >= DECEL_START_RATIO) {
+                decelApplied = true;
+                this.caseContainer?.classList.add('is-decelerating');
             }
 
-            if (!finished) {
+            const easedProgress = evaluateSpinEasing(progress);
+            const tx = easedProgress * targetOffset;
+            const pointerPosInReel = tx + windowCenter;
+            const currentIdx = Math.floor(pointerPosInReel / Math.max(1, cardStep));
+
+            if (currentIdx !== lastCardIndex && currentIdx >= 0) {
+                if (lastCardIndex !== -1) {
+                    onTick?.(progress);
+                    if (!prefersReducedMotion && !isLiteMode) {
+                        this._kickPointer();
+                    }
+                }
+                lastCardIndex = currentIdx;
+            }
+
+            if (!finished && progress < 1) {
                 this._rafId = requestAnimationFrame(_startTickLoop);
+            } else {
+                this._rafId = null;
             }
         };
 
@@ -379,13 +438,15 @@ export class ReelController {
         requestAnimationFrame(() => {
             if (finished || !this.reelEl) return;
             spinStartTime = performance.now();
+            this._lastKickTime = 0;
             this.reelEl.style.transition = `transform ${durationMs}ms ${SPIN_EASING}`;
             this.reelEl.style.transform = `translateX(-${targetOffset}px)`;
 
-            if (!prefersReducedMotion) {
+            if (!prefersReducedMotion && !isLiteMode) {
                 this._decelTimer = setTimeout(() => {
                     this._decelTimer = null;
-                    if (!finished && this._isSpinning) {
+                    if (!finished && this._isSpinning && !decelApplied) {
+                        decelApplied = true;
                         this.caseContainer?.classList.add('is-decelerating');
                     }
                 }, Math.round(durationMs * DECEL_START_RATIO));

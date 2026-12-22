@@ -9,7 +9,13 @@
     "rarity": "GOLD",
     "subgenre": "Film Score / Ambient",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2014,
+    "tags": [
+      "ost",
+      "cinematic",
+      "deep-focus"
+    ]
   },
   {
     "id": "focus-002",
@@ -21,7 +27,13 @@
     "rarity": "GOLD",
     "subgenre": "Film Score / Ambient",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2010,
+    "tags": [
+      "ost",
+      "cinematic",
+      "deep-focus"
+    ]
   },
   {
     "id": "focus-003",
@@ -33,7 +45,13 @@
     "rarity": "RED",
     "subgenre": "Piano & Classical",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2004,
+    "tags": [
+      "piano",
+      "neoclassical",
+      "study"
+    ]
   },
   {
     "id": "focus-004",
@@ -45,7 +63,13 @@
     "rarity": "GOLD",
     "subgenre": "Piano & Classical",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2013,
+    "tags": [
+      "piano",
+      "neoclassical",
+      "cinematic"
+    ]
   },
   {
     "id": "focus-005",
@@ -57,7 +81,13 @@
     "rarity": "RED",
     "subgenre": "Piano & Classical",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2001,
+    "tags": [
+      "piano",
+      "study",
+      "classic"
+    ]
   },
   {
     "id": "focus-006",
@@ -69,7 +99,13 @@
     "rarity": "PINK",
     "subgenre": "Piano & Classical",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2003,
+    "tags": [
+      "piano",
+      "rainy-day",
+      "study"
+    ]
   },
   {
     "id": "focus-007",
@@ -81,7 +117,13 @@
     "rarity": "RED",
     "subgenre": "Film Score / Ambient",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1999,
+    "tags": [
+      "ost",
+      "piano",
+      "nostalgia"
+    ]
   },
   {
     "id": "focus-008",
@@ -93,7 +135,13 @@
     "rarity": "GOLD",
     "subgenre": "Film Score / Ambient",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2001,
+    "tags": [
+      "ost",
+      "ghibli",
+      "piano"
+    ]
   },
   {
     "id": "focus-009",
@@ -105,7 +153,13 @@
     "rarity": "RED",
     "subgenre": "Film Score / Ambient",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2004,
+    "tags": [
+      "ost",
+      "ghibli",
+      "waltz"
+    ]
   },
   {
     "id": "focus-010",
@@ -117,7 +171,13 @@
     "rarity": "RED",
     "subgenre": "Film Score / Ambient",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2011,
+    "tags": [
+      "game-ost",
+      "ambient",
+      "study"
+    ]
   },
   {
     "id": "focus-011",
@@ -129,7 +189,13 @@
     "rarity": "PINK",
     "subgenre": "Film Score / Ambient",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2011,
+    "tags": [
+      "game-ost",
+      "ambient",
+      "study"
+    ]
   },
   {
     "id": "focus-012",
@@ -141,7 +207,13 @@
     "rarity": "PURPLE",
     "subgenre": "Film Score / Ambient",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2011,
+    "tags": [
+      "game-ost",
+      "ambient",
+      "study"
+    ]
   },
   {
     "id": "focus-013",
@@ -153,7 +225,13 @@
     "rarity": "PINK",
     "subgenre": "Film Score / Ambient",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2004,
+    "tags": [
+      "neoclassical",
+      "cinematic",
+      "deep-focus"
+    ]
   },
   {
     "id": "focus-014",
@@ -165,7 +243,13 @@
     "rarity": "RED",
     "subgenre": "Film Score / Ambient",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1983,
+    "tags": [
+      "ost",
+      "piano",
+      "classic"
+    ]
   },
   {
     "id": "focus-015",
@@ -177,7 +261,13 @@
     "rarity": "PINK",
     "subgenre": "Piano & Classical",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2001,
+    "tags": [
+      "ost",
+      "piano",
+      "study"
+    ]
   },
   {
     "id": "focus-016",
@@ -189,7 +279,13 @@
     "rarity": "PINK",
     "subgenre": "Lo-Fi & Synthwave",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2014,
+    "tags": [
+      "synthwave",
+      "chill",
+      "deep-focus"
+    ]
   },
   {
     "id": "focus-017",
@@ -201,7 +297,13 @@
     "rarity": "PINK",
     "subgenre": "Lo-Fi & Synthwave",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2004,
+    "tags": [
+      "lofi",
+      "anime-ost",
+      "study"
+    ]
   },
   {
     "id": "focus-018",
@@ -213,7 +315,13 @@
     "rarity": "PURPLE",
     "subgenre": "Lo-Fi & Synthwave",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2005,
+    "tags": [
+      "lofi",
+      "jazz-hop",
+      "study"
+    ]
   },
   {
     "id": "focus-019",
@@ -225,7 +333,13 @@
     "rarity": "PURPLE",
     "subgenre": "Lo-Fi & Synthwave",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2014,
+    "tags": [
+      "ambient",
+      "electronic",
+      "deep-focus"
+    ]
   },
   {
     "id": "focus-020",
@@ -237,7 +351,13 @@
     "rarity": "PINK",
     "subgenre": "Piano & Classical",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1905,
+    "tags": [
+      "classical",
+      "piano",
+      "study"
+    ]
   },
   {
     "id": "focus-021",
@@ -249,7 +369,13 @@
     "rarity": "PURPLE",
     "subgenre": "Piano & Classical",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1888,
+    "tags": [
+      "classical",
+      "piano",
+      "study"
+    ]
   },
   {
     "id": "focus-022",
@@ -261,7 +387,13 @@
     "rarity": "PURPLE",
     "subgenre": "Piano & Classical",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 1832,
+    "tags": [
+      "classical",
+      "piano",
+      "study"
+    ]
   },
   {
     "id": "focus-023",
@@ -273,7 +405,13 @@
     "rarity": "PURPLE",
     "subgenre": "Film Score / Ambient",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2011,
+    "tags": [
+      "neoclassical",
+      "ambient",
+      "deep-focus"
+    ]
   },
   {
     "id": "focus-024",
@@ -285,6 +423,12 @@
     "rarity": "PURPLE",
     "subgenre": "Lo-Fi & Synthwave",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2019,
+    "tags": [
+      "lofi",
+      "study",
+      "late-night"
+    ]
   }
 ]

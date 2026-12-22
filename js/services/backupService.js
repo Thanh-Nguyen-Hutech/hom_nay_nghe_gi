@@ -2,8 +2,10 @@
  * Backup Service
  * Exports and imports user state as portable, UTF-8-safe, URL-safe Base64 backup codes
  * prefixed with `HNNG2:`. Strictly validates schema, sanitizes types/bounds, preserves
- * BGM + SFX audio settings (`bgmEnabled`, `bgmVolume`, `sfxEnabled`), supports legacy
- * `soundEnabled` and v1 -> v2 migration, and never mutates existing state on failure.
+ * BGM + SFX audio settings (`bgmEnabled`, `bgmVolume`, `sfxEnabled`), `inventoryCounts`,
+ * `settings.liteMode`, `settings.gachaMode`, supports legacy `soundEnabled` and v1 -> v2
+ * migration (including auto-seeding `inventoryCounts` from `collection`), and never mutates
+ * existing state on failure.
  */
 
 import { SCHEMA_VERSION, sanitizeState } from './storageService.js';
@@ -113,7 +115,7 @@ export function importBackup(code) {
   }
 
   // Verify at least one recognized state field exists so random JSON objects like `{}` don't silently wipe data
-  const knownKeys = ['pityCount', 'collection', 'spinHistory', 'streak', 'settings', 'noDupSeen', 'excludedIds', 'customCase'];
+  const knownKeys = ['pityCount', 'collection', 'inventoryCounts', 'spinHistory', 'streak', 'settings', 'noDupSeen', 'excludedIds', 'customCase'];
   const hasKnownKey = knownKeys.some((k) => Object.prototype.hasOwnProperty.call(parsed, k));
   if (!hasKnownKey) {
     return { ok: false, error: 'Mã sao lưu không chứa dữ liệu người dùng hợp lệ.' };
@@ -122,6 +124,12 @@ export function importBackup(code) {
   // Validate basic field types before sanitizing
   if (parsed.collection !== undefined && !Array.isArray(parsed.collection)) {
     return { ok: false, error: 'Trường collection trong mã sao lưu bị hỏng.' };
+  }
+  if (
+    parsed.inventoryCounts !== undefined
+    && (!parsed.inventoryCounts || typeof parsed.inventoryCounts !== 'object' || Array.isArray(parsed.inventoryCounts))
+  ) {
+    return { ok: false, error: 'Trường inventoryCounts trong mã sao lưu bị hỏng.' };
   }
   if (parsed.spinHistory !== undefined && !Array.isArray(parsed.spinHistory)) {
     return { ok: false, error: 'Trường spinHistory trong mã sao lưu bị hỏng.' };
@@ -136,7 +144,8 @@ export function importBackup(code) {
     return { ok: false, error: 'Trường settings trong mã sao lưu bị hỏng.' };
   }
 
-  // Sanitize & migrate cleanly to SCHEMA_VERSION = 2 (including legacy soundEnabled -> sfxEnabled + bgm defaults)
+  // Sanitize & migrate cleanly to SCHEMA_VERSION = 2 (including legacy soundEnabled -> sfxEnabled,
+  // bgm defaults, liteMode/gachaMode defaults, and collection -> inventoryCounts seeding)
   const migratedState = sanitizeState(parsed);
   migratedState.version = SCHEMA_VERSION;
 

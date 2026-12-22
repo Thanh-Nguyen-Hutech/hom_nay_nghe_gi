@@ -4,7 +4,7 @@
     "name": "K-POP",
     "shortName": "K-POP",
     "icon": "💖",
-    "description": "100 bản hit K-Pop cực cháy từ NMIXX, (G)I-DLE, TWICE, IVE & NewJeans.",
+    "description": "300 bản hit K-Pop từ NMIXX (full discography), NewJeans, IVE, aespa, ILLIT, ITZY, KISS OF LIFE, Hearts2Hearts, KiiiKiii & Hit Quốc Dân Gen 2-5.",
     "dataFile": "kpop.json",
     "accentColor": "#FF2E93"
   },
@@ -13,7 +13,7 @@
     "name": "V-POP",
     "shortName": "V-POP",
     "icon": "🌟",
-    "description": "50 ca khúc V-Pop quốc dân từ Sơn Tùng M-TP, Trúc Nhân, Phan Mạnh Quỳnh, Da LAB...",
+    "description": "200 ca khúc V-Pop chuẩn BXH (Pop, Ballad, R&B, Meme/TikTok & Top V-Pop 2018) từ Sơn Tùng M-TP, Hoàng Thùy Linh, Bích Phương, Tăng Duy Tân...",
     "dataFile": "vpop.json",
     "accentColor": "#F59E0B"
   },
@@ -22,7 +22,7 @@
     "name": "RAP VIỆT",
     "shortName": "Rap Việt",
     "icon": "🔥",
-    "description": "50 track Rap Việt chất lừ từ Đen, HIEUTHUHAI, MCK, tlinh, Low G, Binz, Obito...",
+    "description": "117 track Rap Việt từ Đen, HIEUTHUHAI, MCK, Phúc Du, TaynguyenSound, BCTM, 2Can, Hazel & 30 track Diss Underground kinh điển.",
     "dataFile": "vietrap.json",
     "accentColor": "#EF4444"
   },
@@ -31,7 +31,7 @@
     "name": "US-UK",
     "shortName": "US-UK",
     "icon": "🎧",
-    "description": "50 siêu phẩm Âu Mỹ đình đám từ Taylor Swift, The Weeknd, Bruno Mars, Billie Eilish, Adele...",
+    "description": "100 siêu phẩm US-UK cân bằng Pop, Rap/Hip-Hop, Rock, Ballad & Funk từ Taylor Swift, The Weeknd, Eminem, Queen, Bruno Mars, Adele...",
     "dataFile": "usuk.json",
     "accentColor": "#3B82F6"
   },

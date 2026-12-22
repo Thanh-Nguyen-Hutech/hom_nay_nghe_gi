@@ -14,6 +14,8 @@ export const LEGACY_INVENTORY_KEY = 'kpop_randomizer_inventory';
 export const MAX_HISTORY = 100;
 export const DEFAULT_BGM_VOLUME = 0.32;
 export const VALID_RARITIES = ['GOLD', 'RED', 'PINK', 'PURPLE'];
+export const VALID_GACHA_MODES = ['roulette', 'blindbag', 'tcgpack', 'tradeup'];
+export const DEFAULT_GACHA_MODE = 'roulette';
 const DATE_REGEX = /^\d{4}-\d{2}-\d{2}$/;
 
 /**
@@ -119,6 +121,7 @@ export function createDefaultState() {
     version: SCHEMA_VERSION,
     pityCount: 0,
     collection: [],
+    inventoryCounts: {},
     spinHistory: [],
     streak: {
       current: 0,
@@ -131,7 +134,9 @@ export function createDefaultState() {
       sfxEnabled: true,
       soundEnabled: true,
       noDuplicate: false,
-      inventoryCollapsed: false
+      inventoryCollapsed: false,
+      liteMode: false,
+      gachaMode: DEFAULT_GACHA_MODE
     },
     noDupSeen: {},
     excludedIds: [],
@@ -149,6 +154,11 @@ function deepClone(value) {
 function normalizeRarity(value) {
   const upper = typeof value === 'string' ? value.trim().toUpperCase() : '';
   return VALID_RARITIES.includes(upper) ? upper : 'PURPLE';
+}
+
+function normalizeGachaMode(value) {
+  const lower = typeof value === 'string' ? value.trim().toLowerCase() : '';
+  return VALID_GACHA_MODES.includes(lower) ? lower : DEFAULT_GACHA_MODE;
 }
 
 /**
@@ -178,7 +188,7 @@ function sanitizeHistoryEntry(entry) {
     ? entry.youtubeId
     : '';
 
-  return {
+  const sanitized = {
     songId,
     title: typeof entry.title === 'string' ? entry.title.slice(0, 150) : 'Unknown',
     artist: typeof entry.artist === 'string' ? entry.artist.slice(0, 120) : '',
@@ -191,6 +201,12 @@ function sanitizeHistoryEntry(entry) {
       : new Date().toISOString(),
     isPity: Boolean(entry.isPity)
   };
+
+  if (typeof entry.source === 'string' && entry.source.trim()) {
+    sanitized.source = entry.source.trim().slice(0, 32);
+  }
+
+  return sanitized;
 }
 
 function sanitizeCustomCase(raw) {
@@ -261,6 +277,25 @@ export function sanitizeState(raw) {
     }
   }
 
+  // inventoryCounts: map of built-in songId -> owned copies count (>= 1)
+  // Backward-compatible migration: if saved state has `collection` but NO `inventoryCounts`,
+  // seed inventoryCounts[songId] = 1 for every unlocked song so returning users don't start empty.
+  if (raw.inventoryCounts && typeof raw.inventoryCounts === 'object' && !Array.isArray(raw.inventoryCounts)) {
+    for (const [rawId, rawCount] of Object.entries(raw.inventoryCounts)) {
+      if (typeof rawId !== 'string') continue;
+      const id = rawId.trim().slice(0, 64);
+      if (!id || id.startsWith('custom-')) continue;
+      const num = Number(rawCount);
+      if (Number.isFinite(num) && Math.trunc(num) >= 1) {
+        base.inventoryCounts[id] = Math.trunc(num);
+      }
+    }
+  } else if (base.collection.length > 0) {
+    for (const songId of base.collection) {
+      base.inventoryCounts[songId] = 1;
+    }
+  }
+
   // spinHistory: newest first, capped at MAX_HISTORY
   if (Array.isArray(raw.spinHistory)) {
     for (const item of raw.spinHistory) {
@@ -304,7 +339,9 @@ export function sanitizeState(raw) {
       sfxEnabled,
       soundEnabled: sfxEnabled,
       noDuplicate: Boolean(s.noDuplicate),
-      inventoryCollapsed: Boolean(s.inventoryCollapsed)
+      inventoryCollapsed: Boolean(s.inventoryCollapsed),
+      liteMode: Boolean(s.liteMode),
+      gachaMode: normalizeGachaMode(s.gachaMode)
     };
   }
 
@@ -361,6 +398,7 @@ export function migrateLegacyInventoryJson(rawLegacyJson) {
     if (!mappedId) continue;
 
     collectionSet.add(mappedId);
+    state.inventoryCounts[mappedId] = (state.inventoryCounts[mappedId] || 0) + 1;
 
     if (history.length < MAX_HISTORY) {
       let youtubeId = '';
@@ -459,9 +497,14 @@ export class StorageService {
       const needsSettingsMigration = !loaded.settings
         || loaded.settings.bgmEnabled === undefined
         || loaded.settings.bgmVolume === undefined
-        || loaded.settings.sfxEnabled === undefined;
-      // Persist upgraded schema or newly migrated settings fields
-      if (loaded.version !== SCHEMA_VERSION || needsSettingsMigration) {
+        || loaded.settings.sfxEnabled === undefined
+        || loaded.settings.liteMode === undefined
+        || loaded.settings.gachaMode === undefined;
+      const needsInventoryMigration = !loaded.inventoryCounts
+        || typeof loaded.inventoryCounts !== 'object'
+        || Array.isArray(loaded.inventoryCounts);
+      // Persist upgraded schema or newly migrated fields
+      if (loaded.version !== SCHEMA_VERSION || needsSettingsMigration || needsInventoryMigration) {
         this.adapter.save(sanitized);
       }
       return sanitized;
@@ -539,10 +582,13 @@ export class StorageService {
       this._state.pityCount = Math.min(9, this._state.pityCount + 1);
     }
 
-    // Unlock in collection if built-in song (not custom)
+    // Unlock in collection & increment owned copy count if built-in song (not custom)
     const isCustom = caseId === 'custom' || String(song.id).startsWith('custom-');
-    if (!isCustom && !this._state.collection.includes(song.id)) {
-      this._state.collection.push(song.id);
+    if (!isCustom) {
+      this._state.inventoryCounts[song.id] = (this._state.inventoryCounts[song.id] || 0) + 1;
+      if (!this._state.collection.includes(song.id)) {
+        this._state.collection.push(song.id);
+      }
     }
 
     // Prepend to spinHistory (newest first, capped at MAX_HISTORY)
@@ -555,7 +601,8 @@ export class StorageService {
       rarity,
       caseId: caseId || 'kpop',
       spunAt: now.toISOString(),
-      isPity: Boolean(isPity)
+      isPity: Boolean(isPity),
+      ...(typeof options.source === 'string' && options.source.trim() ? { source: options.source.trim() } : {})
     });
     if (historyEntry) {
       this._state.spinHistory = [historyEntry, ...this._state.spinHistory].slice(0, MAX_HISTORY);
@@ -603,8 +650,11 @@ export class StorageService {
       }
 
       const isCustomSong = isCustomCase || String(song.id).startsWith('custom-');
-      if (!isCustomSong && !this._state.collection.includes(song.id)) {
-        this._state.collection.push(song.id);
+      if (!isCustomSong) {
+        this._state.inventoryCounts[song.id] = (this._state.inventoryCounts[song.id] || 0) + 1;
+        if (!this._state.collection.includes(song.id)) {
+          this._state.collection.push(song.id);
+        }
       }
 
       const entryTime = new Date(now.getTime() + i);
@@ -617,7 +667,8 @@ export class StorageService {
         rarity,
         caseId: caseId || 'kpop',
         spunAt: entryTime.toISOString(),
-        isPity
+        isPity,
+        ...(typeof options.source === 'string' && options.source.trim() ? { source: options.source.trim() } : {})
       });
       if (entry) newEntries.push(entry);
     }
@@ -638,6 +689,126 @@ export class StorageService {
 
     this._commit();
     return this.getState();
+  }
+
+  /**
+   * Persist a CS2 Trade-Up Contract atomically:
+   * - Validates all 5 consumedIds have sufficient owned copies (handling duplicate IDs).
+   * - Decrements consumed inventoryCounts (deletes key when count reaches 0).
+   * - NEVER removes consumed IDs from `collection` (preserves "ever unlocked" progress).
+   * - Increments outputSong owned count by +1, unlocks it in `collection`, logs to `spinHistory`
+   *   with `source: 'tradeup'`, and advances the daily streak.
+   *
+   * @param {{ consumedIds: string[], outputSong: object, outputCaseId?: string, now?: Date }} params
+   * @returns {{ ok: true, isNewUnlock: boolean, state: ReturnType<typeof createDefaultState> } | { ok: false, error: string }}
+   */
+  recordTradeUp({ consumedIds, outputSong, outputCaseId, now } = {}) {
+    if (!Array.isArray(consumedIds) || consumedIds.length !== 5) {
+      return { ok: false, error: 'Trade-Up Contract yêu cầu đúng 5 bài hát đầu vào.' };
+    }
+    if (!outputSong || typeof outputSong !== 'object' || typeof outputSong.id !== 'string' || !outputSong.id.trim()) {
+      return { ok: false, error: 'Bài hát kết quả Trade-Up không hợp lệ.' };
+    }
+
+    // Aggregate required copy counts per ID (properly handles duplicates inside consumedIds)
+    const requiredCounts = new Map();
+    for (const rawId of consumedIds) {
+      if (typeof rawId !== 'string' || !rawId.trim() || rawId.trim().startsWith('custom-')) {
+        return { ok: false, error: 'ID bài hát đầu vào không hợp lệ cho Trade-Up.' };
+      }
+      const id = rawId.trim();
+      requiredCounts.set(id, (requiredCounts.get(id) || 0) + 1);
+    }
+
+    for (const [id, needed] of requiredCounts.entries()) {
+      const owned = this._state.inventoryCounts[id] || 0;
+      if (owned < needed) {
+        return {
+          ok: false,
+          error: `Không đủ bản sao của bài hát "${id}" (cần ${needed}, hiện có ${owned}).`
+        };
+      }
+    }
+
+    // Decrement consumed copies (delete key at 0); NEVER remove from `collection`
+    for (const [id, needed] of requiredCounts.entries()) {
+      const remaining = (this._state.inventoryCounts[id] || 0) - needed;
+      if (remaining > 0) {
+        this._state.inventoryCounts[id] = remaining;
+      } else {
+        delete this._state.inventoryCounts[id];
+      }
+    }
+
+    const date = now instanceof Date && !Number.isNaN(now.getTime()) ? now : new Date();
+    const outId = outputSong.id.trim();
+    const resolvedCaseId = outputCaseId || outputSong.caseId || 'kpop';
+    const isCustomOutput = resolvedCaseId === 'custom' || outId.startsWith('custom-');
+    const isNewUnlock = !isCustomOutput && !this._state.collection.includes(outId);
+
+    if (!isCustomOutput) {
+      this._state.inventoryCounts[outId] = (this._state.inventoryCounts[outId] || 0) + 1;
+      if (isNewUnlock) {
+        this._state.collection.push(outId);
+      }
+    }
+
+    const historyEntry = sanitizeHistoryEntry({
+      songId: outId,
+      title: outputSong.title,
+      artist: outputSong.artist,
+      group: outputSong.group || '',
+      youtubeId: outputSong.youtubeId || '',
+      rarity: normalizeRarity(outputSong.rarity),
+      caseId: resolvedCaseId,
+      spunAt: date.toISOString(),
+      isPity: false,
+      source: 'tradeup'
+    });
+    if (historyEntry) {
+      this._state.spinHistory = [historyEntry, ...this._state.spinHistory].slice(0, MAX_HISTORY);
+    }
+
+    this._state.streak = advanceStreak(this._state.streak, date);
+    this._commit();
+
+    return {
+      ok: true,
+      isNewUnlock,
+      state: this.getState()
+    };
+  }
+
+  /**
+   * Return number of currently owned copies of a song (for Trade-Up & x2/x3 badges).
+   * @param {string} songId
+   * @returns {number}
+   */
+  getOwnedCount(songId) {
+    if (typeof songId !== 'string' || !songId.trim()) return 0;
+    return this._state.inventoryCounts[songId.trim()] || 0;
+  }
+
+  /**
+   * Return a shallow copy of the songId -> owned copies map.
+   * @returns {Record<string, number>}
+   */
+  getOwnedInventoryMap() {
+    return { ...this._state.inventoryCounts };
+  }
+
+  /**
+   * Return the sum of all owned copies across all built-in songs.
+   * @returns {number}
+   */
+  getTotalOwnedCopies() {
+    let total = 0;
+    for (const count of Object.values(this._state.inventoryCounts)) {
+      if (Number.isFinite(count) && count > 0) {
+        total += count;
+      }
+    }
+    return total;
   }
 
   getPityCount() {
@@ -769,6 +940,54 @@ export class StorageService {
     this._state.settings.inventoryCollapsed = Boolean(collapsed);
     this._commit();
     return this._state.settings.inventoryCollapsed;
+  }
+
+  /**
+   * Toggle Lite Mode (reduced VFX/animations for low-end devices).
+   * @returns {boolean}
+   */
+  toggleLiteMode() {
+    this._state.settings.liteMode = !this._state.settings.liteMode;
+    this._commit();
+    return this._state.settings.liteMode;
+  }
+
+  /**
+   * Explicitly set Lite Mode preference.
+   * @param {boolean} enabled
+   * @returns {boolean}
+   */
+  setLiteMode(enabled) {
+    this._state.settings.liteMode = Boolean(enabled);
+    this._commit();
+    return this._state.settings.liteMode;
+  }
+
+  /**
+   * Return current Lite Mode boolean.
+   * @returns {boolean}
+   */
+  getLiteMode() {
+    return Boolean(this._state.settings.liteMode);
+  }
+
+  /**
+   * Set active gacha mode (`roulette`, `blindbag`, `tcgpack`, `tradeup`).
+   * @param {'roulette'|'blindbag'|'tcgpack'|'tradeup'} mode
+   * @returns {'roulette'|'blindbag'|'tcgpack'|'tradeup'}
+   */
+  setGachaMode(mode) {
+    this._state.settings.gachaMode = normalizeGachaMode(mode);
+    this._commit();
+    return this._state.settings.gachaMode;
+  }
+
+  /**
+   * Return current active gacha mode.
+   * @returns {'roulette'|'blindbag'|'tcgpack'|'tradeup'}
+   */
+  getGachaMode() {
+    return this._state.settings.gachaMode || DEFAULT_GACHA_MODE;
   }
 
   /**

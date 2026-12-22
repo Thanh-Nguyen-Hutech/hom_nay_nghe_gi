@@ -14,6 +14,8 @@ import {
     normalizeText
 } from './utils.js';
 
+const PAGE_SIZE = 40;
+
 export class InventoryController {
     /**
      * @param {{
@@ -38,11 +40,16 @@ export class InventoryController {
 
         this.gridWrapEl = document.getElementById('inventoryGridWrap');
         this.gridEl = document.getElementById('inventory');
+        this.loadMoreWrapEl = document.getElementById('inventoryLoadMoreWrap');
+        this.loadMoreBtn = document.getElementById('inventoryLoadMoreBtn');
         this.expandAllBtn = document.getElementById('expandAllInventoryBtn');
 
         this._songs = [];
+        this._filteredSongs = [];
+        this._renderedCount = 0;
         this._songById = new Map();
         this._unlockedSet = new Set();
+        this._ownedCounts = {};
         this._searchQuery = '';
         this._rarityFilter = 'ALL';
         this._subgenreFilter = 'ALL';
@@ -97,7 +104,12 @@ export class InventoryController {
         // Expand / Collapse full scrollable grid
         this.expandAllBtn?.addEventListener('click', () => {
             this._isExpanded = !this._isExpanded;
-            this._syncExpandAllButton();
+            this._syncExpandAllButton(this._filteredSongs.length);
+        });
+
+        // Progressive chunked load more (+40 cards per click)
+        this.loadMoreBtn?.addEventListener('click', () => {
+            this._appendNextBatch();
         });
 
         // Event delegation for card click & keyboard activation
@@ -131,9 +143,9 @@ export class InventoryController {
     /**
      * Load a new case's songs and render inventory.
      * @param {Array<object>} songs
-     * @param {{ caseName?: string, unlockedIds?: string[] }} [options={}]
+     * @param {{ caseName?: string, unlockedIds?: string[], ownedCounts?: Record<string, number> }} [options={}]
      */
-    setSongs(songs, { caseName, unlockedIds } = {}) {
+    setSongs(songs, { caseName, unlockedIds, ownedCounts } = {}) {
         this._songs = Array.isArray(songs) ? songs : [];
         this._songById.clear();
         for (const song of this._songs) {
@@ -144,6 +156,9 @@ export class InventoryController {
 
         if (Array.isArray(unlockedIds)) {
             this._unlockedSet = new Set(unlockedIds);
+        }
+        if (ownedCounts && typeof ownedCounts === 'object') {
+            this._ownedCounts = { ...ownedCounts };
         }
 
         if (this.headingEl) {
@@ -184,29 +199,51 @@ export class InventoryController {
     }
 
     /**
-     * Update unlocked collection badges without rebuilding search/filter state.
+     * Update unlocked collection badges and owned copy counts without rebuilding search/filter state.
      * @param {string[]} unlockedIds
+     * @param {Record<string, number>} [ownedCounts]
      */
-    setUnlockedIds(unlockedIds) {
+    setUnlockedIds(unlockedIds, ownedCounts = undefined) {
         this._unlockedSet = new Set(Array.isArray(unlockedIds) ? unlockedIds : []);
+        if (ownedCounts && typeof ownedCounts === 'object') {
+            this._ownedCounts = { ...ownedCounts };
+        }
         if (!this.gridEl) return;
 
         const cards = this.gridEl.querySelectorAll('.inventory-card');
         cards.forEach((card) => {
             const id = card.dataset.songId;
+            const preview = card.querySelector('.card-preview');
+            if (!preview) return;
+
             const isUnlocked = Boolean(id && this._unlockedSet.has(id));
-            const existingBadge = card.querySelector('.unlocked-badge');
+            const existingBadge = preview.querySelector('.unlocked-badge');
             if (isUnlocked && !existingBadge) {
-                const preview = card.querySelector('.card-preview');
-                if (preview) {
-                    const badge = document.createElement('span');
-                    badge.className = 'unlocked-badge';
-                    badge.title = 'Đã mở khóa trong bộ sưu tập';
-                    badge.textContent = '✓';
-                    preview.appendChild(badge);
-                }
+                const badge = document.createElement('span');
+                badge.className = 'unlocked-badge';
+                badge.title = 'Đã mở khóa trong bộ sưu tập';
+                badge.textContent = '✓';
+                preview.appendChild(badge);
             } else if (!isUnlocked && existingBadge) {
                 existingBadge.remove();
+            }
+
+            const ownedCount = id ? (this._ownedCounts[id] || 0) : 0;
+            const existingCountBadge = preview.querySelector('.owned-count-badge');
+            if (ownedCount >= 1) {
+                if (existingCountBadge) {
+                    existingCountBadge.textContent = `x${ownedCount}`;
+                    existingCountBadge.classList.toggle('is-multi', ownedCount >= 2);
+                    existingCountBadge.title = `Đang sở hữu ${ownedCount} bản sao (dùng cho Trade-Up)`;
+                } else {
+                    const countBadge = document.createElement('span');
+                    countBadge.className = `owned-count-badge${ownedCount >= 2 ? ' is-multi' : ''}`;
+                    countBadge.title = `Đang sở hữu ${ownedCount} bản sao (dùng cho Trade-Up)`;
+                    countBadge.textContent = `x${ownedCount}`;
+                    preview.appendChild(countBadge);
+                }
+            } else if (existingCountBadge) {
+                existingCountBadge.remove();
             }
         });
     }
@@ -316,8 +353,10 @@ export class InventoryController {
             }
 
             if (query) {
+                const tagsStr = Array.isArray(song.tags) ? song.tags.join(' ') : '';
+                const yearStr = song.year ? String(song.year) : '';
                 const haystack = normalizeText(
-                    `${song.title || ''} ${song.artist || ''} ${song.group || ''} ${song.subgenre || ''}`
+                    `${song.title || ''} ${song.artist || ''} ${song.group || ''} ${song.subgenre || ''} ${yearStr} ${tagsStr}`
                 );
                 if (!haystack.includes(query)) return false;
             }
@@ -384,6 +423,16 @@ export class InventoryController {
             preview.appendChild(badge);
         }
 
+        // Owned copies badge (x1, x2, x3...) for Trade-Up tracking
+        const ownedCount = song.id ? (this._ownedCounts[song.id] || 0) : 0;
+        if (ownedCount >= 1) {
+            const countBadge = document.createElement('span');
+            countBadge.className = `owned-count-badge${ownedCount >= 2 ? ' is-multi' : ''}`;
+            countBadge.title = `Đang sở hữu ${ownedCount} bản sao (dùng cho Trade-Up)`;
+            countBadge.textContent = `x${ownedCount}`;
+            preview.appendChild(countBadge);
+        }
+
         card.appendChild(preview);
 
         // Fast 16:9 mqdefault thumbnail with fallback & shimmer cleanup
@@ -446,10 +495,40 @@ export class InventoryController {
         return card;
     }
 
+    _syncLoadMoreButton() {
+        if (!this.loadMoreWrapEl || !this.loadMoreBtn) return;
+        const remaining = Math.max(0, this._filteredSongs.length - this._renderedCount);
+        if (remaining <= 0) {
+            this.loadMoreWrapEl.classList.add('hidden');
+            return;
+        }
+        this.loadMoreWrapEl.classList.remove('hidden');
+        this.loadMoreBtn.textContent = `⬇ Xem thêm (còn ${remaining} bài)`;
+    }
+
+    _appendNextBatch() {
+        if (!this.gridEl) return;
+        if (this._renderedCount >= this._filteredSongs.length) {
+            this._syncLoadMoreButton();
+            return;
+        }
+
+        const nextEnd = Math.min(this._filteredSongs.length, this._renderedCount + PAGE_SIZE);
+        const frag = document.createDocumentFragment();
+        for (let i = this._renderedCount; i < nextEnd; i += 1) {
+            frag.appendChild(this._createInventoryCard(this._filteredSongs[i]));
+        }
+        this.gridEl.appendChild(frag);
+        this._renderedCount = nextEnd;
+        this._syncLoadMoreButton();
+    }
+
     _renderGrid() {
         if (!this.gridEl) return;
 
         const filtered = this._getFilteredSongs();
+        this._filteredSongs = filtered;
+        this._renderedCount = 0;
         const total = this._songs.length;
 
         if (this.countEl) {
@@ -483,16 +562,12 @@ export class InventoryController {
             }
 
             this.gridEl.appendChild(empty);
+            this._syncLoadMoreButton();
             this._syncExpandAllButton(0);
             return;
         }
 
-        const frag = document.createDocumentFragment();
-        for (const song of filtered) {
-            frag.appendChild(this._createInventoryCard(song));
-        }
-        this.gridEl.appendChild(frag);
-
+        this._appendNextBatch();
         this._syncExpandAllButton(filtered.length);
     }
 }

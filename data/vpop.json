@@ -8,6 +8,10 @@
     "youtubeId": "okz5RIZRT0U",
     "rarity": "GOLD",
     "subgenre": "Pop",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -20,6 +24,10 @@
     "youtubeId": "iE52-XXnQqs",
     "rarity": "GOLD",
     "subgenre": "Pop",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -32,6 +40,10 @@
     "youtubeId": "FN7ALfpGxiI",
     "rarity": "GOLD",
     "subgenre": "Pop",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -44,6 +56,10 @@
     "youtubeId": "knW7-x7Y7RE",
     "rarity": "GOLD",
     "subgenre": "Pop",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -56,6 +72,10 @@
     "youtubeId": "Llw9Q6akRo4",
     "rarity": "GOLD",
     "subgenre": "Pop",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -68,6 +88,10 @@
     "youtubeId": "qGRU3sRbaYw",
     "rarity": "GOLD",
     "subgenre": "Pop",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -80,6 +104,10 @@
     "youtubeId": "xypzmu5mMPY",
     "rarity": "GOLD",
     "subgenre": "R&B",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -92,6 +120,10 @@
     "youtubeId": "6t-MjBazs3o",
     "rarity": "GOLD",
     "subgenre": "R&B",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -104,6 +136,10 @@
     "youtubeId": "abPmZCZZrFA",
     "rarity": "GOLD",
     "subgenre": "Pop",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -116,6 +152,10 @@
     "youtubeId": "LCyo565N_5w",
     "rarity": "PINK",
     "subgenre": "Pop",
+    "year": 2015,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -128,6 +168,11 @@
     "youtubeId": "32sYGCOYJUM",
     "rarity": "RED",
     "subgenre": "Pop",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -140,6 +185,10 @@
     "youtubeId": "Vt4kAu-ziRY",
     "rarity": "RED",
     "subgenre": "Pop",
+    "year": 2014,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -152,6 +201,10 @@
     "youtubeId": "psZ1g9fMfeo",
     "rarity": "RED",
     "subgenre": "Ballad",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -164,6 +217,10 @@
     "youtubeId": "zoEtcR5EW08",
     "rarity": "RED",
     "subgenre": "Pop",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -176,6 +233,10 @@
     "youtubeId": "PdbsnGuduvo",
     "rarity": "RED",
     "subgenre": "Ballad",
+    "year": 2014,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -188,6 +249,10 @@
     "youtubeId": "488ceQWoGGw",
     "rarity": "PINK",
     "subgenre": "Pop",
+    "year": 2013,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -200,6 +265,10 @@
     "youtubeId": "30KI5SuECuc",
     "rarity": "PINK",
     "subgenre": "Ballad",
+    "year": 2015,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -212,6 +281,8 @@
     "youtubeId": "2jeqQ6Py-o8",
     "rarity": "PINK",
     "subgenre": "Ballad",
+    "year": 2015,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -224,6 +295,10 @@
     "youtubeId": "wHF3Jv6Gk2o",
     "rarity": "RED",
     "subgenre": "Ballad",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -236,6 +311,10 @@
     "youtubeId": "iwGuiSnr2Qc",
     "rarity": "RED",
     "subgenre": "Ballad",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -248,6 +327,10 @@
     "youtubeId": "i724lraI93s",
     "rarity": "RED",
     "subgenre": "Pop",
+    "year": 2014,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -260,6 +343,10 @@
     "youtubeId": "rDhx4ejrPPA",
     "rarity": "PURPLE",
     "subgenre": "Pop",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -272,6 +359,10 @@
     "youtubeId": "vPDVFJO17Ps",
     "rarity": "PURPLE",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2020,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -284,6 +375,10 @@
     "youtubeId": "YUAmi7Q2F0Y",
     "rarity": "RED",
     "subgenre": "Pop",
+    "year": 2015,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -296,6 +391,10 @@
     "youtubeId": "pFSQh_5QE40",
     "rarity": "PURPLE",
     "subgenre": "Ballad",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -308,6 +407,10 @@
     "youtubeId": "kdVeYgGtO3Q",
     "rarity": "PURPLE",
     "subgenre": "Pop",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -320,6 +423,10 @@
     "youtubeId": "Ya-btLv0WG0",
     "rarity": "PURPLE",
     "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -332,6 +439,10 @@
     "youtubeId": "hjYOanJelUs",
     "rarity": "PURPLE",
     "subgenre": "Pop",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -344,6 +455,10 @@
     "youtubeId": "WwEISi0Ktu4",
     "rarity": "RED",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2015,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -356,6 +471,8 @@
     "youtubeId": "PXyXzHIZlBo",
     "rarity": "PURPLE",
     "subgenre": "Ballad",
+    "year": 2016,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -368,6 +485,8 @@
     "youtubeId": "M8U7PR6fQNA",
     "rarity": "PURPLE",
     "subgenre": "Ballad",
+    "year": 2019,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -380,6 +499,11 @@
     "youtubeId": "EUEUZDV-in0",
     "rarity": "RED",
     "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -392,6 +516,10 @@
     "youtubeId": "mzqvF_rIOx8",
     "rarity": "PURPLE",
     "subgenre": "Ballad",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -404,6 +532,8 @@
     "youtubeId": "0zMI3X9_hb0",
     "rarity": "PURPLE",
     "subgenre": "Ballad",
+    "year": 2016,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -416,6 +546,8 @@
     "youtubeId": "uxCok1PhHr8",
     "rarity": "PURPLE",
     "subgenre": "Ballad",
+    "year": 2021,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -428,6 +560,8 @@
     "youtubeId": "7K3tW1tWIro",
     "rarity": "PURPLE",
     "subgenre": "Ballad",
+    "year": 2016,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -440,6 +574,11 @@
     "youtubeId": "FkOt19CUC30",
     "rarity": "RED",
     "subgenre": "Pop",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -452,6 +591,10 @@
     "youtubeId": "Hzbr4jMxvBk",
     "rarity": "RED",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -464,6 +607,10 @@
     "youtubeId": "D-6JDufCJ1Y",
     "rarity": "PINK",
     "subgenre": "Pop",
+    "year": 2013,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -476,6 +623,10 @@
     "youtubeId": "cBClD7jylos",
     "rarity": "PINK",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -488,6 +639,10 @@
     "youtubeId": "WX7dUj14Z00",
     "rarity": "PINK",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -500,6 +655,10 @@
     "youtubeId": "j8U06veqxdU",
     "rarity": "PINK",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -512,6 +671,10 @@
     "youtubeId": "1-Zee9ZJH7o",
     "rarity": "PINK",
     "subgenre": "Ballad",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -524,6 +687,11 @@
     "youtubeId": "GgQFO8dL5XQ",
     "rarity": "PINK",
     "subgenre": "R&B",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -536,6 +704,10 @@
     "youtubeId": "ECxVfrwwTp0",
     "rarity": "PINK",
     "subgenre": "Pop",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -548,6 +720,8 @@
     "youtubeId": "ulECLsjJCKE",
     "rarity": "PURPLE",
     "subgenre": "R&B",
+    "year": 2018,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -560,6 +734,10 @@
     "youtubeId": "fRAr0pj0gGE",
     "rarity": "PINK",
     "subgenre": "R&B",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -572,6 +750,10 @@
     "youtubeId": "aGUQsb31TEw",
     "rarity": "PINK",
     "subgenre": "R&B",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -584,6 +766,8 @@
     "youtubeId": "8sVtL0o-v7U",
     "rarity": "PURPLE",
     "subgenre": "R&B",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -596,6 +780,10 @@
     "youtubeId": "VIDzyOAmbeo",
     "rarity": "PINK",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -608,6 +796,10 @@
     "youtubeId": "gJHSDZfJrRY",
     "rarity": "GOLD",
     "subgenre": "Pop",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -620,6 +812,10 @@
     "youtubeId": "JAhdeizXpaQ",
     "rarity": "GOLD",
     "subgenre": "Pop",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -632,6 +828,10 @@
     "youtubeId": "ZF3b1nK-TjM",
     "rarity": "RED",
     "subgenre": "Pop",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -644,6 +844,10 @@
     "youtubeId": "_YzngEllRgM",
     "rarity": "PINK",
     "subgenre": "Pop",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -656,6 +860,10 @@
     "youtubeId": "Vk8_0QaJr3I",
     "rarity": "RED",
     "subgenre": "Pop",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -668,6 +876,10 @@
     "youtubeId": "0R8IbpKXavM",
     "rarity": "PINK",
     "subgenre": "Pop",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -680,6 +892,8 @@
     "youtubeId": "ZwDxaM5VBJM",
     "rarity": "PURPLE",
     "subgenre": "Pop",
+    "year": 2019,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -692,6 +906,10 @@
     "youtubeId": "GpmOn4RyzZI",
     "rarity": "RED",
     "subgenre": "Pop",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -704,6 +922,10 @@
     "youtubeId": "vCIc1g_4JWM",
     "rarity": "GOLD",
     "subgenre": "Ballad",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -716,6 +938,10 @@
     "youtubeId": "__kGJZ-kPno",
     "rarity": "RED",
     "subgenre": "Ballad",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -728,6 +954,10 @@
     "youtubeId": "ds_U7Ifvsx4",
     "rarity": "PINK",
     "subgenre": "Ballad",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -740,6 +970,11 @@
     "youtubeId": "fxeSvAsqzlo",
     "rarity": "RED",
     "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -752,6 +987,10 @@
     "youtubeId": "Y29OrOVJUKs",
     "rarity": "GOLD",
     "subgenre": "Ballad",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -764,6 +1003,10 @@
     "youtubeId": "zshxAlfZYAI",
     "rarity": "PINK",
     "subgenre": "Ballad",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -776,6 +1019,10 @@
     "youtubeId": "UCXao7aTDQM",
     "rarity": "GOLD",
     "subgenre": "Ballad",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -788,6 +1035,10 @@
     "youtubeId": "Zzn9-ATB9aU",
     "rarity": "GOLD",
     "subgenre": "Ballad",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -800,6 +1051,10 @@
     "youtubeId": "ixdSsW5n2rI",
     "rarity": "PINK",
     "subgenre": "Ballad",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -812,6 +1067,10 @@
     "youtubeId": "F5tS5m86bOI",
     "rarity": "RED",
     "subgenre": "Ballad",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -824,6 +1083,11 @@
     "youtubeId": "zQwKxVCR1y8",
     "rarity": "PURPLE",
     "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -836,6 +1100,10 @@
     "youtubeId": "ayJY9ieBuEU",
     "rarity": "PINK",
     "subgenre": "Ballad",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -848,6 +1116,8 @@
     "youtubeId": "sG9JhIRuTkA",
     "rarity": "PINK",
     "subgenre": "R&B",
+    "year": 2020,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -860,6 +1130,10 @@
     "youtubeId": "SeWt7IpZ0CA",
     "rarity": "PINK",
     "subgenre": "R&B",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -872,6 +1146,10 @@
     "youtubeId": "faSVTByG0LQ",
     "rarity": "PINK",
     "subgenre": "R&B",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -884,6 +1162,10 @@
     "youtubeId": "zepHPnUDROE",
     "rarity": "RED",
     "subgenre": "R&B",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -896,6 +1178,10 @@
     "youtubeId": "XGrvLJG8tuM",
     "rarity": "PINK",
     "subgenre": "R&B",
+    "year": 2015,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -908,6 +1194,10 @@
     "youtubeId": "m6ndiBURmlQ",
     "rarity": "PURPLE",
     "subgenre": "R&B",
+    "year": 2013,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -920,6 +1210,10 @@
     "youtubeId": "02ODKglDVQs",
     "rarity": "PINK",
     "subgenre": "R&B",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -932,6 +1226,10 @@
     "youtubeId": "vpRi8S6uXAg",
     "rarity": "RED",
     "subgenre": "R&B",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -944,6 +1242,10 @@
     "youtubeId": "6eONmnFB9sw",
     "rarity": "PINK",
     "subgenre": "R&B",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -956,6 +1258,10 @@
     "youtubeId": "ji8cjaFUIU0",
     "rarity": "PURPLE",
     "subgenre": "R&B",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -968,6 +1274,10 @@
     "youtubeId": "LZN4I3K8SC0",
     "rarity": "RED",
     "subgenre": "R&B",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -980,6 +1290,10 @@
     "youtubeId": "t0WFOnwp3MM",
     "rarity": "RED",
     "subgenre": "R&B",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -992,6 +1306,8 @@
     "youtubeId": "PR_yVho1Txc",
     "rarity": "PURPLE",
     "subgenre": "R&B",
+    "year": 2020,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1004,6 +1320,8 @@
     "youtubeId": "heMYSOZoT3c",
     "rarity": "PURPLE",
     "subgenre": "R&B",
+    "year": 2022,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1016,6 +1334,10 @@
     "youtubeId": "Ztrj8UIDMQY",
     "rarity": "PURPLE",
     "subgenre": "R&B",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1028,6 +1350,11 @@
     "youtubeId": "Jk38OqdAQxc",
     "rarity": "GOLD",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2021,
+    "tags": [
+      "national-hit",
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1040,6 +1367,10 @@
     "youtubeId": "jk7LbXUpmz0",
     "rarity": "PINK",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2020,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1052,6 +1383,11 @@
     "youtubeId": "LaxkmhiECfM",
     "rarity": "GOLD",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2022,
+    "tags": [
+      "national-hit",
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1064,6 +1400,11 @@
     "youtubeId": "mw7Y0jQ8_BU",
     "rarity": "RED",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2020,
+    "tags": [
+      "national-hit",
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1076,6 +1417,10 @@
     "youtubeId": "tmFTCrwpQwQ",
     "rarity": "PURPLE",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2020,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1088,6 +1433,10 @@
     "youtubeId": "_8ldAdQd9WU",
     "rarity": "PINK",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2021,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1100,6 +1449,10 @@
     "youtubeId": "HPL74s4VPdk",
     "rarity": "PURPLE",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2020,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1112,6 +1465,10 @@
     "youtubeId": "J1VzE0S-jzk",
     "rarity": "PURPLE",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2019,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1124,6 +1481,10 @@
     "youtubeId": "HTmpY2eM7kY",
     "rarity": "PURPLE",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2019,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1136,6 +1497,10 @@
     "youtubeId": "2YllmPaKhkY",
     "rarity": "PURPLE",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2021,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1148,6 +1513,10 @@
     "youtubeId": "Yd5FT7RaAM4",
     "rarity": "PURPLE",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2023,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1160,6 +1529,11 @@
     "youtubeId": "VHjMJeLsI0o",
     "rarity": "PINK",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2023,
+    "tags": [
+      "national-hit",
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1172,6 +1546,11 @@
     "youtubeId": "8x2NjwwHUbQ",
     "rarity": "RED",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2019,
+    "tags": [
+      "national-hit",
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1184,6 +1563,10 @@
     "youtubeId": "U-hAhjg56HU",
     "rarity": "PURPLE",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2019,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1196,6 +1579,1661 @@
     "youtubeId": "Jy6jJGIIUos",
     "rarity": "PURPLE",
     "subgenre": "Meme / Hot TikTok",
+    "year": 2024,
+    "tags": [
+      "national-hit",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-101",
+    "legacyId": null,
+    "title": "Người Lạ Ơi",
+    "artist": "Karik, Orange, Superbrothers",
+    "group": "",
+    "youtubeId": "g20t_K9dlhU",
+    "rarity": "GOLD",
+    "subgenre": "Pop",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-102",
+    "legacyId": null,
+    "title": "Chạm Đáy Nỗi Đau",
+    "artist": "ERIK",
+    "group": "",
+    "youtubeId": "u_nGgGg5E0o",
+    "rarity": "GOLD",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-103",
+    "legacyId": null,
+    "title": "Đừng Như Thói Quen",
+    "artist": "JayKii, Sara Lưu",
+    "group": "",
+    "youtubeId": "8BVAuWusBBA",
+    "rarity": "GOLD",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-104",
+    "legacyId": null,
+    "title": "HongKong1",
+    "artist": "Nguyễn Trọng Tài, San Ji, Double X",
+    "group": "",
+    "youtubeId": "t7tZFq29lis",
+    "rarity": "GOLD",
+    "subgenre": "R&B",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-105",
+    "legacyId": null,
+    "title": "Thằng Điên",
+    "artist": "JustaTee, Phương Ly",
+    "group": "",
+    "youtubeId": "HXkh7EOqcQ4",
+    "rarity": "GOLD",
+    "subgenre": "R&B",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-106",
+    "legacyId": null,
+    "title": "Anh Đếch Cần Gì Nhiều Ngoài Em",
+    "artist": "Đen, Vũ., Thành Đồng",
+    "group": "",
+    "youtubeId": "KdrbBJNFwGw",
+    "rarity": "GOLD",
+    "subgenre": "R&B",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-107",
+    "legacyId": null,
+    "title": "Anh Đang Ở Đâu Đấy Anh",
+    "artist": "Hương Giang",
+    "group": "",
+    "youtubeId": "RLGiEBsQ1Xg",
+    "rarity": "RED",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-108",
+    "legacyId": null,
+    "title": "Cô Gái M52",
+    "artist": "HuyR, Tùng Viu",
+    "group": "",
+    "youtubeId": "Yp-sVNTXSB0",
+    "rarity": "RED",
+    "subgenre": "Meme / Hot TikTok",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-109",
+    "legacyId": null,
+    "title": "Tận Cùng Nỗi Nhớ",
+    "artist": "Will",
+    "group": "",
+    "youtubeId": "dmnEJwWFHD0",
+    "rarity": "RED",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-110",
+    "legacyId": null,
+    "title": "Người Âm Phủ",
+    "artist": "OSAD",
+    "group": "",
+    "youtubeId": "mDZs3nQwb-0",
+    "rarity": "RED",
+    "subgenre": "Meme / Hot TikTok",
+    "year": 2018,
+    "tags": [
+      "top-2018",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-111",
+    "legacyId": null,
+    "title": "Ai Khóc Nỗi Đau Này",
+    "artist": "Bảo Anh",
+    "group": "",
+    "youtubeId": "Q5_-ub_nvtU",
+    "rarity": "RED",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-112",
+    "legacyId": null,
+    "title": "Đừng Quên Tên Anh",
+    "artist": "Hoa Vinh",
+    "group": "",
+    "youtubeId": "NIJHqNWMtAw",
+    "rarity": "RED",
+    "subgenre": "Meme / Hot TikTok",
+    "year": 2018,
+    "tags": [
+      "top-2018",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-113",
+    "legacyId": null,
+    "title": "Màu Nước Mắt",
+    "artist": "Nguyễn Trần Trung Quân",
+    "group": "",
+    "youtubeId": "kgfNvOTPAJo",
+    "rarity": "RED",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-114",
+    "legacyId": null,
+    "title": "Tâm Sự Tuổi 30",
+    "artist": "Trịnh Thăng Bình",
+    "group": "",
+    "youtubeId": "kV3famkRaA4",
+    "rarity": "RED",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-115",
+    "legacyId": null,
+    "title": "Con Trai Cưng",
+    "artist": "B Ray, Masew",
+    "group": "",
+    "youtubeId": "Wr5MbDs4aHQ",
+    "rarity": "RED",
+    "subgenre": "Meme / Hot TikTok",
+    "year": 2018,
+    "tags": [
+      "top-2018",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-116",
+    "legacyId": null,
+    "title": "Có Ai Thương Em Như Anh",
+    "artist": "Tóc Tiên",
+    "group": "",
+    "youtubeId": "neCmEbI2VWg",
+    "rarity": "RED",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-117",
+    "legacyId": null,
+    "title": "Tình Nhân Ơi",
+    "artist": "Superbrothers, Orange, Binz",
+    "group": "",
+    "youtubeId": "vYE2WyHypF0",
+    "rarity": "RED",
+    "subgenre": "R&B",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-118",
+    "legacyId": null,
+    "title": "Suýt Nữa Thì",
+    "artist": "Andiez",
+    "group": "",
+    "youtubeId": "cUmpJ2zwfVU",
+    "rarity": "RED",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-119",
+    "legacyId": null,
+    "title": "24H",
+    "artist": "LyLy, Magazine",
+    "group": "",
+    "youtubeId": "IpniN1Wq68Y",
+    "rarity": "RED",
+    "subgenre": "R&B",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-120",
+    "legacyId": null,
+    "title": "Rồi Người Thương Cũng Hóa Người Dưng",
+    "artist": "Hiền Hồ",
+    "group": "",
+    "youtubeId": "IGyA9CxWwbs",
+    "rarity": "PINK",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-121",
+    "legacyId": null,
+    "title": "Sai Người Sai Thời Điểm",
+    "artist": "Thanh Hưng",
+    "group": "",
+    "youtubeId": "tj7nC3WCvls",
+    "rarity": "PINK",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-122",
+    "legacyId": null,
+    "title": "Hôm Nay Tôi Buồn",
+    "artist": "Phùng Khánh Linh",
+    "group": "",
+    "youtubeId": "HsMFcQlxwKs",
+    "rarity": "PINK",
+    "subgenre": "Pop",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-123",
+    "legacyId": null,
+    "title": "Người Hãy Quên Em Đi",
+    "artist": "Mỹ Tâm",
+    "group": "",
+    "youtubeId": "f-BzUepNeZw",
+    "rarity": "PINK",
+    "subgenre": "Pop",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-124",
+    "legacyId": null,
+    "title": "Quan Trọng Là Thần Thái",
+    "artist": "Only C, Karik",
+    "group": "",
+    "youtubeId": "JqWuzvSMs08",
+    "rarity": "PINK",
+    "subgenre": "Meme / Hot TikTok",
+    "year": 2018,
+    "tags": [
+      "top-2018",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-125",
+    "legacyId": null,
+    "title": "Như Lời Đồn",
+    "artist": "Bảo Anh",
+    "group": "",
+    "youtubeId": "-tEH-bLsv34",
+    "rarity": "PINK",
+    "subgenre": "Pop",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-126",
+    "legacyId": null,
+    "title": "Cùng Anh",
+    "artist": "Ngọc Dolil, Hagi, STee",
+    "group": "",
+    "youtubeId": "zVyncZsMijQ",
+    "rarity": "PINK",
+    "subgenre": "R&B",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-127",
+    "legacyId": null,
+    "title": "Chấp Nhận",
+    "artist": "Hòa Minzy",
+    "group": "",
+    "youtubeId": "zbzlNsSXq5o",
+    "rarity": "PINK",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-128",
+    "legacyId": null,
+    "title": "Em Không Thể",
+    "artist": "Tiên Tiên, Touliver",
+    "group": "",
+    "youtubeId": "Yw5MdbnBQ8s",
+    "rarity": "PINK",
+    "subgenre": "R&B",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-129",
+    "legacyId": null,
+    "title": "Mình Cưới Nhau Đi",
+    "artist": "Huỳnh James, Pjnboys",
+    "group": "",
+    "youtubeId": "BBRCKcGPmhI",
+    "rarity": "PINK",
+    "subgenre": "Meme / Hot TikTok",
+    "year": 2018,
+    "tags": [
+      "top-2018",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-130",
+    "legacyId": null,
+    "title": "Vô Tình",
+    "artist": "Xesi, Hoaprox",
+    "group": "",
+    "youtubeId": "y3o7Dg9Ikpc",
+    "rarity": "PINK",
+    "subgenre": "Meme / Hot TikTok",
+    "year": 2018,
+    "tags": [
+      "top-2018",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-131",
+    "legacyId": null,
+    "title": "Đừng Xin Lỗi Nữa",
+    "artist": "ERIK, MIN",
+    "group": "",
+    "youtubeId": "_ds-1XnWvGg",
+    "rarity": "PINK",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-132",
+    "legacyId": null,
+    "title": "Không Phải Em Đúng Không",
+    "artist": "Dương Hoàng Yến",
+    "group": "",
+    "youtubeId": "Yb5vQmf2OeM",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-133",
+    "legacyId": null,
+    "title": "Buồn Không Em",
+    "artist": "Đạt G",
+    "group": "",
+    "youtubeId": "NtKX__-qPSI",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-134",
+    "legacyId": null,
+    "title": "Em Mới Là Người Yêu Anh",
+    "artist": "MIN",
+    "group": "",
+    "youtubeId": "VH3mWd28Ndg",
+    "rarity": "PURPLE",
+    "subgenre": "Pop",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-135",
+    "legacyId": null,
+    "title": "Những Kẻ Mộng Mơ",
+    "artist": "Noo Phước Thịnh",
+    "group": "",
+    "youtubeId": "QdXdx9IaakA",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-136",
+    "legacyId": null,
+    "title": "Thương Em Là Điều Anh Không Thể Ngờ",
+    "artist": "Noo Phước Thịnh",
+    "group": "",
+    "youtubeId": "tAaUbRt6jqM",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-137",
+    "legacyId": null,
+    "title": "Chị Ngả Em Nâng",
+    "artist": "Bích Phương",
+    "group": "",
+    "youtubeId": "csgwEmTti_o",
+    "rarity": "PURPLE",
+    "subgenre": "Pop",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-138",
+    "legacyId": null,
+    "title": "Drama Queen",
+    "artist": "Bích Phương",
+    "group": "",
+    "youtubeId": "JBHTIy3-02Y",
+    "rarity": "PURPLE",
+    "subgenre": "Pop",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-139",
+    "legacyId": null,
+    "title": "Ngày Chưa Giông Bão",
+    "artist": "Bùi Lan Hương",
+    "group": "",
+    "youtubeId": "_aghWPzkB7M",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-140",
+    "legacyId": null,
+    "title": "Đóa Hoa Hồng",
+    "artist": "Chi Pu",
+    "group": "",
+    "youtubeId": "2aiGDiSxryQ",
+    "rarity": "PURPLE",
+    "subgenre": "Pop",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-141",
+    "legacyId": null,
+    "title": "Ngày Khác Lạ",
+    "artist": "Đen, Giang Phạm, Triple D",
+    "group": "",
+    "youtubeId": "U1M5GDNNhCo",
+    "rarity": "PURPLE",
+    "subgenre": "R&B",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-142",
+    "legacyId": null,
+    "title": "Và Thế Là Hết",
+    "artist": "Chillies",
+    "group": "",
+    "youtubeId": "ilB9h1pfjc8",
+    "rarity": "PURPLE",
+    "subgenre": "R&B",
+    "year": 2018,
+    "tags": [
+      "top-2018"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-143",
+    "legacyId": null,
+    "title": "Bắc Bling",
+    "artist": "Hòa Minzy, Xuân Hinh, Tuấn Cry",
+    "group": "",
+    "youtubeId": "CL13X-8o4h0",
+    "rarity": "GOLD",
+    "subgenre": "Pop",
+    "year": 2025,
+    "tags": [
+      "national-hit",
+      "chart-top-50",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-144",
+    "legacyId": null,
+    "title": "Trống Cơm",
+    "artist": "Tự Long, SOOBIN, Cường Seven",
+    "group": "",
+    "youtubeId": "nXiwlKJSkHY",
+    "rarity": "GOLD",
+    "subgenre": "Pop",
+    "year": 2024,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-145",
+    "legacyId": null,
+    "title": "Phép Màu",
+    "artist": "MAYDAYs, Minh Tốc",
+    "group": "",
+    "youtubeId": "HhcTaxixdSI",
+    "rarity": "GOLD",
+    "subgenre": "Ballad",
+    "year": 2025,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-146",
+    "legacyId": null,
+    "title": "Mất Kết Nối",
+    "artist": "Dương Domic",
+    "group": "",
+    "youtubeId": "lRsaDQtYqAo",
+    "rarity": "GOLD",
+    "subgenre": "Pop",
+    "year": 2024,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-147",
+    "legacyId": null,
+    "title": "Ngáo Ngơ",
+    "artist": "HIEUTHUHAI, Anh Tú Atus, JSOL, ERIK, Orange",
+    "group": "",
+    "youtubeId": "TM9SGdrOMsk",
+    "rarity": "GOLD",
+    "subgenre": "Pop",
+    "year": 2024,
+    "tags": [
+      "national-hit",
+      "chart-top-50",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-148",
+    "legacyId": null,
+    "title": "Thủy Triều",
+    "artist": "Quang Hùng MasterD",
+    "group": "",
+    "youtubeId": "7ig2lXjozdw",
+    "rarity": "GOLD",
+    "subgenre": "Pop",
+    "year": 2024,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-149",
+    "legacyId": null,
+    "title": "Dạ Vũ",
+    "artist": "Tăng Duy Tân",
+    "group": "",
+    "youtubeId": "1So7VBehCQg",
+    "rarity": "GOLD",
+    "subgenre": "Pop",
+    "year": 2021,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-150",
+    "legacyId": null,
+    "title": "Hoa Nở Không Màu",
+    "artist": "Hoài Lâm",
+    "group": "",
+    "youtubeId": "y_6aSG2yfe8",
+    "rarity": "GOLD",
+    "subgenre": "Ballad",
+    "year": 2020,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-151",
+    "legacyId": null,
+    "title": "Bông Hoa Đẹp Nhất",
+    "artist": "Quân A.P",
+    "group": "",
+    "youtubeId": "fTXd-DpN3AI",
+    "rarity": "GOLD",
+    "subgenre": "Ballad",
+    "year": 2020,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-152",
+    "legacyId": null,
+    "title": "Vì Mẹ Anh Bắt Chia Tay",
+    "artist": "Miu Lê, Karik",
+    "group": "",
+    "youtubeId": "S7ElVoYZN0g",
+    "rarity": "GOLD",
+    "subgenre": "Pop",
+    "year": 2022,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-153",
+    "legacyId": null,
+    "title": "Đi Về Nhà",
+    "artist": "Đen, JustaTee",
+    "group": "",
+    "youtubeId": "vTJdVE_gjI0",
+    "rarity": "GOLD",
+    "subgenre": "R&B",
+    "year": 2020,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-154",
+    "legacyId": null,
+    "title": "Sài Gòn Đau Lòng Quá",
+    "artist": "Hứa Kim Tuyền, Hoàng Duyên",
+    "group": "",
+    "youtubeId": "BdPk9ipvczM",
+    "rarity": "RED",
+    "subgenre": "Ballad",
+    "year": 2021,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-155",
+    "legacyId": null,
+    "title": "Mưa Tháng Sáu",
+    "artist": "Văn Mai Hương, GREY D, Trung Quân",
+    "group": "",
+    "youtubeId": "_8vekzCF04Q",
+    "rarity": "RED",
+    "subgenre": "Ballad",
+    "year": 2023,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-156",
+    "legacyId": null,
+    "title": "3107",
+    "artist": "W/n, Duongg, Nâu",
+    "group": "",
+    "youtubeId": "V5GS5ANG96M",
+    "rarity": "RED",
+    "subgenre": "R&B",
+    "year": 2020,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-157",
+    "legacyId": null,
+    "title": "Nấu Ăn Cho Em",
+    "artist": "Đen, PiaLinh",
+    "group": "",
+    "youtubeId": "ukHK1GVyr0I",
+    "rarity": "RED",
+    "subgenre": "R&B",
+    "year": 2023,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-158",
+    "legacyId": null,
+    "title": "Kim Phút Kim Giờ",
+    "artist": "HURRYKNG, HIEUTHUHAI, Pháp Kiều, Isaac, NEGAV",
+    "group": "",
+    "youtubeId": "g1HrVjV2OUs",
+    "rarity": "RED",
+    "subgenre": "Ballad",
+    "year": 2024,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-159",
+    "legacyId": null,
+    "title": "Catch Me If You Can",
+    "artist": "NEGAV, Quang Hùng MasterD, Nicky, Công Dương",
+    "group": "",
+    "youtubeId": "j9bX4Nvtk9M",
+    "rarity": "RED",
+    "subgenre": "Pop",
+    "year": 2024,
+    "tags": [
+      "chart-top-50",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-160",
+    "legacyId": null,
+    "title": "Dù Cho Tận Thế (Vẫn Yêu Em)",
+    "artist": "ERIK",
+    "group": "",
+    "youtubeId": "js6JBdLzNn4",
+    "rarity": "RED",
+    "subgenre": "Ballad",
+    "year": 2025,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-161",
+    "legacyId": null,
+    "title": "Ngày Mai Người Ta Lấy Chồng",
+    "artist": "Thành Đạt",
+    "group": "",
+    "youtubeId": "WL11bwvAYWI",
+    "rarity": "RED",
+    "subgenre": "Ballad",
+    "year": 2023,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-162",
+    "legacyId": null,
+    "title": "Đế Vương",
+    "artist": "Đình Dũng",
+    "group": "",
+    "youtubeId": "qkPgUgkQE4Y",
+    "rarity": "RED",
+    "subgenre": "Meme / Hot TikTok",
+    "year": 2021,
+    "tags": [
+      "chart-top-50",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-163",
+    "legacyId": null,
+    "title": "Thiên Lý Ơi",
+    "artist": "Jack - J97",
+    "group": "",
+    "youtubeId": "OrDB4jpA1g8",
+    "rarity": "RED",
+    "subgenre": "Pop",
+    "year": 2024,
+    "tags": [
+      "chart-top-50",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-164",
+    "legacyId": null,
+    "title": "Cơn Mưa Ngang Qua",
+    "artist": "Sơn Tùng M-TP",
+    "group": "",
+    "youtubeId": "hO4X_mJSqPI",
+    "rarity": "RED",
+    "subgenre": "Pop",
+    "year": 2013,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-165",
+    "legacyId": null,
+    "title": "Mascara",
+    "artist": "Chillies",
+    "group": "",
+    "youtubeId": "ntEoGvhoVac",
+    "rarity": "RED",
+    "subgenre": "R&B",
+    "year": 2019,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-166",
+    "legacyId": null,
+    "title": "Kẻ Cắp Gặp Bà Già",
+    "artist": "Hoàng Thùy Linh",
+    "group": "",
+    "youtubeId": "bA1MhSK8wBE",
+    "rarity": "PINK",
+    "subgenre": "Pop",
+    "year": 2020,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-167",
+    "legacyId": null,
+    "title": "Bo Xì Bo",
+    "artist": "Hoàng Thùy Linh",
+    "group": "",
+    "youtubeId": "LxNzRN8EMcw",
+    "rarity": "PINK",
+    "subgenre": "Pop",
+    "year": 2022,
+    "tags": [
+      "chart-top-50",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-168",
+    "legacyId": null,
+    "title": "Thị Mầu",
+    "artist": "Hòa Minzy",
+    "group": "",
+    "youtubeId": "0yHtYPeK2Jg",
+    "rarity": "PINK",
+    "subgenre": "Pop",
+    "year": 2023,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-169",
+    "legacyId": null,
+    "title": "Buồn Làm Chi Em Ơi",
+    "artist": "Hoài Lâm",
+    "group": "",
+    "youtubeId": "Fu3mc9F-lR0",
+    "rarity": "PINK",
+    "subgenre": "Ballad",
+    "year": 2020,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-170",
+    "legacyId": null,
+    "title": "Ai Là Người Thương Em",
+    "artist": "Quân A.P",
+    "group": "",
+    "youtubeId": "P_jk6caKnfA",
+    "rarity": "PINK",
+    "subgenre": "Ballad",
+    "year": 2019,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-171",
+    "legacyId": null,
+    "title": "Hết Thương Cạn Nhớ",
+    "artist": "Đức Phúc",
+    "group": "",
+    "youtubeId": "DZDYZ9nRHfU",
+    "rarity": "PINK",
+    "subgenre": "Ballad",
+    "year": 2019,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-172",
+    "legacyId": null,
+    "title": "Ngày Đầu Tiên",
+    "artist": "Đức Phúc",
+    "group": "",
+    "youtubeId": "rIXhXaQ8tiM",
+    "rarity": "PINK",
+    "subgenre": "Pop",
+    "year": 2022,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-173",
+    "legacyId": null,
+    "title": "Tràn Bộ Nhớ",
+    "artist": "Dương Domic",
+    "group": "",
+    "youtubeId": "qRuSS93OEfw",
+    "rarity": "PINK",
+    "subgenre": "Pop",
+    "year": 2024,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-174",
+    "legacyId": null,
+    "title": "Dễ Đến Dễ Đi",
+    "artist": "Quang Hùng MasterD",
+    "group": "",
+    "youtubeId": "YV_U70X1Rsk",
+    "rarity": "PINK",
+    "subgenre": "Meme / Hot TikTok",
+    "year": 2020,
+    "tags": [
+      "chart-top-50",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-175",
+    "legacyId": null,
+    "title": "Lệ Lưu Ly",
+    "artist": "Vũ Phụng Tiên, DT Tập Rap",
+    "group": "",
+    "youtubeId": "0tFUfuEhh28",
+    "rarity": "PINK",
+    "subgenre": "Meme / Hot TikTok",
+    "year": 2023,
+    "tags": [
+      "chart-top-50",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-176",
+    "legacyId": null,
+    "title": "Ánh Sao Và Bầu Trời",
+    "artist": "T.R.I",
+    "group": "",
+    "youtubeId": "9vaLkYElidg",
+    "rarity": "PINK",
+    "subgenre": "R&B",
+    "year": 2021,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-177",
+    "legacyId": null,
+    "title": "id 072019",
+    "artist": "W/n",
+    "group": "",
+    "youtubeId": "leJb3VhQCrg",
+    "rarity": "PINK",
+    "subgenre": "R&B",
+    "year": 2023,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-178",
+    "legacyId": null,
+    "title": "Gặp Nhưng Không Ở Lại",
+    "artist": "Hiền Hồ, Vương Anh Tú",
+    "group": "",
+    "youtubeId": "5afz2COusA0",
+    "rarity": "PINK",
+    "subgenre": "Ballad",
+    "year": 2020,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-179",
+    "legacyId": null,
+    "title": "Tự Tâm",
+    "artist": "Nguyễn Trần Trung Quân",
+    "group": "",
+    "youtubeId": "4GuR_g75ufY",
+    "rarity": "PINK",
+    "subgenre": "Ballad",
+    "year": 2019,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-180",
+    "legacyId": null,
+    "title": "Một Bước Yêu Vạn Dặm Đau",
+    "artist": "Mr. Siro",
+    "group": "",
+    "youtubeId": "GwCUbhE0TY0",
+    "rarity": "PINK",
+    "subgenre": "Ballad",
+    "year": 2019,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-181",
+    "legacyId": null,
+    "title": "Đom Đóm",
+    "artist": "Jack - J97",
+    "group": "",
+    "youtubeId": "4CCGI83vOVo",
+    "rarity": "PINK",
+    "subgenre": "Pop",
+    "year": 2020,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-182",
+    "legacyId": null,
+    "title": "Đúng Cũng Thành Sai",
+    "artist": "Mỹ Tâm",
+    "group": "",
+    "youtubeId": "5_ozB0ImkYA",
+    "rarity": "PINK",
+    "subgenre": "Ballad",
+    "year": 2020,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-183",
+    "legacyId": null,
+    "title": "Hẹn Ước Từ Hư Vô",
+    "artist": "Mỹ Tâm",
+    "group": "",
+    "youtubeId": "W4P8gl4dnrg",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2022,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-184",
+    "legacyId": null,
+    "title": "Hương",
+    "artist": "Văn Mai Hương, Negav",
+    "group": "",
+    "youtubeId": "VGP9rtItrEg",
+    "rarity": "PURPLE",
+    "subgenre": "Pop",
+    "year": 2021,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-185",
+    "legacyId": null,
+    "title": "Đại Minh Tinh",
+    "artist": "Văn Mai Hương",
+    "group": "",
+    "youtubeId": "8j309_McnC4",
+    "rarity": "PURPLE",
+    "subgenre": "Pop",
+    "year": 2023,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-186",
+    "legacyId": null,
+    "title": "Gửi Anh Xa Nhớ",
+    "artist": "Bích Phương",
+    "group": "",
+    "youtubeId": "sbfks7HdRoE",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2016,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-187",
+    "legacyId": null,
+    "title": "Một Cú Lừa",
+    "artist": "Bích Phương",
+    "group": "",
+    "youtubeId": "gVlYxmdbYqM",
+    "rarity": "PURPLE",
+    "subgenre": "Pop",
+    "year": 2020,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-188",
+    "legacyId": null,
+    "title": "Yêu Một Người Có Lẽ",
+    "artist": "Lou Hoàng, Miu Lê",
+    "group": "",
+    "youtubeId": "AmduqflT79M",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2016,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-189",
+    "legacyId": null,
+    "title": "Chiều Hôm Ấy",
+    "artist": "JayKii",
+    "group": "",
+    "youtubeId": "SA35ldy92s0",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2017,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-190",
+    "legacyId": null,
+    "title": "Nơi Tình Yêu Bắt Đầu",
+    "artist": "Bùi Anh Tuấn",
+    "group": "",
+    "youtubeId": "5nOKORTZOeg",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2012,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-191",
+    "legacyId": null,
+    "title": "Hẹn Một Mai",
+    "artist": "Bùi Anh Tuấn",
+    "group": "",
+    "youtubeId": "pX6nutvtDnI",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2016,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-192",
+    "legacyId": null,
+    "title": "Trót Yêu",
+    "artist": "Trung Quân",
+    "group": "",
+    "youtubeId": "60mS6c9rg0E",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2014,
+    "tags": [
+      "national-hit",
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-193",
+    "legacyId": null,
+    "title": "Chân Ái",
+    "artist": "Orange, Khói, Châu Đăng Khoa",
+    "group": "",
+    "youtubeId": "i9_ZpPDtBCA",
+    "rarity": "PURPLE",
+    "subgenre": "Pop",
+    "year": 2020,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-194",
+    "legacyId": null,
+    "title": "Khi Em Lớn",
+    "artist": "Orange, Hoàng Dũng",
+    "group": "",
+    "youtubeId": "1Lh1E9voEsc",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2021,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-195",
+    "legacyId": null,
+    "title": "3107-2",
+    "artist": "W/n, Duongg, Nâu",
+    "group": "",
+    "youtubeId": "AUz0JNWLt30",
+    "rarity": "PURPLE",
+    "subgenre": "R&B",
+    "year": 2021,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-196",
+    "legacyId": null,
+    "title": "3107-3",
+    "artist": "W/n, Nâu, Duongg, Titie",
+    "group": "",
+    "youtubeId": "kfw7MYah2n0",
+    "rarity": "PURPLE",
+    "subgenre": "R&B",
+    "year": 2021,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-197",
+    "legacyId": null,
+    "title": "Có Chơi Có Chịu",
+    "artist": "Karik, Only C",
+    "group": "",
+    "youtubeId": "dV-znS6RPbQ",
+    "rarity": "PURPLE",
+    "subgenre": "Meme / Hot TikTok",
+    "year": 2022,
+    "tags": [
+      "chart-top-50",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-198",
+    "legacyId": null,
+    "title": "Hoa Hải Đường",
+    "artist": "Jack - J97",
+    "group": "",
+    "youtubeId": "Bhg-Gw953b0",
+    "rarity": "PURPLE",
+    "subgenre": "Pop",
+    "year": 2020,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-199",
+    "legacyId": null,
+    "title": "Là 1 Thằng Con Trai",
+    "artist": "Jack - J97",
+    "group": "",
+    "youtubeId": "vjZsxtlJ-_M",
+    "rarity": "PURPLE",
+    "subgenre": "Pop",
+    "year": 2020,
+    "tags": [
+      "chart-top-50"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vpop-200",
+    "legacyId": null,
+    "title": "Em Đã Thấy Anh Cùng Người Ấy",
+    "artist": "Hương Giang",
+    "group": "",
+    "youtubeId": "Q3teJIoHBfA",
+    "rarity": "PURPLE",
+    "subgenre": "Ballad",
+    "year": 2019,
+    "tags": [
+      "chart-top-50"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   }

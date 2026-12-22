@@ -16,11 +16,18 @@ import { soundEngine } from './sound.js';
 import { ReelController } from './reel.js';
 import { InventoryController } from './inventory.js';
 import { ModalController } from './modals.js';
+import { BlindBagController } from './modes/blindBag.js';
+import { TcgPackController } from './modes/tcgPack.js';
+import { TradeUpController } from './modes/tradeUp.js';
+import { clearVfx } from './vfx.js';
 import { RARITY_RANK, preloadThumbnails, showToast } from './utils.js';
+
+const VALID_CASE_MODES = new Set(['kpop', 'vpop', 'vietrap', 'usuk', 'chill', 'focus', 'custom']);
 
 class App {
     constructor() {
         this.currentMode = 'kpop';
+        this.currentGachaMode = 'roulette';
         this.currentSongs = [];
         this.caseManifest = [];
         this.totalBuiltInSongs = 298;
@@ -31,6 +38,7 @@ class App {
         this.streakBadge = document.getElementById('streakBadge');
         this.openCollectionBtn = document.getElementById('openCollectionBtn');
         this.openCustomCaseBtn = document.getElementById('openCustomCaseBtn');
+        this.liteModeBtn = document.getElementById('liteModeBtn');
         this.audioControls = document.getElementById('audioControls');
         this.bgmToggleBtn = document.getElementById('bgmToggleBtn');
         this.bgmVolumeSlider = document.getElementById('bgmVolumeSlider');
@@ -38,6 +46,12 @@ class App {
         this.openAboutBtn = document.getElementById('openAboutBtn');
 
         this.modeButtons = Array.from(document.querySelectorAll('.mode-btn'));
+        this.gachaModeButtons = Array.from(document.querySelectorAll('.gacha-mode-btn'));
+        this.rouletteSection = document.getElementById('rouletteSection');
+        this.blindBagSection = document.getElementById('blindBagSection');
+        this.tcgPackSection = document.getElementById('tcgPackSection');
+        this.tradeUpSection = document.getElementById('tradeUpSection');
+
         this.spinOneBtn = document.getElementById('spinOneBtn');
         this.spinFiveBtn = document.getElementById('spinFiveBtn');
         this.skipSpinBtn = document.getElementById('skipSpinBtn');
@@ -71,13 +85,27 @@ class App {
                 bgmEngine.unduck();
             }
         });
+        this.blindBag = new BlindBagController({
+            onOpenResult: (song, meta) => this.modals.openResultModal(song, meta),
+            onSpinRecorded: () => this._onModeActivityRecorded()
+        });
+        this.tcgPack = new TcgPackController({
+            onOpenResult: (song, meta) => this.modals.openResultModal(song, meta),
+            onSpinRecorded: () => this._onModeActivityRecorded()
+        });
+        this.tradeUp = new TradeUpController({
+            onOpenResult: (song, meta) => this.modals.openResultModal(song, meta),
+            onTradeUpComplete: () => this._onModeActivityRecorded()
+        });
     }
 
     async init() {
         this._bindEvents();
 
-        // Hydrate saved state & independent audio settings (BGM + SFX)
+        // Hydrate saved state, Lite Mode & independent audio settings (BGM + SFX)
         const state = storageService.getState();
+        this._applyLiteMode(storageService.getLiteMode());
+
         const audioSettings = storageService.getAudioSettings();
         soundEngine.setEnabled(audioSettings.sfxEnabled);
         bgmEngine.init({
@@ -86,10 +114,16 @@ class App {
             onStateChange: () => this._updateAudioUI()
         });
 
-        // Lightweight read-only QA / diagnostics hook
+        // Lightweight read-only QA / diagnostics hooks
         window.__HNNG_AUDIO__ = Object.freeze({
             getBgmState: () => bgmEngine.getState(),
             getSfxEnabled: () => soundEngine.isEnabled()
+        });
+        window.__HNNG_STATE__ = () => ({
+            gachaMode: storageService.getGachaMode(),
+            liteMode: storageService.getLiteMode(),
+            ownedTotal: storageService.getTotalOwnedCopies(),
+            pity: storageService.getPityCount()
         });
 
         this.inventory.setCollapsed(state.settings.inventoryCollapsed, false);
@@ -113,19 +147,25 @@ class App {
         // Check ?custom=... share URL param
         const initialMode = this._processCustomUrlParam();
 
-        // Activate initial tab and render reel + inventory
+        // Activate saved Gacha Mode (roulette | blindbag | tcgpack | tradeup)
+        this.switchGachaMode(storageService.getGachaMode(), { persist: false });
+
+        // Activate initial case tab and render reel + blindbag + tcg + inventory
         await this.switchMode(initialMode, { silentCustomPrompt: true });
 
         // Refresh header/pity/nodup UI
         this._refreshStatusUI();
 
-        // Warm full built-in catalog in background for accurate total count & collection stats
+        // Warm full built-in catalog in background for accurate total count & Trade-Up
         dataService
             .loadAllBuiltInSongs()
             .then(({ totalCount }) => {
                 if (Number.isFinite(totalCount) && totalCount > 0) {
                     this.totalBuiltInSongs = totalCount;
                     this._updateHeaderUI();
+                }
+                if (this.currentGachaMode === 'tradeup') {
+                    this.tradeUp.refresh();
                 }
             })
             .catch(() => {});
@@ -143,6 +183,27 @@ class App {
 
         this.openAboutBtn?.addEventListener('click', () => {
             this.modals.openAboutModal();
+        });
+
+        // Lite Mode Toggle (Anti-Lag 60fps Mode)
+        this.liteModeBtn?.addEventListener('click', () => {
+            const enabled = storageService.toggleLiteMode();
+            this._applyLiteMode(enabled);
+            showToast(
+                enabled ? '⚡ Đã bật Chế độ mượt (tắt hiệu ứng nặng)' : '✨ Đã tắt Chế độ mượt (bật lại đầy đủ hiệu ứng)',
+                'info',
+                2200
+            );
+        });
+
+        // 4-Mode Gacha Switcher
+        this.gachaModeButtons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                if (this.reel.isSpinning()) return;
+                const gachaMode = btn.dataset.gachaMode;
+                if (!gachaMode) return;
+                this.switchGachaMode(gachaMode, { persist: true });
+            });
         });
 
         // Independent Audio Controls: BGM Toggle, BGM Volume Slider, SFX Toggle
@@ -274,27 +335,95 @@ class App {
                 const state = storageService.getState();
                 this.inventory.setSongs(saved.songs, {
                     caseName: saved.name,
-                    unlockedIds: state.collection
+                    unlockedIds: state.collection,
+                    ownedCounts: state.inventoryCounts
                 });
                 if (!this.reel.isSpinning()) {
                     this.reel.renderIdleReel(saved.songs);
                 }
+                this.blindBag.resetForCase('custom', { name: saved.name, icon: '✨', accentColor: '#d32ce6' }, saved.songs);
+                this.tcgPack.resetForCase('custom', { name: saved.name, icon: '✨', accentColor: '#d32ce6' }, saved.songs);
             }
         } catch {
             // Non-fatal background enrichment
         }
     }
 
+    _applyLiteMode(enabled) {
+        const isLite = Boolean(enabled);
+        document.documentElement.classList.toggle('lite-mode', isLite);
+        if (isLite) {
+            clearVfx();
+        }
+        if (this.liteModeBtn) {
+            this.liteModeBtn.classList.toggle('is-active', isLite);
+            this.liteModeBtn.setAttribute('aria-pressed', String(isLite));
+            this.liteModeBtn.title = isLite
+                ? 'Chế độ mượt: Đang bật (nhấn để bật lại hiệu ứng đầy đủ)'
+                : 'Chế độ mượt (tắt hiệu ứng nặng)';
+        }
+    }
+
     /**
-     * Switch active case tab, preload thumbnails, and synchronously re-render #reel and #inventory.
+     * Switch active Gacha Arena mode (`roulette`, `blindbag`, `tcgpack`, `tradeup`).
+     * @param {'roulette'|'blindbag'|'tcgpack'|'tradeup'} gachaMode
+     * @param {{ persist?: boolean }} [options={}]
+     */
+    switchGachaMode(gachaMode, { persist = true } = {}) {
+        if (this.reel.isSpinning()) return;
+
+        const resolved = persist
+            ? storageService.setGachaMode(gachaMode)
+            : (gachaMode || 'roulette');
+        this.currentGachaMode = resolved;
+
+        this.gachaModeButtons.forEach((btn) => {
+            const isActive = btn.dataset.gachaMode === resolved;
+            btn.classList.toggle('active', isActive);
+            btn.setAttribute('aria-selected', String(isActive));
+        });
+
+        this.rouletteSection?.classList.toggle('hidden', resolved !== 'roulette');
+        this.blindBagSection?.classList.toggle('hidden', resolved !== 'blindbag');
+        this.tcgPackSection?.classList.toggle('hidden', resolved !== 'tcgpack');
+        this.tradeUpSection?.classList.toggle('hidden', resolved !== 'tradeup');
+
+        if (resolved === 'tradeup') {
+            this.tradeUp.refresh();
+        } else if (resolved === 'blindbag') {
+            this.blindBag.resetForCase(this.currentMode, this._getCaseMeta(this.currentMode), this.currentSongs);
+        } else if (resolved === 'tcgpack') {
+            this.tcgPack.resetForCase(this.currentMode, this._getCaseMeta(this.currentMode), this.currentSongs);
+        }
+    }
+
+    _getCaseMeta(mode) {
+        if (mode === 'custom') {
+            const custom = dataService.getCustomCase() || storageService.getCustomCase();
+            return {
+                id: 'custom',
+                name: custom?.name || 'Hòm Tự Tạo',
+                shortName: custom?.name || 'Custom',
+                icon: '✨',
+                accentColor: '#d32ce6'
+            };
+        }
+        const metaMap = dataService.getCaseMetadataMap();
+        return metaMap[mode] || this.caseManifest.find((c) => c.id === mode) || null;
+    }
+
+    /**
+     * Switch active case tab, preload thumbnails, and synchronously re-render #reel, modes & #inventory.
      * @param {string} mode
      * @param {{ silentCustomPrompt?: boolean }} [options={}]
      */
     async switchMode(mode, { silentCustomPrompt = false } = {}) {
         if (this.reel.isSpinning()) return;
 
+        const targetMode = VALID_CASE_MODES.has(mode) ? mode : 'kpop';
+
         // If user selects Custom tab when no custom case exists yet, open Custom Case Creator
-        if (mode === 'custom') {
+        if (targetMode === 'custom') {
             const custom = dataService.getCustomCase() || storageService.getCustomCase();
             if (!custom || !Array.isArray(custom.songs) || custom.songs.length === 0) {
                 if (!silentCustomPrompt) {
@@ -307,18 +436,18 @@ class App {
         }
 
         const token = ++this._switchToken;
-        this.currentMode = mode;
+        this.currentMode = targetMode;
 
         // Immediately reflect active tab state
         this.modeButtons.forEach((btn) => {
-            const isActive = btn.dataset.mode === mode;
+            const isActive = btn.dataset.mode === targetMode;
             btn.classList.toggle('active', isActive);
             btn.setAttribute('aria-selected', String(isActive));
         });
 
         let songs = [];
         try {
-            songs = await dataService.loadCaseSongs(mode);
+            songs = await dataService.loadCaseSongs(targetMode);
         } catch {
             if (token !== this._switchToken) return;
             showToast('❌ Không thể tải dữ liệu hòm nhạc. Vui lòng thử lại!', 'error');
@@ -329,17 +458,21 @@ class App {
         if (token !== this._switchToken) return;
 
         this.currentSongs = Array.isArray(songs) ? songs : [];
+        const caseMeta = this._getCaseMeta(targetMode);
 
-        // P0: Preload reel thumbnails & synchronously reset/re-render #reel for the new case
+        // P0: Preload reel thumbnails & synchronously reset/re-render #reel + BlindBag + TCG Pack for the new case
         preloadThumbnails(this.currentSongs, 24);
         this.reel.renderIdleReel(this.currentSongs);
+        this.blindBag.resetForCase(targetMode, caseMeta, this.currentSongs);
+        this.tcgPack.resetForCase(targetMode, caseMeta, this.currentSongs);
 
-        // Render inventory with clean filter state
+        // Render inventory with clean filter state + owned counts
         const state = storageService.getState();
         this.inventory.resetFilters();
         this.inventory.setSongs(this.currentSongs, {
-            caseName: this._getCaseDisplayName(mode),
-            unlockedIds: state.collection
+            caseName: this._getCaseDisplayName(targetMode),
+            unlockedIds: state.collection,
+            ownedCounts: state.inventoryCounts
         });
 
         if (this._hasInitialModeRendered) {
@@ -357,7 +490,7 @@ class App {
             const custom = dataService.getCustomCase() || storageService.getCustomCase();
             return custom?.name || 'Hòm Tự Tạo';
         }
-        const meta = this.caseManifest.find((c) => c.id === mode);
+        const meta = this._getCaseMeta(mode);
         return meta?.name || mode.toUpperCase();
     }
 
@@ -369,6 +502,9 @@ class App {
         if (this.spinOneBtn) this.spinOneBtn.disabled = spinning;
         if (this.spinFiveBtn) this.spinFiveBtn.disabled = spinning;
         this.modeButtons.forEach((btn) => {
+            btn.disabled = spinning;
+        });
+        this.gachaModeButtons.forEach((btn) => {
             btn.disabled = spinning;
         });
         this.skipSpinBtn?.classList.toggle('hidden', !spinning);
@@ -407,7 +543,8 @@ class App {
 
                 storageService.recordSpin(roll.song, this.currentMode, roll.isPity, {
                     nextPityCount: roll.nextPityCount,
-                    nextSeenIds: roll.nextSeenIds
+                    nextSeenIds: roll.nextSeenIds,
+                    source: 'roulette'
                 });
 
                 soundEngine.playWinSound(roll.song.rarity, roll.isPity);
@@ -475,7 +612,8 @@ class App {
 
                 storageService.recordSpinBatch(batch.results, this.currentMode, {
                     finalPityCount: batch.finalPityCount,
-                    finalSeenIds: batch.finalSeenIds
+                    finalSeenIds: batch.finalSeenIds,
+                    source: 'roulette5'
                 });
 
                 soundEngine.playWinSound(bestItem.song.rarity, bestItem.isPity);
@@ -503,8 +641,17 @@ class App {
         this.modals.openResultModal(song, { isPreview: true });
     }
 
+    _onModeActivityRecorded() {
+        this._refreshStatusUI();
+        if (this.currentGachaMode === 'tradeup') {
+            this.tradeUp.refresh();
+        }
+    }
+
     _handleStateRestored() {
         const state = storageService.getState();
+        this._applyLiteMode(storageService.getLiteMode());
+
         const audioSettings = storageService.getAudioSettings();
         soundEngine.setEnabled(audioSettings.sfxEnabled);
         bgmEngine.setVolume(audioSettings.bgmVolume);
@@ -520,7 +667,9 @@ class App {
             }
         }
 
+        this.switchGachaMode(storageService.getGachaMode(), { persist: false });
         this._refreshStatusUI();
+        this.tradeUp.refresh();
     }
 
     _handleCustomCaseSaved() {
@@ -540,7 +689,7 @@ class App {
         this._updateNoDupUI();
 
         const state = storageService.getState();
-        this.inventory.setUnlockedIds(state.collection);
+        this.inventory.setUnlockedIds(state.collection, state.inventoryCounts);
     }
 
     _updateHeaderUI() {

@@ -8,6 +8,10 @@
     "youtubeId": "STjzkjnLlZ4",
     "rarity": "GOLD",
     "subgenre": "Melodic Rap",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -20,6 +24,10 @@
     "youtubeId": "i0nd3NPJ4MI",
     "rarity": "RED",
     "subgenre": "Melodic Rap",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -32,6 +40,10 @@
     "youtubeId": "UVbv-PJXm14",
     "rarity": "GOLD",
     "subgenre": "Storytelling / Chill Rap",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -44,6 +56,10 @@
     "youtubeId": "Ws-QlpSltr8",
     "rarity": "GOLD",
     "subgenre": "Storytelling / Chill Rap",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -56,6 +72,10 @@
     "youtubeId": "ddaEtFOsFeM",
     "rarity": "RED",
     "subgenre": "Storytelling / Chill Rap",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -68,6 +88,10 @@
     "youtubeId": "LSMDNL4n0kM",
     "rarity": "PINK",
     "subgenre": "Storytelling / Chill Rap",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -80,6 +104,10 @@
     "youtubeId": "Yw9Ra2UiVLw",
     "rarity": "GOLD",
     "subgenre": "Melodic Rap",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -92,6 +120,10 @@
     "youtubeId": "U0Vr1zotKIo",
     "rarity": "RED",
     "subgenre": "Melodic Rap",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -104,6 +136,8 @@
     "youtubeId": "dz6xe0xXqYE",
     "rarity": "PINK",
     "subgenre": "Melodic Rap",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -116,6 +150,10 @@
     "youtubeId": "fyMgBQioTLo",
     "rarity": "GOLD",
     "subgenre": "Melodic Rap",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -128,6 +166,10 @@
     "youtubeId": "kFJd7U7vQ3o",
     "rarity": "RED",
     "subgenre": "Trap / Hype",
+    "year": 2021,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -140,6 +182,10 @@
     "youtubeId": "jgZkrA8E5do",
     "rarity": "GOLD",
     "subgenre": "Trap / Hype",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -152,6 +198,8 @@
     "youtubeId": "Rrr-5-4wcEs",
     "rarity": "PINK",
     "subgenre": "Melodic Rap",
+    "year": 2022,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -164,6 +212,10 @@
     "youtubeId": "95ahbau-rJk",
     "rarity": "RED",
     "subgenre": "Melodic Rap",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -176,6 +228,10 @@
     "youtubeId": "l4RyIm0dZyo",
     "rarity": "PURPLE",
     "subgenre": "Trap / Hype",
+    "year": 2018,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -188,6 +244,10 @@
     "youtubeId": "g20t_K9dlhU",
     "rarity": "GOLD",
     "subgenre": "Melodic Rap",
+    "year": 2018,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -200,6 +260,10 @@
     "youtubeId": "JqWuzvSMs08",
     "rarity": "PURPLE",
     "subgenre": "Trap / Hype",
+    "year": 2018,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -212,6 +276,10 @@
     "youtubeId": "ulECLsjJCKE",
     "rarity": "RED",
     "subgenre": "Old School / Boom Bap",
+    "year": 2018,
+    "tags": [
+      "classic"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -224,6 +292,10 @@
     "youtubeId": "fRAr0pj0gGE",
     "rarity": "GOLD",
     "subgenre": "Melodic Rap",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -236,6 +308,8 @@
     "youtubeId": "D164TFHeOcI",
     "rarity": "RED",
     "subgenre": "Melodic Rap",
+    "year": 2018,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -248,6 +322,10 @@
     "youtubeId": "aGUQsb31TEw",
     "rarity": "GOLD",
     "subgenre": "Melodic Rap",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -260,6 +338,10 @@
     "youtubeId": "2iidlwQ-NfU",
     "rarity": "RED",
     "subgenre": "Melodic Rap",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -272,6 +354,8 @@
     "youtubeId": "wvcSGGdnnII",
     "rarity": "PURPLE",
     "subgenre": "Storytelling / Chill Rap",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -284,6 +368,8 @@
     "youtubeId": "8sVtL0o-v7U",
     "rarity": "PINK",
     "subgenre": "Storytelling / Chill Rap",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -296,6 +382,10 @@
     "youtubeId": "p7YGAKeDPkM",
     "rarity": "PINK",
     "subgenre": "Trap / Hype",
+    "year": 2022,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -308,6 +398,10 @@
     "youtubeId": "u933bUFjV80",
     "rarity": "RED",
     "subgenre": "Old School / Boom Bap",
+    "year": 2020,
+    "tags": [
+      "classic"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -320,6 +414,10 @@
     "youtubeId": "J7eYhM6wXPo",
     "rarity": "PINK",
     "subgenre": "Storytelling / Chill Rap",
+    "year": 2021,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -332,6 +430,10 @@
     "youtubeId": "lUrmyU1cnxU",
     "rarity": "RED",
     "subgenre": "Melodic Rap",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -344,6 +446,10 @@
     "youtubeId": "vPz8ftK_4bk",
     "rarity": "PINK",
     "subgenre": "Old School / Boom Bap",
+    "year": 2023,
+    "tags": [
+      "classic"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -356,6 +462,10 @@
     "youtubeId": "7jQipab-Ddc",
     "rarity": "PURPLE",
     "subgenre": "Storytelling / Chill Rap",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -368,6 +478,10 @@
     "youtubeId": "SNES5Y-tYxM",
     "rarity": "PINK",
     "subgenre": "Storytelling / Chill Rap",
+    "year": 2020,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -380,6 +494,10 @@
     "youtubeId": "vTJdVE_gjI0",
     "rarity": "RED",
     "subgenre": "Storytelling / Chill Rap",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -392,6 +510,11 @@
     "youtubeId": "5e7e_KZINA4",
     "rarity": "PINK",
     "subgenre": "Storytelling / Chill Rap",
+    "year": 2015,
+    "tags": [
+      "national-hit",
+      "classic"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -404,6 +527,10 @@
     "youtubeId": "KKc_RMln5UY",
     "rarity": "RED",
     "subgenre": "Storytelling / Chill Rap",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -416,6 +543,11 @@
     "youtubeId": "86tDEt7IH40",
     "rarity": "PINK",
     "subgenre": "Trap / Hype",
+    "year": 2023,
+    "tags": [
+      "national-hit",
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -428,6 +560,10 @@
     "youtubeId": "sJt_i0hOugA",
     "rarity": "RED",
     "subgenre": "Melodic Rap",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -440,6 +576,8 @@
     "youtubeId": "TTwlhJzXHo4",
     "rarity": "PINK",
     "subgenre": "Melodic Rap",
+    "year": 2022,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -452,6 +590,10 @@
     "youtubeId": "KhTCatAKVpk",
     "rarity": "PURPLE",
     "subgenre": "Melodic Rap",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -464,6 +606,11 @@
     "youtubeId": "dm5-tn1Rug0",
     "rarity": "PINK",
     "subgenre": "Melodic Rap",
+    "year": 2023,
+    "tags": [
+      "national-hit",
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -476,6 +623,8 @@
     "youtubeId": "qeirSHIiErc",
     "rarity": "PURPLE",
     "subgenre": "Melodic Rap",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -488,6 +637,8 @@
     "youtubeId": "O2ZfBvJAt94",
     "rarity": "PURPLE",
     "subgenre": "Trap / Hype",
+    "year": 2020,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -500,6 +651,10 @@
     "youtubeId": "L0NZW6pgSLc",
     "rarity": "PURPLE",
     "subgenre": "Old School / Boom Bap",
+    "year": 2019,
+    "tags": [
+      "classic"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -512,6 +667,10 @@
     "youtubeId": "2tU6E0TxQ9Q",
     "rarity": "PURPLE",
     "subgenre": "Trap / Hype",
+    "year": 2017,
+    "tags": [
+      "classic"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -524,6 +683,11 @@
     "youtubeId": "BurYzEr9CpA",
     "rarity": "PURPLE",
     "subgenre": "Old School / Boom Bap",
+    "year": 2013,
+    "tags": [
+      "national-hit",
+      "classic"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -536,6 +700,8 @@
     "youtubeId": "cX-Oqdt7gmc",
     "rarity": "PURPLE",
     "subgenre": "Trap / Hype",
+    "year": 2019,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -548,6 +714,10 @@
     "youtubeId": "5WkwBKu1le0",
     "rarity": "PINK",
     "subgenre": "Melodic Rap",
+    "year": 2023,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -560,6 +730,10 @@
     "youtubeId": "6aBnhxRvmok",
     "rarity": "PURPLE",
     "subgenre": "Trap / Hype",
+    "year": 2021,
+    "tags": [
+      "viral"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -572,6 +746,8 @@
     "youtubeId": "OerAX-zKyvg",
     "rarity": "PURPLE",
     "subgenre": "Old School / Boom Bap",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -584,6 +760,10 @@
     "youtubeId": "HXkh7EOqcQ4",
     "rarity": "PINK",
     "subgenre": "Melodic Rap",
+    "year": 2018,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -596,6 +776,10 @@
     "youtubeId": "gUr4qp6YGLs",
     "rarity": "PURPLE",
     "subgenre": "Storytelling / Chill Rap",
+    "year": 2017,
+    "tags": [
+      "classic"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -608,6 +792,10 @@
     "youtubeId": "3ZXAuSjDiOY",
     "rarity": "RED",
     "subgenre": "Diss Underground",
+    "year": 2016,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -620,6 +808,10 @@
     "youtubeId": "Keqy1pRAgbM",
     "rarity": "PINK",
     "subgenre": "Diss Underground",
+    "year": 2017,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -632,6 +824,10 @@
     "youtubeId": "s4v-TbKvDrs",
     "rarity": "PURPLE",
     "subgenre": "Diss Underground",
+    "year": 2018,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -644,6 +840,11 @@
     "youtubeId": "GRKDVILITME",
     "rarity": "GOLD",
     "subgenre": "Diss Underground",
+    "year": 2018,
+    "tags": [
+      "diss",
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -656,6 +857,10 @@
     "youtubeId": "hLLtbbOk0mg",
     "rarity": "PURPLE",
     "subgenre": "Diss Underground",
+    "year": 2018,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -668,6 +873,10 @@
     "youtubeId": "FNaGG_jVcBo",
     "rarity": "PINK",
     "subgenre": "Diss Underground",
+    "year": 2018,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -680,6 +889,10 @@
     "youtubeId": "YsTGaSuDWw4",
     "rarity": "PURPLE",
     "subgenre": "Diss Underground",
+    "year": 2019,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -692,6 +905,11 @@
     "youtubeId": "jvWx7ezilcA",
     "rarity": "GOLD",
     "subgenre": "Diss Underground",
+    "year": 2020,
+    "tags": [
+      "diss",
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -704,6 +922,10 @@
     "youtubeId": "e-CUlplLpP0",
     "rarity": "PURPLE",
     "subgenre": "Diss Underground",
+    "year": 2018,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -716,6 +938,10 @@
     "youtubeId": "lr0lzRzcoGc",
     "rarity": "PINK",
     "subgenre": "Diss Underground",
+    "year": 2013,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -728,6 +954,10 @@
     "youtubeId": "sW6mc8ksn8k",
     "rarity": "PINK",
     "subgenre": "Diss Underground",
+    "year": 2017,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -740,6 +970,10 @@
     "youtubeId": "pfM8tWUiX4c",
     "rarity": "RED",
     "subgenre": "Diss Underground",
+    "year": 2016,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -752,6 +986,10 @@
     "youtubeId": "92s0h4E9ibE",
     "rarity": "PINK",
     "subgenre": "Diss Underground",
+    "year": 2018,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -764,6 +1002,10 @@
     "youtubeId": "oS6OT8ePzqw",
     "rarity": "PINK",
     "subgenre": "Diss Underground",
+    "year": 2015,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -776,6 +1018,10 @@
     "youtubeId": "_lzrd0_KjB8",
     "rarity": "GOLD",
     "subgenre": "Diss Underground",
+    "year": 2021,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -788,6 +1034,10 @@
     "youtubeId": "2qfkVXhX_54",
     "rarity": "RED",
     "subgenre": "Diss Underground",
+    "year": 2021,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -800,6 +1050,10 @@
     "youtubeId": "WtyQoy30Umw",
     "rarity": "PINK",
     "subgenre": "Diss Underground",
+    "year": 2018,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -812,6 +1066,12 @@
     "youtubeId": "L08cE5jOhsg",
     "rarity": "GOLD",
     "subgenre": "Diss Underground",
+    "year": 2011,
+    "tags": [
+      "diss",
+      "national-hit",
+      "classic"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -824,6 +1084,11 @@
     "youtubeId": "EbxwMz7djA8",
     "rarity": "RED",
     "subgenre": "Diss Underground",
+    "year": 2011,
+    "tags": [
+      "diss",
+      "classic"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -836,6 +1101,11 @@
     "youtubeId": "ayPBQ35FPIw",
     "rarity": "PURPLE",
     "subgenre": "Diss Underground",
+    "year": 2010,
+    "tags": [
+      "diss",
+      "classic"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -848,6 +1118,11 @@
     "youtubeId": "Mt8VnhbbIVc",
     "rarity": "GOLD",
     "subgenre": "Diss Underground",
+    "year": 2020,
+    "tags": [
+      "diss",
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -860,6 +1135,10 @@
     "youtubeId": "e957ngLVW0o",
     "rarity": "PURPLE",
     "subgenre": "Diss Underground",
+    "year": 2013,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -872,6 +1151,10 @@
     "youtubeId": "kMoOEvdEnE8",
     "rarity": "PINK",
     "subgenre": "Diss Underground",
+    "year": 2013,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -884,6 +1167,10 @@
     "youtubeId": "3hvaNDUjuzg",
     "rarity": "PURPLE",
     "subgenre": "Diss Underground",
+    "year": 2013,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -896,6 +1183,10 @@
     "youtubeId": "Hi5shQEfVxE",
     "rarity": "RED",
     "subgenre": "Diss Underground",
+    "year": 2018,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -908,6 +1199,10 @@
     "youtubeId": "R47YwUQvgBI",
     "rarity": "PURPLE",
     "subgenre": "Diss Underground",
+    "year": 2018,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -920,6 +1215,11 @@
     "youtubeId": "rkj4J7dUAsQ",
     "rarity": "RED",
     "subgenre": "Diss Underground",
+    "year": 2011,
+    "tags": [
+      "diss",
+      "classic"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -932,6 +1232,11 @@
     "youtubeId": "wkmQBxD9VMM",
     "rarity": "RED",
     "subgenre": "Diss Underground",
+    "year": 2014,
+    "tags": [
+      "diss",
+      "classic"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -944,6 +1249,10 @@
     "youtubeId": "0bhGOuHAua8",
     "rarity": "PURPLE",
     "subgenre": "Diss Underground",
+    "year": 2018,
+    "tags": [
+      "diss"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -956,6 +1265,596 @@
     "youtubeId": "58c4-M7V9ks",
     "rarity": "PINK",
     "subgenre": "Diss Underground",
+    "year": 2021,
+    "tags": [
+      "diss"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-081",
+    "legacyId": null,
+    "title": "từ chối nhẹ nhàng thôi",
+    "artist": "Phúc Du ft. Bích Phương",
+    "group": "",
+    "youtubeId": "Kma3NpC3JKQ",
+    "rarity": "GOLD",
+    "subgenre": "Melodic Rap",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-082",
+    "legacyId": null,
+    "title": "Yêu Anh Đi Mẹ Anh Bán Bánh Mì",
+    "artist": "Phúc Du",
+    "group": "",
+    "youtubeId": "-7sISWuTdj0",
+    "rarity": "GOLD",
+    "subgenre": "Melodic Rap",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-083",
+    "legacyId": null,
+    "title": "Đứa Nào Làm Em Buồn?",
+    "artist": "Phúc Du ft. Hoàng Dũng",
+    "group": "",
+    "youtubeId": "1ntkDbxTnXA",
+    "rarity": "RED",
+    "subgenre": "Melodic Rap",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-084",
+    "legacyId": null,
+    "title": "Anh Không Thề Gì Đâu Anh Làm",
+    "artist": "Phúc Du",
+    "group": "ARKA Records",
+    "youtubeId": "me0a3KSvEnI",
+    "rarity": "RED",
+    "subgenre": "Trap / Hype",
+    "year": 2019,
+    "tags": [
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-085",
+    "legacyId": null,
+    "title": "Replay Trên Con Guây",
+    "artist": "Phúc Du ft. Đan Ni",
+    "group": "",
+    "youtubeId": "Ci34un4CVZU",
+    "rarity": "PINK",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2022,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-086",
+    "legacyId": null,
+    "title": "ARKA Cypher 2020",
+    "artist": "Phúc Du, Hazel, Linh Thộn, King Kudo",
+    "group": "ARKA Records",
+    "youtubeId": "MOqK6eGgxVc",
+    "rarity": "RED",
+    "subgenre": "Trap / Hype",
+    "year": 2020,
+    "tags": [
+      "cypher"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-087",
+    "legacyId": null,
+    "title": "NO LOVE",
+    "artist": "Hazel",
+    "group": "ARKA Records",
+    "youtubeId": "FwzP-YIPQqI",
+    "rarity": "PINK",
+    "subgenre": "Trap / Hype",
+    "year": 2022,
+    "tags": [
+      "drill"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-088",
+    "legacyId": null,
+    "title": "Sát Sườn",
+    "artist": "Hazel x NxT ft. Longb1nh",
+    "group": "ARKA Records",
+    "youtubeId": "0yOeDgD_vO8",
+    "rarity": "PURPLE",
+    "subgenre": "Trap / Hype",
+    "year": 2023,
+    "tags": [
+      "drill"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-089",
+    "legacyId": null,
+    "title": "PHỐ YÊU ĐƯƠNG",
+    "artist": "Hazel",
+    "group": "ARKA Records",
+    "youtubeId": "I_Hrh9X76K0",
+    "rarity": "PURPLE",
+    "subgenre": "Melodic Rap",
+    "year": 2024,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-090",
+    "legacyId": null,
+    "title": "21 & Savage",
+    "artist": "Hazel",
+    "group": "ARKA Records",
+    "youtubeId": "IoZomGggqWo",
+    "rarity": "PURPLE",
+    "subgenre": "Trap / Hype",
+    "year": 2021,
+    "tags": [
+      "drill"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-091",
+    "legacyId": null,
+    "title": "Người Ta Đi Bốc Đầu",
+    "artist": "Diêu Bông x Sương x CCMK",
+    "group": "Nơi Tình Yêu Bốc Đầu",
+    "youtubeId": "Ye0pOuTPUys",
+    "rarity": "RED",
+    "subgenre": "Mashup / Viral",
+    "year": 2024,
+    "tags": [
+      "viral",
+      "parody"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-092",
+    "legacyId": null,
+    "title": "Nhạc Tết Căng Nhất 2025 (Phương)",
+    "artist": "CCMK x Lê Bảo",
+    "group": "Nơi Tình Yêu Bốc Đầu",
+    "youtubeId": "0DQUu0xW0fE",
+    "rarity": "PINK",
+    "subgenre": "Mashup / Viral",
+    "year": 2025,
+    "tags": [
+      "viral",
+      "parody"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-093",
+    "legacyId": null,
+    "title": "Lao 3 Khổ 4 (Lao Tâm Khổ Tứ Parody)",
+    "artist": "CCMK x Cậu Phát",
+    "group": "Nơi Tình Yêu Bốc Đầu",
+    "youtubeId": "R04nuDMdVwg",
+    "rarity": "PURPLE",
+    "subgenre": "Mashup / Viral",
+    "year": 2024,
+    "tags": [
+      "viral",
+      "parody"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-094",
+    "legacyId": null,
+    "title": "Công Chúa Pong Póng",
+    "artist": "G Rose x CCMK",
+    "group": "Nơi Tình Yêu Bốc Đầu",
+    "youtubeId": "TwgvUznpD_4",
+    "rarity": "PURPLE",
+    "subgenre": "Mashup / Viral",
+    "year": 2024,
+    "tags": [
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-095",
+    "legacyId": null,
+    "title": "Rối",
+    "artist": "Skyler",
+    "group": "",
+    "youtubeId": "xiKupcmj6NU",
+    "rarity": "RED",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2016,
+    "tags": [
+      "classic"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-096",
+    "legacyId": null,
+    "title": "Về Đời",
+    "artist": "Skyler",
+    "group": "",
+    "youtubeId": "0yB2xNEGkdM",
+    "rarity": "PINK",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2024,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-097",
+    "legacyId": null,
+    "title": "Quên Hết Đi",
+    "artist": "Skyler ft. Kuppj, Scott, NKQ7, NAD, Mr Nhân, Twiss Lê",
+    "group": "SGM",
+    "youtubeId": "25CAiig5vd4",
+    "rarity": "PURPLE",
+    "subgenre": "Old School / Boom Bap",
+    "year": 2025,
+    "tags": [
+      "collab"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-098",
+    "legacyId": null,
+    "title": "Em",
+    "artist": "Cậu Phát (Gió)",
+    "group": "Gió & AE",
+    "youtubeId": "wCm9Wpj5GvM",
+    "rarity": "RED",
+    "subgenre": "Melodic Rap",
+    "year": 2024,
+    "tags": [
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-099",
+    "legacyId": null,
+    "title": "Gió Thế Thôi",
+    "artist": "Gió (Cậu Phát)",
+    "group": "Gió & AE",
+    "youtubeId": "yns-TefVamI",
+    "rarity": "PINK",
+    "subgenre": "Melodic Rap",
+    "year": 2025,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-100",
+    "legacyId": null,
+    "title": "bút, giấy, vở",
+    "artist": "Gió (Cậu Phát) & gvahig",
+    "group": "Gió & AE",
+    "youtubeId": "UebmVXBXdsA",
+    "rarity": "PINK",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2025,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-101",
+    "legacyId": null,
+    "title": "Tôi Nuôi Cô",
+    "artist": "Gió (Cậu Phát)",
+    "group": "Gió & AE",
+    "youtubeId": "29coAoUwU80",
+    "rarity": "PURPLE",
+    "subgenre": "Melodic Rap",
+    "year": 2025,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-102",
+    "legacyId": null,
+    "title": "Ghé Qua",
+    "artist": "Dick x PC x Tofu",
+    "group": "TaynguyenSound",
+    "youtubeId": "zEWSSod0zTY",
+    "rarity": "GOLD",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2018,
+    "tags": [
+      "national-hit",
+      "classic"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-103",
+    "legacyId": null,
+    "title": "10 Ngàn Năm",
+    "artist": "PC",
+    "group": "TaynguyenSound",
+    "youtubeId": "2-zSSzg8i3Y",
+    "rarity": "GOLD",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2019,
+    "tags": [
+      "national-hit",
+      "classic"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-104",
+    "legacyId": null,
+    "title": "Có Một Người, Luôn Cười Khi Anh Đến",
+    "artist": "Tofu, PC & D.Blue",
+    "group": "TaynguyenSound",
+    "youtubeId": "W07ue_ToXZQ",
+    "rarity": "RED",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2018,
+    "tags": [
+      "classic"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-105",
+    "legacyId": null,
+    "title": "Mây Lang Thang",
+    "artist": "Tùng TeA & PC ft. New$oulZ",
+    "group": "TaynguyenSound",
+    "youtubeId": "840Vw6IB5Zw",
+    "rarity": "PINK",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2020,
+    "tags": [
+      "classic"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-106",
+    "legacyId": null,
+    "title": "Cổ Điển (Classic Love)",
+    "artist": "Tofu x VoVanDuc",
+    "group": "TaynguyenSound",
+    "youtubeId": "NWvYZT-HU54",
+    "rarity": "PINK",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2018,
+    "tags": [
+      "classic"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-107",
+    "legacyId": null,
+    "title": "Trước Khi Tuổi Trẻ Này Đóng Lối",
+    "artist": "Ngắn x Xám x Dick",
+    "group": "Bạn Có Tài Mà",
+    "youtubeId": "Oz8RF_1eGxw",
+    "rarity": "GOLD",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-108",
+    "legacyId": null,
+    "title": "6H Chill",
+    "artist": "Dick, Ron Phan, Xám, Chúc Hỷ, J.Key, Giáo Sư Khơ Me",
+    "group": "Bạn Có Tài Mà",
+    "youtubeId": "sK17eMaPo0Y",
+    "rarity": "RED",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2020,
+    "tags": [
+      "classic"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-109",
+    "legacyId": null,
+    "title": "Sài Gòn Funky",
+    "artist": "Dick x 2Can",
+    "group": "Bạn Có Tài Mà",
+    "youtubeId": "XbiM7Jud3AU",
+    "rarity": "PINK",
+    "subgenre": "Old School / Boom Bap",
+    "year": 2018,
+    "tags": [
+      "classic"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-110",
+    "legacyId": null,
+    "title": "Nếu Một Ngày Chúng Ta Không Còn Gặp",
+    "artist": "Dick ft. 2Can",
+    "group": "Bạn Có Tài Mà",
+    "youtubeId": "Khzdw9PLZ9M",
+    "rarity": "PURPLE",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2019,
+    "tags": [
+      "classic"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-111",
+    "legacyId": null,
+    "title": "Xanh",
+    "artist": "MC12 x 2Can",
+    "group": "",
+    "youtubeId": "SLX3JFcoY7g",
+    "rarity": "GOLD",
+    "subgenre": "Melodic Rap",
+    "year": 2024,
+    "tags": [
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-112",
+    "legacyId": null,
+    "title": "Một Ngày Bình Yên",
+    "artist": "2Can ft. Khánh Jayz",
+    "group": "",
+    "youtubeId": "rkPZl3rl5Q4",
+    "rarity": "RED",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2019,
+    "tags": [
+      "classic"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-113",
+    "legacyId": null,
+    "title": "Xấu",
+    "artist": "Khánh Jayz x 2Can",
+    "group": "Bạn Có Tài Mà",
+    "youtubeId": "jbVMPFgSUlE",
+    "rarity": "PINK",
+    "subgenre": "Storytelling / Chill Rap",
+    "year": 2018,
+    "tags": [
+      "classic"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-114",
+    "legacyId": null,
+    "title": "Ai Đưa Em Về Nếu Một Ngày Chúng Ta Không Còn Gặp (Mashup)",
+    "artist": "1nG x 2Can x Dick",
+    "group": "Bạn Có Tài Mà",
+    "youtubeId": "rIXKpCkSpdg",
+    "rarity": "PINK",
+    "subgenre": "Mashup / Viral",
+    "year": 2019,
+    "tags": [
+      "mashup",
+      "viral"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-115",
+    "legacyId": null,
+    "title": "Đóa Hoa Tươi",
+    "artist": "MC12 x 2Can",
+    "group": "",
+    "youtubeId": "pgf1c5FFrLU",
+    "rarity": "PURPLE",
+    "subgenre": "Melodic Rap",
+    "year": 2024,
+    "tags": [
+      "collab"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-116",
+    "legacyId": null,
+    "title": "Ma Cô",
+    "artist": "2Can x Lee7 x Yung Gun x Mr Nhân x Skyler",
+    "group": "",
+    "youtubeId": "KGRZ3wsrXZc",
+    "rarity": "PURPLE",
+    "subgenre": "Old School / Boom Bap",
+    "year": 2025,
+    "tags": [
+      "collab"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "vietrap-117",
+    "legacyId": null,
+    "title": "I Like Hiphop",
+    "artist": "2Can x Khánh Jayz x MC12",
+    "group": "",
+    "youtubeId": "VL0YTpiya1o",
+    "rarity": "PURPLE",
+    "subgenre": "Old School / Boom Bap",
+    "year": 2024,
+    "tags": [
+      "collab"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   }

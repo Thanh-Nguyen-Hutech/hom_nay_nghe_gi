@@ -31,10 +31,7 @@
         transparent 100%
     );
     background-size: 200% 100%;
-    box-shadow:
-        0 0 12px rgba(56, 189, 248, 0.72),
-        0 0 20px rgba(255, 215, 0, 0.45);
-    transition: opacity 240ms var(--ease-out);
+    transition: opacity 220ms var(--ease-out);
 }
 
 .case-container::before {
@@ -129,10 +126,10 @@
         rgba(255, 215, 0, 0.92) 85%,
         #ffd700 100%
     );
-    box-shadow: 0 0 12px rgba(255, 215, 0, 0.85);
+    box-shadow: 0 0 8px rgba(255, 215, 0, 0.75);
     z-index: 20;
     pointer-events: none;
-    will-change: transform, filter;
+    will-change: transform;
 }
 
 .pointer::before,
@@ -143,8 +140,7 @@
     transform: translateX(-50%);
     width: 0;
     height: 0;
-    filter: drop-shadow(0 0 8px rgba(255, 215, 0, 0.9));
-    transition: transform 80ms ease-out, filter 80ms ease-out;
+    transition: transform 80ms ease-out;
 }
 
 /* Top Gold Triangle */
@@ -166,19 +162,24 @@
 /* Pointer Deflection / Tick Kick when Cards Pass Center */
 .pointer.is-tick {
     animation: pointerKick 115ms cubic-bezier(0.22, 1, 0.36, 1);
-    box-shadow:
-        0 0 16px rgba(255, 232, 125, 1),
-        0 0 28px rgba(255, 215, 0, 0.75);
+    background: linear-gradient(
+        180deg,
+        #fffbeb 0%,
+        #ffd700 20%,
+        #fde047 50%,
+        #ffd700 80%,
+        #fffbeb 100%
+    );
 }
 
 .pointer.is-tick::before {
     transform: translateX(-50%) translateY(2px) scale(1.12);
-    filter: drop-shadow(0 0 14px rgba(255, 240, 150, 1));
+    border-top-color: #fef08a;
 }
 
 .pointer.is-tick::after {
     transform: translateX(-50%) translateY(-2px) scale(1.12);
-    filter: drop-shadow(0 0 14px rgba(255, 240, 150, 1));
+    border-bottom-color: #fef08a;
 }
 
 /* ==========================================================================
@@ -195,24 +196,22 @@
 }
 
 .case-container.is-spinning .reel-window {
-    border-color: rgba(56, 189, 248, 0.55);
+    border-color: rgba(56, 189, 248, 0.72);
     box-shadow:
-        inset 0 0 42px rgba(0, 0, 0, 0.92),
-        0 0 32px rgba(56, 189, 248, 0.24),
-        0 0 58px rgba(255, 215, 0, 0.14);
-    transition: border-color 240ms ease, box-shadow 240ms ease;
+        inset 0 0 32px rgba(0, 0, 0, 0.88),
+        0 0 16px rgba(56, 189, 248, 0.22);
+    transition: border-color 220ms ease;
 }
 
 .case-container.is-decelerating .reel-window {
-    border-color: rgba(255, 215, 0, 0.62);
+    border-color: rgba(255, 215, 0, 0.82);
     box-shadow:
-        inset 0 0 42px rgba(0, 0, 0, 0.92),
-        0 0 36px rgba(255, 215, 0, 0.26),
-        0 0 60px rgba(245, 158, 11, 0.16);
+        inset 0 0 32px rgba(0, 0, 0, 0.88),
+        0 0 18px rgba(255, 215, 0, 0.26);
 }
 
 /* ==========================================================================
-   SONG CARD ON REEL (CS:GO CASE CARD — GLASSMORPHISM DEPTH)
+   SONG CARD ON REEL (CS:GO CASE CARD — 60FPS CONTAINED)
    ========================================================================== */
 
 .song-card {
@@ -222,16 +221,14 @@
     margin: 0 5px;
     display: flex;
     flex-direction: column;
-    background: linear-gradient(180deg, rgba(28, 37, 54, 0.92) 0%, rgba(16, 21, 32, 0.96) 100%);
-    border: 1px solid rgba(148, 163, 184, 0.2);
+    background: linear-gradient(180deg, #1b2434 0%, #101520 100%);
+    border: 1px solid rgba(148, 163, 184, 0.22);
     border-radius: var(--radius-md);
     overflow: hidden;
     position: relative;
-    box-shadow:
-        0 8px 20px rgba(0, 0, 0, 0.5),
-        inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    contain: layout style paint;
     user-select: none;
-    transition: transform 260ms var(--ease-out), box-shadow 260ms var(--ease-out), border-color 260ms ease;
+    transition: transform 240ms var(--ease-out), border-color 220ms ease;
 }
 
 /* Subtle Top Specular Glass Highlight */
@@ -248,11 +245,8 @@
 }
 
 .song-card.is-winner {
-    border-color: rgba(255, 255, 255, 0.72);
-    box-shadow:
-        0 0 24px rgba(255, 215, 0, 0.45),
-        0 10px 26px rgba(0, 0, 0, 0.65),
-        inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    border-color: #fef08a;
+    box-shadow: 0 0 16px rgba(255, 215, 0, 0.42);
     z-index: 5;
 }
 
@@ -338,65 +332,56 @@
     background: var(--rarity-blue);
 }
 
-/* Rarity Styles on Reel Cards */
+/* Rarity Styles on Reel Cards (Crisp Border-Driven, Zero Heavy Blur) */
 .song-card.rarity-gold {
-    border-color: rgba(255, 215, 0, 0.65);
-    background: linear-gradient(180deg, rgba(255, 215, 0, 0.14) 0%, #151923 55%, #10141d 100%);
-    box-shadow: 0 0 18px rgba(255, 215, 0, 0.28);
+    border-color: rgba(255, 215, 0, 0.75);
+    background: linear-gradient(180deg, rgba(255, 215, 0, 0.16) 0%, #151923 55%, #10141d 100%);
 }
 .song-card.rarity-gold::after {
     background: linear-gradient(90deg, #f59e0b, #ffd700, #fef08a);
-    box-shadow: 0 -2px 12px rgba(255, 215, 0, 0.85);
 }
 .song-card.rarity-gold .song-badge {
     color: #ffd700;
 }
 
 .song-card.rarity-red {
-    border-color: rgba(235, 75, 75, 0.55);
-    background: linear-gradient(180deg, rgba(235, 75, 75, 0.12) 0%, #151923 55%, #10141d 100%);
-    box-shadow: 0 0 14px rgba(235, 75, 75, 0.22);
+    border-color: rgba(235, 75, 75, 0.65);
+    background: linear-gradient(180deg, rgba(235, 75, 75, 0.13) 0%, #151923 55%, #10141d 100%);
 }
 .song-card.rarity-red::after {
     background: var(--rarity-red);
-    box-shadow: 0 -2px 10px rgba(235, 75, 75, 0.8);
 }
 .song-card.rarity-red .song-badge {
     color: #ff7b7b;
 }
 
 .song-card.rarity-pink {
-    border-color: rgba(211, 44, 230, 0.5);
-    background: linear-gradient(180deg, rgba(211, 44, 230, 0.11) 0%, #151923 55%, #10141d 100%);
-    box-shadow: 0 0 12px rgba(211, 44, 230, 0.2);
+    border-color: rgba(211, 44, 230, 0.6);
+    background: linear-gradient(180deg, rgba(211, 44, 230, 0.12) 0%, #151923 55%, #10141d 100%);
 }
 .song-card.rarity-pink::after {
     background: var(--rarity-pink);
-    box-shadow: 0 -2px 10px rgba(211, 44, 230, 0.75);
 }
 .song-card.rarity-pink .song-badge {
     color: #f472ff;
 }
 
 .song-card.rarity-purple {
-    border-color: rgba(136, 71, 255, 0.48);
-    background: linear-gradient(180deg, rgba(136, 71, 255, 0.11) 0%, #151923 55%, #10141d 100%);
-    box-shadow: 0 0 12px rgba(136, 71, 255, 0.2);
+    border-color: rgba(136, 71, 255, 0.58);
+    background: linear-gradient(180deg, rgba(136, 71, 255, 0.12) 0%, #151923 55%, #10141d 100%);
 }
 .song-card.rarity-purple::after {
     background: var(--rarity-purple);
-    box-shadow: 0 -2px 10px rgba(136, 71, 255, 0.75);
 }
 .song-card.rarity-purple .song-badge {
     color: #b794ff;
 }
 
 .song-card.rarity-blue {
-    border-color: rgba(56, 189, 248, 0.45);
+    border-color: rgba(56, 189, 248, 0.55);
 }
 .song-card.rarity-blue::after {
     background: var(--rarity-blue);
-    box-shadow: 0 -2px 10px rgba(56, 189, 248, 0.7);
 }
 .song-card.rarity-blue .song-badge {
     color: #7dd3fc;

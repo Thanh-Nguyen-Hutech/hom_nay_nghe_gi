@@ -8,6 +8,8 @@
     "youtubeId": "3GWscde8rM8",
     "rarity": "RED",
     "subgenre": "NMIXX MV",
+    "year": 2022,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -20,6 +22,8 @@
     "youtubeId": "p1bjnyDqI9k",
     "rarity": "RED",
     "subgenre": "NMIXX MV",
+    "year": 2022,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -32,6 +36,8 @@
     "youtubeId": "kBwikDvbRbI",
     "rarity": "PURPLE",
     "subgenre": "NMIXX MV",
+    "year": 2022,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -44,6 +50,8 @@
     "youtubeId": "5eh6Vj_vVg4",
     "rarity": "PURPLE",
     "subgenre": "NMIXX MV",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -56,6 +64,10 @@
     "youtubeId": "EDnwWcFpObo",
     "rarity": "RED",
     "subgenre": "NMIXX MV",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -68,6 +80,8 @@
     "youtubeId": "fqBAzCH4-9g",
     "rarity": "PINK",
     "subgenre": "NMIXX MV",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -80,6 +94,8 @@
     "youtubeId": "Rd2wppggYxo",
     "rarity": "PURPLE",
     "subgenre": "NMIXX MV",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -92,6 +108,8 @@
     "youtubeId": "MMtRxcy8PX0",
     "rarity": "GOLD",
     "subgenre": "NMIXX MV",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -104,6 +122,10 @@
     "youtubeId": "7UecFm_bSTU",
     "rarity": "GOLD",
     "subgenre": "NMIXX MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -116,6 +138,8 @@
     "youtubeId": "_Q8Jskeps9w",
     "rarity": "RED",
     "subgenre": "NMIXX MV",
+    "year": 2024,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -128,6 +152,10 @@
     "youtubeId": "aFrQIJ5cbRc",
     "rarity": "RED",
     "subgenre": "NMIXX MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -140,6 +168,11 @@
     "youtubeId": "EmeW6li6bbo",
     "rarity": "GOLD",
     "subgenre": "NMIXX MV",
+    "year": 2025,
+    "tags": [
+      "new-release",
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -152,6 +185,10 @@
     "youtubeId": "1tkjwhhYIFU",
     "rarity": "PINK",
     "subgenre": "NMIXX MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -164,6 +201,10 @@
     "youtubeId": "-SEKt_0pdHM",
     "rarity": "PINK",
     "subgenre": "NMIXX MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -176,6 +217,10 @@
     "youtubeId": "6Ycn9qZK09I",
     "rarity": "RED",
     "subgenre": "NMIXX MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -188,6 +233,10 @@
     "youtubeId": "roHWN9fL2SM",
     "rarity": "RED",
     "subgenre": "NMIXX MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -200,6 +249,8 @@
     "youtubeId": "kY1zVcDhUSU",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2022,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -212,6 +263,8 @@
     "youtubeId": "4wKU9oIXnTI",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2022,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -224,6 +277,8 @@
     "youtubeId": "lH_n29wkT_4",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2023,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -236,6 +291,8 @@
     "youtubeId": "10rFWzIFVMc",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2023,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -248,6 +305,8 @@
     "youtubeId": "4q3JKyLc4xA",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2023,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -260,6 +319,8 @@
     "youtubeId": "WY9DAofy0QI",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2023,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -272,6 +333,8 @@
     "youtubeId": "h00DpJn_ldM",
     "rarity": "RED",
     "subgenre": "NMIXX B-side",
+    "year": 2024,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -284,6 +347,8 @@
     "youtubeId": "h-7ag-IkUdE",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2024,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -296,6 +361,8 @@
     "youtubeId": "v7rfkLyeTzs",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2024,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -308,6 +375,8 @@
     "youtubeId": "FjMmFPLpScU",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2024,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -320,6 +389,8 @@
     "youtubeId": "M8iMREaObhM",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2024,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -332,6 +403,8 @@
     "youtubeId": "AdM-q3FDrFI",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2024,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -344,6 +417,8 @@
     "youtubeId": "PtL6nkdYQtQ",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2024,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -356,6 +431,8 @@
     "youtubeId": "zaXETgj2a0U",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2024,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -368,6 +445,8 @@
     "youtubeId": "N5C8ofAOLiM",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2024,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -380,6 +459,8 @@
     "youtubeId": "zhrT1cmQ9zA",
     "rarity": "RED",
     "subgenre": "NMIXX B-side",
+    "year": 2024,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -392,6 +473,10 @@
     "youtubeId": "jy0qJC6IbgY",
     "rarity": "RED",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -404,6 +489,10 @@
     "youtubeId": "m-ds3t1QkKc",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -416,6 +505,10 @@
     "youtubeId": "Ay8wCtL3b-s",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -428,6 +521,10 @@
     "youtubeId": "qQhEwaHszKo",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -440,6 +537,10 @@
     "youtubeId": "JLUqbQJswyA",
     "rarity": "RED",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -452,6 +553,10 @@
     "youtubeId": "RblIsNFR1j4",
     "rarity": "RED",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -464,6 +569,10 @@
     "youtubeId": "dgeH9vxwYss",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -476,6 +585,10 @@
     "youtubeId": "y4LlcShv9xs",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -488,6 +601,10 @@
     "youtubeId": "Ns0S-fnoBYQ",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -500,6 +617,10 @@
     "youtubeId": "O4Sp0fxR_pE",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -512,6 +633,10 @@
     "youtubeId": "htpM--gDJEw",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -524,6 +649,10 @@
     "youtubeId": "sdDY6tSJjFg",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -536,6 +665,10 @@
     "youtubeId": "gUSdNGgO7wE",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -548,6 +681,10 @@
     "youtubeId": "34FwKqTKAW8",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -560,6 +697,10 @@
     "youtubeId": "oiqUjW5OHV4",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -572,6 +713,10 @@
     "youtubeId": "Ws7qykbmAN8",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -584,6 +729,10 @@
     "youtubeId": "8GWbzjE_E7o",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -596,6 +745,10 @@
     "youtubeId": "zhvnMYsdY3s",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -608,6 +761,10 @@
     "youtubeId": "HvbggieqqUk",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -620,6 +777,10 @@
     "youtubeId": "e7t8JzqVXcs",
     "rarity": "RED",
     "subgenre": "NMIXX B-side",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -632,6 +793,10 @@
     "youtubeId": "nWieHUQ_QbY",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -644,6 +809,10 @@
     "youtubeId": "zuS4oIxy2iA",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -656,6 +825,10 @@
     "youtubeId": "H6Uv2xfdo0I",
     "rarity": "PINK",
     "subgenre": "NMIXX B-side",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -668,6 +841,10 @@
     "youtubeId": "Ttkuuf4corU",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -680,6 +857,10 @@
     "youtubeId": "TiTK9siBt0g",
     "rarity": "PURPLE",
     "subgenre": "NMIXX B-side",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -692,6 +873,8 @@
     "youtubeId": "9mQk7Evt6Vs",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2018,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -704,6 +887,8 @@
     "youtubeId": "OKNXn2qCEws",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2018,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -716,6 +901,8 @@
     "youtubeId": "2cevbhEqQF4",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2019,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -728,6 +915,8 @@
     "youtubeId": "om3n2ni8luE",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2020,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -740,6 +929,8 @@
     "youtubeId": "z3szNvgQxHo",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2021,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -752,6 +943,10 @@
     "youtubeId": "Jh4QFaPmdss",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -764,6 +959,10 @@
     "youtubeId": "fCO7f0SmrDc",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -776,6 +975,10 @@
     "youtubeId": "7HDeem-JaSY",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -788,6 +991,8 @@
     "youtubeId": "6f3RzjXPQwA",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -800,6 +1005,8 @@
     "youtubeId": "rTKqSmX9XhQ",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -812,6 +1019,8 @@
     "youtubeId": "0rtV5esQT6I",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2015,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -824,6 +1033,10 @@
     "youtubeId": "c7rCyll5AeY",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -836,6 +1049,10 @@
     "youtubeId": "ePpPVE-GGJw",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -848,6 +1065,8 @@
     "youtubeId": "8A2t_tAjMz8",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2017,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -860,6 +1079,8 @@
     "youtubeId": "VQtonf1fv_s",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2017,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -872,6 +1093,10 @@
     "youtubeId": "i0p1bmr0EmE",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2018,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -884,6 +1109,10 @@
     "youtubeId": "Fm5iP0S1z9w",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2018,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -896,6 +1125,8 @@
     "youtubeId": "mAKsZ26SabQ",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2018,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -908,6 +1139,10 @@
     "youtubeId": "kOHB85vDuow",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -920,6 +1155,10 @@
     "youtubeId": "3ymwOvzhwHs",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -932,6 +1171,10 @@
     "youtubeId": "--FmExEAsM8",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -944,6 +1187,10 @@
     "youtubeId": "Y8JFxS1HlDo",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -956,6 +1203,10 @@
     "youtubeId": "F0B7HDiY-10",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -968,6 +1219,8 @@
     "youtubeId": "pG6iaOMV46I",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -980,6 +1233,10 @@
     "youtubeId": "6ZUIwj3FgUY",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -992,6 +1249,8 @@
     "youtubeId": "_Hu4GYtye5U",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1004,6 +1263,8 @@
     "youtubeId": "_ApV7Lm87cg",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1016,6 +1277,8 @@
     "youtubeId": "Da4P2uT4mVc",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1028,6 +1291,8 @@
     "youtubeId": "07EzMbVH3QE",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1040,6 +1305,8 @@
     "youtubeId": "PGLx4V680J8",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1052,6 +1319,11 @@
     "youtubeId": "g36q0ZLvygQ",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release",
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1064,6 +1336,10 @@
     "youtubeId": "38xYeot-ciM",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1076,6 +1352,10 @@
     "youtubeId": "B1ShLiq3EVc",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1088,6 +1368,10 @@
     "youtubeId": "js1CtxSY38I",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1100,6 +1384,10 @@
     "youtubeId": "11cta61wi0g",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1112,6 +1400,8 @@
     "youtubeId": "VOmIplFAGeg",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1124,6 +1414,10 @@
     "youtubeId": "pSUydWEqKwE",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1136,6 +1430,10 @@
     "youtubeId": "sVTy_wmn5SU",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1148,6 +1446,10 @@
     "youtubeId": "ArmDp-zijuc",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1160,6 +1462,10 @@
     "youtubeId": "jOTfBlKSQYY",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1172,6 +1478,8 @@
     "youtubeId": "zsYSSVoQnP4",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1184,6 +1492,8 @@
     "youtubeId": "Q3K0TOvTOno",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1196,6 +1506,8 @@
     "youtubeId": "ZncbtRo7RXs",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1208,6 +1520,8 @@
     "youtubeId": "tVIXY14aJms",
     "rarity": "PURPLE",
     "subgenre": "NewJeans B-side",
+    "year": 2022,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -1220,6 +1534,8 @@
     "youtubeId": "kcelgrGY1h8",
     "rarity": "PURPLE",
     "subgenre": "NewJeans B-side",
+    "year": 2023,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -1232,6 +1548,8 @@
     "youtubeId": "dJdqn5v4Dkw",
     "rarity": "PURPLE",
     "subgenre": "NewJeans B-side",
+    "year": 2023,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -1244,6 +1562,8 @@
     "youtubeId": "SXM1q0CTfew",
     "rarity": "PURPLE",
     "subgenre": "NewJeans B-side",
+    "year": 2023,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -1256,6 +1576,8 @@
     "youtubeId": "XIOoqJyx8E4",
     "rarity": "PURPLE",
     "subgenre": "NewJeans B-side",
+    "year": 2023,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -1268,6 +1590,8 @@
     "youtubeId": "C3GouGa0noM",
     "rarity": "RED",
     "subgenre": "NewJeans B-side",
+    "year": 2023,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -1280,6 +1604,8 @@
     "youtubeId": "m6pTbEz4w3o",
     "rarity": "PURPLE",
     "subgenre": "NewJeans B-side",
+    "year": 2024,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -1292,6 +1618,8 @@
     "youtubeId": "ft70sAYrFyY",
     "rarity": "PINK",
     "subgenre": "NewJeans B-side",
+    "year": 2024,
+    "tags": [],
     "isBside": true,
     "spotifyUrl": ""
   },
@@ -1304,6 +1632,10 @@
     "youtubeId": "kxUA2wwYiME",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1316,6 +1648,10 @@
     "youtubeId": "n7kFRxFIPrI",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1328,6 +1664,10 @@
     "youtubeId": "ufwB9Uja_wM",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1340,6 +1680,10 @@
     "youtubeId": "Ur7aK4FvK-U",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1352,6 +1696,10 @@
     "youtubeId": "F7sGJVUrkjQ",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1364,6 +1712,10 @@
     "youtubeId": "1VqxWNwgf5Q",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1376,6 +1728,10 @@
     "youtubeId": "chl0R8C4NJ8",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1388,6 +1744,8 @@
     "youtubeId": "mIfpVrYIhvM",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1400,6 +1758,8 @@
     "youtubeId": "U8A5sK5PRCI",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1412,6 +1772,8 @@
     "youtubeId": "unLuba-TQiE",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1424,6 +1786,10 @@
     "youtubeId": "oKVYm8mIUdo",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1436,6 +1802,10 @@
     "youtubeId": "IajeQM00yfE",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1448,6 +1818,8 @@
     "youtubeId": "yXRlrix-pPk",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1460,6 +1832,10 @@
     "youtubeId": "04AYO2utjJ4",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1472,6 +1848,10 @@
     "youtubeId": "52IyDIMyejQ",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1484,6 +1864,10 @@
     "youtubeId": "j6OqLm0lQ68",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1496,6 +1880,10 @@
     "youtubeId": "ygYPwsjyCzQ",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1508,6 +1896,10 @@
     "youtubeId": "eTvUZymLyGY",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1520,6 +1912,10 @@
     "youtubeId": "9AzCkUyVmdE",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1532,6 +1928,10 @@
     "youtubeId": "Vk5-c_v4gMU",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1544,6 +1944,8 @@
     "youtubeId": "tbDGl7jEazA",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1556,6 +1958,10 @@
     "youtubeId": "negtrQu5mTA",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1568,6 +1974,10 @@
     "youtubeId": "HeqsjDF7Lw0",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1580,6 +1990,10 @@
     "youtubeId": "x_RYZsOfpKY",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1592,6 +2006,10 @@
     "youtubeId": "bMhDJ0S0OBA",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1604,6 +2022,10 @@
     "youtubeId": "_Pk6xfju3l0",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1616,6 +2038,10 @@
     "youtubeId": "V2V9-9VhYJo",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1628,6 +2054,8 @@
     "youtubeId": "ZeerrnuLi5E",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2020,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1640,6 +2068,10 @@
     "youtubeId": "4TWR90KJl84",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1652,6 +2084,8 @@
     "youtubeId": "WPdWvnAAurg",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2021,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1664,6 +2098,8 @@
     "youtubeId": "dYRITmpFbJ4",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1676,6 +2112,10 @@
     "youtubeId": "Os_heh8vPfs",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1688,6 +2128,10 @@
     "youtubeId": "D8VEhcPeSlc",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1700,6 +2144,10 @@
     "youtubeId": "phuiiNCxRMg",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1712,6 +2160,8 @@
     "youtubeId": "nFYwcndNuOY",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1724,6 +2174,10 @@
     "youtubeId": "jWQx2f-CErU",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1736,6 +2190,10 @@
     "youtubeId": "M2WTUoy4y6E",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1748,6 +2206,10 @@
     "youtubeId": "5oQVTnq-UKk",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1760,6 +2222,10 @@
     "youtubeId": "iTJSbJtS8MU",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1772,6 +2238,10 @@
     "youtubeId": "83C3TZ4Zm_o",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1784,6 +2254,10 @@
     "youtubeId": "hAEfi_SKTEU",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1796,6 +2270,10 @@
     "youtubeId": "UAdxlj4Cgjw",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1808,6 +2286,10 @@
     "youtubeId": "hnCd1RyTaOA",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1820,6 +2302,10 @@
     "youtubeId": "u5wMLWs6LSs",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1832,6 +2318,10 @@
     "youtubeId": "zhHB4dZTChw",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1844,6 +2334,10 @@
     "youtubeId": "UsbRoaH6y-Q",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1856,6 +2350,10 @@
     "youtubeId": "pNfTK39k55U",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1868,6 +2366,8 @@
     "youtubeId": "zndvqTc4P9I",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2019,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1880,6 +2380,10 @@
     "youtubeId": "fE2h3lGlOsk",
     "rarity": "GOLD",
     "subgenre": "Title MV",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1892,6 +2396,8 @@
     "youtubeId": "wTowEKjDGkU",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2020,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1904,6 +2410,8 @@
     "youtubeId": "_ysomCGaZLw",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2021,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1916,6 +2424,8 @@
     "youtubeId": "MjCZfZfucEc",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2021,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1928,6 +2438,8 @@
     "youtubeId": "Hbb5GPxXF1w",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1940,6 +2452,8 @@
     "youtubeId": "zugAhfd2r0g",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1952,6 +2466,8 @@
     "youtubeId": "0bIRwBpBcZQ",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1964,6 +2480,8 @@
     "youtubeId": "5e3rKInegeU",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1976,6 +2494,8 @@
     "youtubeId": "eMk_0svqsnI",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -1988,6 +2508,8 @@
     "youtubeId": "NrUlydECU-8",
     "rarity": "RED",
     "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -2000,6 +2522,10 @@
     "youtubeId": "1KhOhW_O8-k",
     "rarity": "PINK",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -2012,6 +2538,10 @@
     "youtubeId": "piSq8IioghU",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   },
@@ -2024,6 +2554,2083 @@
     "youtubeId": "1jKnI_ib8c8",
     "rarity": "PURPLE",
     "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-170",
+    "legacyId": null,
+    "title": "BANG BANG",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "9qkpcLK422o",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release",
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-171",
+    "legacyId": null,
+    "title": "BLACKHOLE",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "1Lmy7qwmSMc",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-172",
+    "legacyId": null,
+    "title": "Looks Can Kill",
+    "artist": "IVE",
+    "group": "",
+    "youtubeId": "rsNhWkC4neE",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-173",
+    "legacyId": null,
+    "title": "SHEESH",
+    "artist": "BABYMONSTER",
+    "group": "",
+    "youtubeId": "2wA_b6YHjqQ",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-174",
+    "legacyId": null,
+    "title": "FOREVER",
+    "artist": "BABYMONSTER",
+    "group": "",
+    "youtubeId": "eJCHKjt0MPw",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-175",
+    "legacyId": null,
+    "title": "CLIK CLAK",
+    "artist": "BABYMONSTER",
+    "group": "",
+    "youtubeId": "o0oW3lPoOXM",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-176",
+    "legacyId": null,
+    "title": "DRIP",
+    "artist": "BABYMONSTER",
+    "group": "",
+    "youtubeId": "Zp-Jhuhq0bQ",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-177",
+    "legacyId": null,
+    "title": "WE GO UP",
+    "artist": "BABYMONSTER",
+    "group": "",
+    "youtubeId": "wlHwjkYpSr0",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-178",
+    "legacyId": null,
+    "title": "CHOOM (춤)",
+    "artist": "BABYMONSTER",
+    "group": "",
+    "youtubeId": "x3eqqoZPV_E",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-179",
+    "legacyId": null,
+    "title": "SUGAR HONEY ICE TEA",
+    "artist": "BABYMONSTER",
+    "group": "",
+    "youtubeId": "naoGk-Zjc1s",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-180",
+    "legacyId": null,
+    "title": "DESERVE",
+    "artist": "BABYMONSTER",
+    "group": "",
+    "youtubeId": "oC6brLXQe4I",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-181",
+    "legacyId": null,
+    "title": "FEARLESS",
+    "artist": "LE SSERAFIM",
+    "group": "",
+    "youtubeId": "4vbDFu0PUew",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-182",
+    "legacyId": null,
+    "title": "ANTIFRAGILE",
+    "artist": "LE SSERAFIM",
+    "group": "",
+    "youtubeId": "pyf8cbqyfPs",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-183",
+    "legacyId": null,
+    "title": "UNFORGIVEN",
+    "artist": "LE SSERAFIM",
+    "group": "",
+    "youtubeId": "UBURTj20HXI",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-184",
+    "legacyId": null,
+    "title": "Perfect Night",
+    "artist": "LE SSERAFIM",
+    "group": "",
+    "youtubeId": "hLvWy2b857I",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-185",
+    "legacyId": null,
+    "title": "EASY",
+    "artist": "LE SSERAFIM",
+    "group": "",
+    "youtubeId": "bNKXxwOQYB8",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-186",
+    "legacyId": null,
+    "title": "CRAZY",
+    "artist": "LE SSERAFIM",
+    "group": "",
+    "youtubeId": "n6B5gQXlB-0",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-187",
+    "legacyId": null,
+    "title": "HOT",
+    "artist": "LE SSERAFIM",
+    "group": "",
+    "youtubeId": "r9AEGPB6qIU",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-188",
+    "legacyId": null,
+    "title": "DIFFERENT",
+    "artist": "LE SSERAFIM",
+    "group": "",
+    "youtubeId": "HFZUAXhdnHk",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-189",
+    "legacyId": null,
+    "title": "SPAGHETTI (feat. j-hope of BTS)",
+    "artist": "LE SSERAFIM",
+    "group": "",
+    "youtubeId": "TvVtYaqCni8",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-190",
+    "legacyId": null,
+    "title": "BOOMPALA",
+    "artist": "LE SSERAFIM",
+    "group": "",
+    "youtubeId": "V1Lr-_AxeR8",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-191",
+    "legacyId": null,
+    "title": "Made My Night",
+    "artist": "LE SSERAFIM",
+    "group": "",
+    "youtubeId": "Y1Lah0BM0KQ",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-192",
+    "legacyId": null,
+    "title": "BOOMBAYAH",
+    "artist": "BLACKPINK",
+    "group": "",
+    "youtubeId": "bwmSjveL3Lc",
+    "rarity": "RED",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-193",
+    "legacyId": null,
+    "title": "WHISTLE",
+    "artist": "BLACKPINK",
+    "group": "",
+    "youtubeId": "dISNgvVpWlo",
+    "rarity": "PINK",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-194",
+    "legacyId": null,
+    "title": "PLAYING WITH FIRE",
+    "artist": "BLACKPINK",
+    "group": "",
+    "youtubeId": "9pdj4iJD08s",
+    "rarity": "PINK",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-195",
+    "legacyId": null,
+    "title": "AS IF IT'S YOUR LAST",
+    "artist": "BLACKPINK",
+    "group": "",
+    "youtubeId": "Amq-qlqbjYA",
+    "rarity": "RED",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-196",
+    "legacyId": null,
+    "title": "DDU-DU DDU-DU",
+    "artist": "BLACKPINK",
+    "group": "",
+    "youtubeId": "IHNzOHi8sJs",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2018,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-197",
+    "legacyId": null,
+    "title": "Kill This Love",
+    "artist": "BLACKPINK",
+    "group": "",
+    "youtubeId": "2S24-y0Ij3Y",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-198",
+    "legacyId": null,
+    "title": "How You Like That",
+    "artist": "BLACKPINK",
+    "group": "",
+    "youtubeId": "ioNng23DkIM",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-199",
+    "legacyId": null,
+    "title": "Lovesick Girls",
+    "artist": "BLACKPINK",
+    "group": "",
+    "youtubeId": "dyRsYk0LyA8",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-200",
+    "legacyId": null,
+    "title": "Pink Venom",
+    "artist": "BLACKPINK",
+    "group": "",
+    "youtubeId": "gQlMMD8auMs",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-201",
+    "legacyId": null,
+    "title": "Shut Down",
+    "artist": "BLACKPINK",
+    "group": "",
+    "youtubeId": "POe9SOEKotk",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-202",
+    "legacyId": null,
+    "title": "JUMP (뛰어)",
+    "artist": "BLACKPINK",
+    "group": "",
+    "youtubeId": "CgCVZdcKcqY",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release",
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-203",
+    "legacyId": null,
+    "title": "GO",
+    "artist": "BLACKPINK",
+    "group": "",
+    "youtubeId": "2GJfWMYCWY0",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release",
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-204",
+    "legacyId": null,
+    "title": "LIKEY",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "V2hlQkVJZhE",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-205",
+    "legacyId": null,
+    "title": "MORE & MORE",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "mH0_XpSHkZo",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2020,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-206",
+    "legacyId": null,
+    "title": "I CAN'T STOP ME",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "CM4CkVFmTds",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-207",
+    "legacyId": null,
+    "title": "Alcohol-Free",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "XA2YEHn-A8Q",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-208",
+    "legacyId": null,
+    "title": "The Feels",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "f5_wn8mexmM",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-209",
+    "legacyId": null,
+    "title": "SCIENTIST",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "vPwaXytZcgI",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2021,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-210",
+    "legacyId": null,
+    "title": "Talk that Talk",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "k6jqx9kZgPM",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-211",
+    "legacyId": null,
+    "title": "SET ME FREE",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "w4cTYnOPdNk",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-212",
+    "legacyId": null,
+    "title": "ONE SPARK",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "jCzez_q8si0",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-213",
+    "legacyId": null,
+    "title": "Strategy",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "Sz_wWzgh-vQ",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-214",
+    "legacyId": null,
+    "title": "THIS IS FOR",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "eHHQaoEW30Q",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-215",
+    "legacyId": null,
+    "title": "ME+YOU",
+    "artist": "TWICE",
+    "group": "",
+    "youtubeId": "zqorlX_5oHQ",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-216",
+    "legacyId": null,
+    "title": "Good Thing",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "hAONx6nuEgI",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-217",
+    "legacyId": null,
+    "title": "Mono (Feat. skaiwater)",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "DYgE3SGPEqk",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-218",
+    "legacyId": null,
+    "title": "Crow",
+    "artist": "(G)I-DLE",
+    "group": "",
+    "youtubeId": "bUMLC9lCgHo",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-219",
+    "legacyId": null,
+    "title": "VERY NICE",
+    "artist": "SEVENTEEN",
+    "group": "",
+    "youtubeId": "J-wFp43XOrA",
+    "rarity": "RED",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-220",
+    "legacyId": null,
+    "title": "Don't Wanna Cry",
+    "artist": "SEVENTEEN",
+    "group": "",
+    "youtubeId": "zEkg4GBQumc",
+    "rarity": "RED",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-221",
+    "legacyId": null,
+    "title": "CLAP",
+    "artist": "SEVENTEEN",
+    "group": "",
+    "youtubeId": "CyzEtbG-sxY",
+    "rarity": "PURPLE",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2017,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-222",
+    "legacyId": null,
+    "title": "Left & Right",
+    "artist": "SEVENTEEN",
+    "group": "",
+    "youtubeId": "HdZdxocqzq4",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2020,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-223",
+    "legacyId": null,
+    "title": "HOT",
+    "artist": "SEVENTEEN",
+    "group": "",
+    "youtubeId": "gRnuFC4Ualw",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-224",
+    "legacyId": null,
+    "title": "Super",
+    "artist": "SEVENTEEN",
+    "group": "",
+    "youtubeId": "-GQg25oP0S4",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-225",
+    "legacyId": null,
+    "title": "God of Music",
+    "artist": "SEVENTEEN",
+    "group": "",
+    "youtubeId": "zSQ48zyWZrY",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-226",
+    "legacyId": null,
+    "title": "MAESTRO",
+    "artist": "SEVENTEEN",
+    "group": "",
+    "youtubeId": "ThI0pBAbFnk",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-227",
+    "legacyId": null,
+    "title": "LOVE, MONEY, FAME",
+    "artist": "SEVENTEEN",
+    "group": "",
+    "youtubeId": "5NPe8_gDSr4",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-228",
+    "legacyId": null,
+    "title": "THUNDER",
+    "artist": "SEVENTEEN",
+    "group": "",
+    "youtubeId": "pS57UX6s-xw",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-229",
+    "legacyId": null,
+    "title": "God's Menu",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "TQTlCHxyuu8",
+    "rarity": "GOLD",
+    "subgenre": "Title MV",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-230",
+    "legacyId": null,
+    "title": "Back Door",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "X-uJtV8ScYk",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-231",
+    "legacyId": null,
+    "title": "Thunderous",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "EaswWiwMVs8",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-232",
+    "legacyId": null,
+    "title": "MANIAC",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "OvioeS1ZZ7o",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-233",
+    "legacyId": null,
+    "title": "CASE 143",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "jYSlpC6Ud2A",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-234",
+    "legacyId": null,
+    "title": "S-Class",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "JsOOis4bBFg",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-235",
+    "legacyId": null,
+    "title": "LALALALA",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "dBDkYofMUs4",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2023,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-236",
+    "legacyId": null,
+    "title": "Chk Chk Boom",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "0P0aQreFs8w",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-237",
+    "legacyId": null,
+    "title": "Walkin On Water",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "ovHoY8UBIu8",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-238",
+    "legacyId": null,
+    "title": "CEREMONY",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "P7vBoGWoReg",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-239",
+    "legacyId": null,
+    "title": "Do It",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "NED7nev2ywQ",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-240",
+    "legacyId": null,
+    "title": "DIVINE (신선놀음)",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "E8i32NXMxnc",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-241",
+    "legacyId": null,
+    "title": "RUN IT",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "Q7IFjVUUb_E",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-242",
+    "legacyId": null,
+    "title": "This & That",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "BZ4UzthYTss",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-243",
+    "legacyId": null,
+    "title": "Irreplaceable",
+    "artist": "Stray Kids",
+    "group": "",
+    "youtubeId": "yiCVIT5q3Uw",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-244",
+    "legacyId": null,
+    "title": "Switchblade (Feat. Ty Dolla $ign)",
+    "artist": "aespa",
+    "group": "",
+    "youtubeId": "xcFbyuzd9S8",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-245",
+    "legacyId": null,
+    "title": "KISS N TELL",
+    "artist": "aespa",
+    "group": "",
+    "youtubeId": "inxzQt78lOk",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-246",
+    "legacyId": null,
+    "title": "Sunday Morning",
+    "artist": "ILLIT",
+    "group": "",
+    "youtubeId": "-01oDwXKSuE",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-247",
+    "legacyId": null,
+    "title": "Moonride",
+    "artist": "Hearts2Hearts",
+    "group": "",
+    "youtubeId": "gNUMxMuxH20",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-248",
+    "legacyId": null,
+    "title": "Next Chapter",
+    "artist": "Hearts2Hearts",
+    "group": "",
+    "youtubeId": "lu9GinsuyUQ",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2026,
+    "tags": [
+      "new-release"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-249",
+    "legacyId": null,
+    "title": "LIES",
+    "artist": "BIGBANG",
+    "group": "",
+    "youtubeId": "2Cv3phvP8Ro",
+    "rarity": "PINK",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2007,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-250",
+    "legacyId": null,
+    "title": "HARU HARU",
+    "artist": "BIGBANG",
+    "group": "",
+    "youtubeId": "MzCbEdtNbJ0",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2008,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-251",
+    "legacyId": null,
+    "title": "FANTASTIC BABY",
+    "artist": "BIGBANG",
+    "group": "",
+    "youtubeId": "AAbokV76tkU",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2012,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-252",
+    "legacyId": null,
+    "title": "LOSER",
+    "artist": "BIGBANG",
+    "group": "",
+    "youtubeId": "1CTced9CMMk",
+    "rarity": "PINK",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2015,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-253",
+    "legacyId": null,
+    "title": "BANG BANG BANG",
+    "artist": "BIGBANG",
+    "group": "",
+    "youtubeId": "2ips2mM7Zqw",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2015,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-254",
+    "legacyId": null,
+    "title": "LONELY",
+    "artist": "2NE1",
+    "group": "",
+    "youtubeId": "5n4V3lGEyG4",
+    "rarity": "PURPLE",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2011,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-255",
+    "legacyId": null,
+    "title": "I AM THE BEST",
+    "artist": "2NE1",
+    "group": "",
+    "youtubeId": "j7_lSP8Vc3o",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2011,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-256",
+    "legacyId": null,
+    "title": "COME BACK HOME",
+    "artist": "2NE1",
+    "group": "",
+    "youtubeId": "vLbfv-AAyvQ",
+    "rarity": "PURPLE",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2014,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-257",
+    "legacyId": null,
+    "title": "Into The New World",
+    "artist": "Girls' Generation",
+    "group": "",
+    "youtubeId": "0k2Zzkw_-0I",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2007,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-258",
+    "legacyId": null,
+    "title": "Gee",
+    "artist": "Girls' Generation",
+    "group": "",
+    "youtubeId": "U7mPqycQ0tQ",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2009,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-259",
+    "legacyId": null,
+    "title": "Genie",
+    "artist": "Girls' Generation",
+    "group": "",
+    "youtubeId": "6SwiSpudKWI",
+    "rarity": "PINK",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2009,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-260",
+    "legacyId": null,
+    "title": "The Boys",
+    "artist": "Girls' Generation",
+    "group": "",
+    "youtubeId": "6pA_Tou-DPI",
+    "rarity": "PINK",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2011,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-261",
+    "legacyId": null,
+    "title": "Blood Sweat & Tears",
+    "artist": "BTS",
+    "group": "",
+    "youtubeId": "hmE9f-TEutc",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-262",
+    "legacyId": null,
+    "title": "Spring Day",
+    "artist": "BTS",
+    "group": "",
+    "youtubeId": "xEeFrLSkMm8",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-263",
+    "legacyId": null,
+    "title": "DNA",
+    "artist": "BTS",
+    "group": "",
+    "youtubeId": "MBdVXkSdhwU",
+    "rarity": "RED",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-264",
+    "legacyId": null,
+    "title": "FAKE LOVE",
+    "artist": "BTS",
+    "group": "",
+    "youtubeId": "7C2z4GqqS5E",
+    "rarity": "RED",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2018,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-265",
+    "legacyId": null,
+    "title": "IDOL",
+    "artist": "BTS",
+    "group": "",
+    "youtubeId": "pBuZEGYXA6E",
+    "rarity": "RED",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2018,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-266",
+    "legacyId": null,
+    "title": "Boy With Luv",
+    "artist": "BTS",
+    "group": "",
+    "youtubeId": "XsX3ATc3FbA",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-267",
+    "legacyId": null,
+    "title": "Dynamite",
+    "artist": "BTS",
+    "group": "",
+    "youtubeId": "gdZLi9oWNZg",
+    "rarity": "GOLD",
+    "subgenre": "Title MV",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-268",
+    "legacyId": null,
+    "title": "Butter",
+    "artist": "BTS",
+    "group": "",
+    "youtubeId": "WMweEpGlu_U",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-269",
+    "legacyId": null,
+    "title": "Growl",
+    "artist": "EXO",
+    "group": "",
+    "youtubeId": "I3dezFzsNss",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2013,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-270",
+    "legacyId": null,
+    "title": "Call Me Baby",
+    "artist": "EXO",
+    "group": "",
+    "youtubeId": "yWfsla_Uh80",
+    "rarity": "RED",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2015,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-271",
+    "legacyId": null,
+    "title": "Monster",
+    "artist": "EXO",
+    "group": "",
+    "youtubeId": "KSH-FVVtTf0",
+    "rarity": "RED",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2016,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-272",
+    "legacyId": null,
+    "title": "Ko Ko Bop",
+    "artist": "EXO",
+    "group": "",
+    "youtubeId": "IdssuxDdqKk",
+    "rarity": "PINK",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-273",
+    "legacyId": null,
+    "title": "Love Shot",
+    "artist": "EXO",
+    "group": "",
+    "youtubeId": "pSudEWBAYRE",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2018,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-274",
+    "legacyId": null,
+    "title": "Red Flavor",
+    "artist": "Red Velvet",
+    "group": "",
+    "youtubeId": "WyiIGEHQP8o",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-275",
+    "legacyId": null,
+    "title": "Peek-A-Boo",
+    "artist": "Red Velvet",
+    "group": "",
+    "youtubeId": "6uJf2IT2Zh8",
+    "rarity": "PINK",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2017,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-276",
+    "legacyId": null,
+    "title": "Bad Boy",
+    "artist": "Red Velvet",
+    "group": "",
+    "youtubeId": "J_CFBjAyPWE",
+    "rarity": "RED",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2018,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-277",
+    "legacyId": null,
+    "title": "Psycho",
+    "artist": "Red Velvet",
+    "group": "",
+    "youtubeId": "uR8Mrt1IpXg",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-278",
+    "legacyId": null,
+    "title": "Feel My Rhythm",
+    "artist": "Red Velvet",
+    "group": "",
+    "youtubeId": "R9At2ICm4LQ",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-279",
+    "legacyId": null,
+    "title": "Gangnam Style",
+    "artist": "PSY",
+    "group": "",
+    "youtubeId": "9bZkp7q19f0",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2012,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-280",
+    "legacyId": null,
+    "title": "Gentleman",
+    "artist": "PSY",
+    "group": "",
+    "youtubeId": "ASO_zypdnsQ",
+    "rarity": "PURPLE",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2013,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-281",
+    "legacyId": null,
+    "title": "That That",
+    "artist": "PSY",
+    "group": "",
+    "youtubeId": "8dJyRm2jJ-U",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2022,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-282",
+    "legacyId": null,
+    "title": "Nobody",
+    "artist": "Wonder Girls",
+    "group": "",
+    "youtubeId": "QZBn1e9pr2Q",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2008,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-283",
+    "legacyId": null,
+    "title": "Replay",
+    "artist": "SHINee",
+    "group": "",
+    "youtubeId": "VTASffPQGhY",
+    "rarity": "PINK",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2008,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-284",
+    "legacyId": null,
+    "title": "Ring Ding Dong",
+    "artist": "SHINee",
+    "group": "",
+    "youtubeId": "roughtzsCDI",
+    "rarity": "PINK",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2009,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-285",
+    "legacyId": null,
+    "title": "Lucifer",
+    "artist": "SHINee",
+    "group": "",
+    "youtubeId": "Dww9UjJ4Dt8",
+    "rarity": "PURPLE",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2010,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-286",
+    "legacyId": null,
+    "title": "Sorry, Sorry",
+    "artist": "SUPER JUNIOR",
+    "group": "",
+    "youtubeId": "x6QA3m58DQw",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2009,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-287",
+    "legacyId": null,
+    "title": "Roly-Poly",
+    "artist": "T-ARA",
+    "group": "",
+    "youtubeId": "afwK0Mv0IsY",
+    "rarity": "PINK",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2011,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-288",
+    "legacyId": null,
+    "title": "Day By Day",
+    "artist": "T-ARA",
+    "group": "",
+    "youtubeId": "brnCe8lL7l4",
+    "rarity": "PURPLE",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2012,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-289",
+    "legacyId": null,
+    "title": "Starry Night",
+    "artist": "MAMAMOO",
+    "group": "",
+    "youtubeId": "LjUXm0Zy_dk",
+    "rarity": "PURPLE",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2018,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-290",
+    "legacyId": null,
+    "title": "HIP",
+    "artist": "MAMAMOO",
+    "group": "",
+    "youtubeId": "KhTeiaCezwM",
+    "rarity": "RED",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-291",
+    "legacyId": null,
+    "title": "Good Day",
+    "artist": "IU",
+    "group": "",
+    "youtubeId": "jeqdYqsrsA0",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2010,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-292",
+    "legacyId": null,
+    "title": "Blueming",
+    "artist": "IU",
+    "group": "",
+    "youtubeId": "D1PvIWdJ8xo",
+    "rarity": "RED",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2019,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-293",
+    "legacyId": null,
+    "title": "Eight",
+    "artist": "IU",
+    "group": "",
+    "youtubeId": "TgOu00Mf3kI",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2020,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-294",
+    "legacyId": null,
+    "title": "Celebrity",
+    "artist": "IU",
+    "group": "",
+    "youtubeId": "0-q1KafFCLU",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2021,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-295",
+    "legacyId": null,
+    "title": "Love wins all",
+    "artist": "IU",
+    "group": "",
+    "youtubeId": "JleoAppaxi0",
+    "rarity": "RED",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-296",
+    "legacyId": null,
+    "title": "EYES, NOSE, LIPS",
+    "artist": "TAEYANG",
+    "group": "",
+    "youtubeId": "UwuAPyOImoI",
+    "rarity": "GOLD",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2014,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-297",
+    "legacyId": null,
+    "title": "CROOKED",
+    "artist": "G-DRAGON",
+    "group": "",
+    "youtubeId": "RKhsHGfrFmY",
+    "rarity": "RED",
+    "subgenre": "Gen 2-3 Classic MV",
+    "year": 2013,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-298",
+    "legacyId": null,
+    "title": "POWER",
+    "artist": "G-DRAGON",
+    "group": "",
+    "youtubeId": "NMjhjrBIrG8",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2024,
+    "tags": [
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-299",
+    "legacyId": null,
+    "title": "TOO BAD (feat. Anderson .Paak)",
+    "artist": "G-DRAGON",
+    "group": "",
+    "youtubeId": "o9DhvbqYzns",
+    "rarity": "PINK",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release",
+      "national-hit"
+    ],
+    "isBside": false,
+    "spotifyUrl": ""
+  },
+  {
+    "id": "kpop-300",
+    "legacyId": null,
+    "title": "DRAMA",
+    "artist": "G-DRAGON",
+    "group": "",
+    "youtubeId": "I8I51kSq448",
+    "rarity": "PURPLE",
+    "subgenre": "Title MV",
+    "year": 2025,
+    "tags": [
+      "new-release",
+      "national-hit"
+    ],
     "isBside": false,
     "spotifyUrl": ""
   }

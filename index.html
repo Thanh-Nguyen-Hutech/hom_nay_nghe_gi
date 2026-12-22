@@ -31,6 +31,7 @@
     <link rel="stylesheet" href="css/reel.css">
     <link rel="stylesheet" href="css/animation.css">
     <link rel="stylesheet" href="css/modals.css">
+    <link rel="stylesheet" href="css/modes.css">
 </head>
 
 <body>
@@ -57,6 +58,9 @@
                 </button>
                 <button id="openCustomCaseBtn" class="header-btn" type="button">
                     ✨ Tạo Hòm
+                </button>
+                <button id="liteModeBtn" class="header-btn lite-mode-btn" type="button" aria-pressed="false" title="Chế độ mượt (tắt hiệu ứng nặng)">
+                    <span aria-hidden="true">⚡</span><span class="lite-btn-text">Mượt</span>
                 </button>
                 <div id="audioControls" class="audio-controls" role="group" aria-label="Điều khiển âm thanh">
                     <button id="bgmToggleBtn" class="audio-btn is-active" type="button" aria-label="Bật hoặc tắt nhạc nền" aria-pressed="true" title="Nhạc nền: Bật">🎵</button>
@@ -90,53 +94,224 @@
 
     <main>
         <!-- =========================
-             CASE OPENING REEL
+             4-MODE GACHA SWITCHER
         ========================== -->
-        <section id="caseContainer" class="case-container" aria-label="Vòng quay mở hòm nhạc">
-            <div class="pointer" aria-hidden="true"></div>
-            <div class="reel-window">
-                <div id="reel" class="reel">
-                    <!-- JS rendered -->
+        <div class="gacha-mode-switcher-wrap">
+            <div id="gachaModeSwitcher" class="gacha-mode-switcher" role="tablist" aria-label="Chọn chế độ gacha">
+                <button class="gacha-mode-btn active" type="button" role="tab" aria-selected="true" data-gacha-mode="roulette">🎰 Quay Hòm</button>
+                <button class="gacha-mode-btn" type="button" role="tab" aria-selected="false" data-gacha-mode="blindbag">🛍️ Xé Túi Mù</button>
+                <button class="gacha-mode-btn" type="button" role="tab" aria-selected="false" data-gacha-mode="tcgpack">🃏 Mở Pack TCG</button>
+                <button class="gacha-mode-btn" type="button" role="tab" aria-selected="false" data-gacha-mode="tradeup">⚗️ Trade-Up CS2</button>
+            </div>
+        </div>
+
+        <!-- =========================
+             MODE 1: CS:GO CASE OPENING REEL
+        ========================== -->
+        <div id="rouletteSection" class="gacha-arena-panel">
+            <section id="caseContainer" class="case-container" aria-label="Vòng quay mở hòm nhạc">
+                <div class="pointer" aria-hidden="true"></div>
+                <div class="reel-window">
+                    <div id="reel" class="reel">
+                        <!-- JS rendered -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- SPIN CONTROL DECK -->
+            <section class="spin-deck" aria-label="Điều khiển quay nhạc">
+                <div class="spin-actions">
+                    <button id="spinOneBtn" class="spin-btn spin-btn-primary" type="button">
+                        🎲 QUAY x1
+                    </button>
+                    <button id="spinFiveBtn" class="spin-btn spin-btn-secondary" type="button">
+                        ⚡ QUAY x5
+                    </button>
+                    <button id="skipSpinBtn" class="spin-btn spin-btn-skip hidden" type="button">
+                        ⏭ Bỏ qua
+                    </button>
+                </div>
+
+                <div class="deck-status-bar">
+                    <div id="pityBar" class="pity-meter">
+                        <div class="pity-header">
+                            <span id="pityText">⭐ Bảo hiểm GOLD: 0/10</span>
+                        </div>
+                        <div class="pity-track" role="progressbar" aria-label="Tiến độ bảo hiểm GOLD" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
+                            <div id="pityFill" class="pity-fill"></div>
+                        </div>
+                    </div>
+
+                    <div class="nodup-control">
+                        <label class="toggle-switch" for="noDupToggle">
+                            <input id="noDupToggle" type="checkbox">
+                            <span class="toggle-slider" aria-hidden="true"></span>
+                            <span>Không trùng</span>
+                        </label>
+                        <span id="noDupStatus" class="nodup-status hidden">Còn 0/0</span>
+                        <button id="resetNoDupBtn" class="btn-micro hidden" type="button" title="Làm mới danh sách đã quay">
+                            ↺ Reset
+                        </button>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- =========================
+             MODE 2: BLIND BAG TEAR (#blindBagSection)
+        ========================== -->
+        <section id="blindBagSection" class="blindbag-arena gacha-arena-panel hidden" aria-label="Xé túi mù gacha nhạc">
+            <div class="blindbag-stage">
+                <div id="blindBag" class="blind-bag" style="--bag-accent: #FF2E93; --tear-progress: 0;">
+                    <div id="bagInnerGlow" class="bag-inner-glow" aria-hidden="true"></div>
+
+                    <div class="bag-top-half">
+                        <span class="bag-seal-label">SEALED MUSIC FOIL POUCH</span>
+                    </div>
+
+                    <div id="bagTearTrack" class="bag-tear-track" aria-label="Đường xé túi mù">
+                        <div class="bag-tear-line">
+                            <div id="bagTearProgress" class="bag-tear-progress"></div>
+                        </div>
+                        <button id="bagTearHandle" class="bag-tear-handle" type="button" aria-label="Kéo sang phải để xé túi mù">✂</button>
+                    </div>
+
+                    <div class="bag-bottom-half">
+                        <div id="bagEmblem" class="bag-emblem" aria-hidden="true">🎁</div>
+                        <div>
+                            <h3 id="blindBagCaseName" class="bag-case-name">K-POP</h3>
+                            <p class="bag-subtitle">BLIND BAG MYSTERY EDITION</p>
+                        </div>
+                        <div class="bag-rarity-dots" aria-hidden="true">
+                            <span class="bag-rarity-dot dot-purple"></span>
+                            <span class="bag-rarity-dot dot-pink"></span>
+                            <span class="bag-rarity-dot dot-red"></span>
+                            <span class="bag-rarity-dot dot-gold"></span>
+                        </div>
+                    </div>
+
+                    <div id="bagRevealCard" class="bag-reveal-card" role="button" tabindex="0" aria-label="Xem và nghe thử bài hát vừa mở">
+                        <!-- JS rendered on tear -->
+                    </div>
+                </div>
+
+                <p id="bagHelperText" class="bag-helper-text">✂️ Kéo nút kéo sang phải để xé túi mù hoặc bấm Xé Nhanh!</p>
+
+                <div class="blindbag-actions">
+                    <button id="quickTearBtn" class="spin-btn spin-btn-primary" type="button">✂️ XÉ NHANH</button>
+                    <button id="newBagBtn" class="spin-btn spin-btn-secondary hidden" type="button">🎁 MỞ TÚI MỚI</button>
                 </div>
             </div>
         </section>
 
         <!-- =========================
-             SPIN CONTROL DECK
+             MODE 3: TCG BOOSTER PACK (#tcgPackSection)
         ========================== -->
-        <section class="spin-deck" aria-label="Điều khiển quay nhạc">
-            <div class="spin-actions">
-                <button id="spinOneBtn" class="spin-btn spin-btn-primary" type="button">
-                    🎲 QUAY x1
-                </button>
-                <button id="spinFiveBtn" class="spin-btn spin-btn-secondary" type="button">
-                    ⚡ QUAY x5
-                </button>
-                <button id="skipSpinBtn" class="spin-btn spin-btn-skip hidden" type="button">
-                    ⏭ Bỏ qua
-                </button>
-            </div>
-
-            <div class="deck-status-bar">
-                <div id="pityBar" class="pity-meter">
-                    <div class="pity-header">
-                        <span id="pityText">⭐ Bảo hiểm GOLD: 0/10</span>
-                    </div>
-                    <div class="pity-track" role="progressbar" aria-label="Tiến độ bảo hiểm GOLD" aria-valuemin="0" aria-valuemax="10" aria-valuenow="0">
-                        <div id="pityFill" class="pity-fill"></div>
+        <section id="tcgPackSection" class="tcg-arena gacha-arena-panel hidden" aria-label="Xé gói thẻ TCG Booster 5 bài">
+            <!-- Stage 1: Sealed Foil Pack -->
+            <div id="tcgSealedStage" class="tcg-sealed-stage">
+                <div id="tcgPackWrapper" class="tcg-pack-wrapper" role="button" tabindex="0" aria-label="Nhấn để xé gói TCG Booster 5 thẻ">
+                    <div class="tcg-pack-tear-strip">✂️ NHẤN ĐỂ XÉ GÓI BOOSTER</div>
+                    <div class="tcg-pack-body">
+                        <div class="tcg-pack-crest" aria-hidden="true">
+                            <span id="tcgPackIcon">🃏</span>
+                        </div>
+                        <h3 id="tcgPackCaseName" class="tcg-pack-title">K-POP PACK</h3>
+                        <span class="tcg-pack-tagline">★ 5 THẺ • THẺ THỨ 5 CHẮC CHẮN 100% GOLD ★</span>
+                        <span class="tcg-pack-series">HÔM NAY NGHE GÌ? • BOOSTER SERIES</span>
                     </div>
                 </div>
 
-                <div class="nodup-control">
-                    <label class="toggle-switch" for="noDupToggle">
-                        <input id="noDupToggle" type="checkbox">
-                        <span class="toggle-slider" aria-hidden="true"></span>
-                        <span>Không trùng</span>
-                    </label>
-                    <span id="noDupStatus" class="nodup-status hidden">Còn 0/0</span>
-                    <button id="resetNoDupBtn" class="btn-micro hidden" type="button" title="Làm mới danh sách đã quay">
-                        ↺ Reset
-                    </button>
+                <button id="openTcgPackBtn" class="spin-btn spin-btn-secondary" type="button">
+                    🃏 MỞ GÓI BOOSTER (5 THẺ)
+                </button>
+            </div>
+
+            <!-- Stage 2: 5-Card Flip Spread -->
+            <div id="tcgCardsStage" class="tcg-cards-stage hidden">
+                <div class="tcg-stage-header">
+                    <h3 id="tcgStageTitle" class="tcg-stage-title">🃏 Gói thẻ Booster (5 thẻ)</h3>
+                    <span class="tcg-stage-hint">Nhấn từng thẻ để lật • Nhấn thẻ đã lật để nghe thử ngay</span>
+                </div>
+
+                <div id="tcgCardGrid" class="tcg-card-grid">
+                    <!-- JS rendered 5 cards -->
+                </div>
+
+                <div class="tcg-summary-bar">
+                    <button id="flipAllTcgBtn" class="btn-primary" type="button">✨ Lật tất cả</button>
+                    <a id="tcgPlaylistBtn" class="btn-primary" href="https://www.youtube.com" target="_blank" rel="noopener noreferrer">
+                        ▶ Mở Playlist 5 bài trên YouTube
+                    </a>
+                    <button id="tcgCopyPlaylistBtn" class="btn-secondary" type="button">📋 Sao chép Playlist</button>
+                    <button id="newTcgPackBtn" class="btn-secondary" type="button">🃏 Mở gói mới</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================
+             MODE 4: CS2 TRADE-UP CONTRACT (#tradeUpSection)
+        ========================== -->
+        <section id="tradeUpSection" class="tradeup-arena gacha-arena-panel hidden" aria-label="Hợp đồng Trade-Up nâng bậc độ hiếm">
+            <div class="tradeup-layout">
+                <!-- Left Panel: Owned Materials -->
+                <div class="tradeup-inventory-panel">
+                    <div class="tradeup-panel-head">
+                        <h3 class="tradeup-panel-title">📦 Kho Thẻ Sở Hữu</h3>
+                        <span id="tradeUpOwnedSummary" class="tradeup-owned-summary">0 thẻ khả dụng</span>
+                    </div>
+
+                    <div class="tradeup-tier-pills" role="tablist" aria-label="Chọn bậc độ hiếm Trade-Up">
+                        <button class="tradeup-tier-btn active" type="button" role="tab" aria-selected="true" data-tier="PURPLE">🟣 5 PURPLE → PINK</button>
+                        <button class="tradeup-tier-btn" type="button" role="tab" aria-selected="false" data-tier="PINK">🩷 5 PINK → RED</button>
+                        <button class="tradeup-tier-btn" type="button" role="tab" aria-selected="false" data-tier="RED">🔴 5 RED → GOLD</button>
+                    </div>
+
+                    <div id="tradeUpOwnedGrid" class="tradeup-owned-grid">
+                        <!-- JS rendered -->
+                    </div>
+
+                    <div id="tradeUpEmptyState" class="tradeup-empty-state hidden">
+                        <div class="tradeup-empty-icon" aria-hidden="true">📭</div>
+                        <h4 id="tradeUpEmptyTitle" class="tradeup-empty-title">Chưa đủ 5 thẻ để Trade-Up</h4>
+                        <p id="tradeUpEmptyDesc" class="tradeup-empty-desc">Hãy quay hòm, xé túi mù hoặc mở gói TCG để tích lũy đủ 5 thẻ cùng bậc nhé!</p>
+                    </div>
+                </div>
+
+                <!-- Right Panel: CS2 Contract Document -->
+                <div class="tradeup-contract-panel">
+                    <div class="tradeup-contract-head">
+                        <h3 class="tradeup-contract-title">⚖️ Trade-Up Contract</h3>
+                        <span id="tradeUpSlotCount" class="tradeup-slot-count">0 / 5 thẻ</span>
+                    </div>
+
+                    <div id="tradeUpSlotsGrid" class="tradeup-slots-grid" aria-label="5 ô nguyên liệu Trade-Up">
+                        <!-- JS rendered 5 slots -->
+                    </div>
+
+                    <div id="tradeUpOddsBox" class="tradeup-odds-box">
+                        <div class="tradeup-odds-head">
+                            <span>Tỉ lệ đầu ra dự kiến</span>
+                            <span id="tradeUpTargetBadge" class="tradeup-target-pill rarity-pink">→ PINK</span>
+                        </div>
+                        <div id="tradeUpOddsBar" class="tradeup-odds-bar"></div>
+                        <div id="tradeUpOddsRows" class="tradeup-odds-rows">
+                            <div class="tradeup-odds-empty">Chọn thẻ từ kho bên trái để xem tỉ lệ đầu ra theo từng hòm</div>
+                        </div>
+                    </div>
+
+                    <div class="tradeup-sign-box">
+                        <label class="tradeup-sign-label" for="tradeUpSignInput">Chữ ký hợp đồng (tùy chọn)</label>
+                        <div class="tradeup-sign-field">
+                            <input id="tradeUpSignInput" class="tradeup-sign-input" type="text" maxlength="32" placeholder="Ký tên người chơi..." autocomplete="off">
+                            <span id="tradeUpStamp" class="tradeup-stamp">READY</span>
+                        </div>
+                    </div>
+
+                    <div class="tradeup-actions">
+                        <button id="executeTradeUpBtn" class="tradeup-execute-btn" type="button" disabled>⚖️ KÝ &amp; ĐỔI THẺ</button>
+                        <button id="clearTradeUpBtn" class="tradeup-clear-btn" type="button">↺ Xóa chọn</button>
+                    </div>
                 </div>
             </div>
         </section>
@@ -144,7 +319,7 @@
         <!-- =========================
              INVENTORY SECTION
         ========================== -->
-        <section class="inventory-section" aria-label="Danh sách bài hát trong hòm">
+        <section id="inventorySection" class="inventory-section" aria-label="Danh sách bài hát trong hòm">
             <div class="inventory-header">
                 <div class="inventory-title-group">
                     <h2 id="inventoryHeading" class="section-title">Vật phẩm trong hòm</h2>
@@ -178,6 +353,11 @@
                 <div id="inventoryGridWrap" class="inventory-grid-wrap">
                     <div id="inventory" class="inventory-grid">
                         <!-- JS rendered -->
+                    </div>
+                    <div id="inventoryLoadMoreWrap" class="inventory-load-more hidden">
+                        <button id="inventoryLoadMoreBtn" class="inventory-load-more-btn" type="button">
+                            ⬇ Xem thêm
+                        </button>
                     </div>
                 </div>
 

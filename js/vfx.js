@@ -23,6 +23,13 @@ let _particles = [];
 let _lastFrameTime = 0;
 let _resizeBound = false;
 
+function isLiteModeActive() {
+    return (
+        typeof document !== 'undefined' &&
+        document.documentElement.classList.contains('lite-mode')
+    );
+}
+
 function prefersReducedMotion() {
     return (
         typeof window !== 'undefined' &&
@@ -228,10 +235,10 @@ function stepAnimation(now) {
 
 /**
  * Trigger fullscreen GOLD shockwave radial flash + 60fps metallic gold confetti burst.
- * Automatically skipped when `prefers-reduced-motion: reduce` is active.
+ * Automatically skipped when `prefers-reduced-motion: reduce` or Lite Mode is active.
  */
 export function triggerGoldReveal() {
-    if (prefersReducedMotion()) return;
+    if (prefersReducedMotion() || isLiteModeActive()) return;
 
     // 1. Trigger radial gold shockwave flash on #goldFlashOverlay
     const overlay = typeof document !== 'undefined' ? document.getElementById('goldFlashOverlay') : null;

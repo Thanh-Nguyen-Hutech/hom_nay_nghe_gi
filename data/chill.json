@@ -9,7 +9,14 @@
     "rarity": "GOLD",
     "subgenre": "V-Indie / Chill",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2016,
+    "tags": [
+      "national-hit",
+      "v-indie",
+      "acoustic",
+      "late-night"
+    ]
   },
   {
     "id": "chill-002",
@@ -21,7 +28,13 @@
     "rarity": "RED",
     "subgenre": "V-Indie / Chill",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2021,
+    "tags": [
+      "v-indie",
+      "ballad",
+      "late-night"
+    ]
   },
   {
     "id": "chill-003",
@@ -33,7 +46,13 @@
     "rarity": "PINK",
     "subgenre": "V-Indie / Chill",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2023,
+    "tags": [
+      "v-indie",
+      "ballad",
+      "2020s"
+    ]
   },
   {
     "id": "chill-004",
@@ -45,7 +64,13 @@
     "rarity": "RED",
     "subgenre": "V-Indie / Chill",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2017,
+    "tags": [
+      "v-indie",
+      "chill",
+      "2010s"
+    ]
   },
   {
     "id": "chill-005",
@@ -57,7 +82,13 @@
     "rarity": "PINK",
     "subgenre": "V-Indie / Chill",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2019,
+    "tags": [
+      "v-indie",
+      "emotional",
+      "2010s"
+    ]
   },
   {
     "id": "chill-006",
@@ -69,7 +100,13 @@
     "rarity": "PURPLE",
     "subgenre": "V-Indie / Chill",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2019,
+    "tags": [
+      "v-indie",
+      "late-night",
+      "alt-rock"
+    ]
   },
   {
     "id": "chill-007",
@@ -81,7 +118,13 @@
     "rarity": "GOLD",
     "subgenre": "V-Indie / Chill",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2019,
+    "tags": [
+      "national-hit",
+      "v-indie",
+      "2010s"
+    ]
   },
   {
     "id": "chill-008",
@@ -93,7 +136,13 @@
     "rarity": "RED",
     "subgenre": "V-Indie / Chill",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2020,
+    "tags": [
+      "v-indie",
+      "nostalgia",
+      "2020s"
+    ]
   },
   {
     "id": "chill-009",
@@ -105,7 +154,14 @@
     "rarity": "RED",
     "subgenre": "V-Indie / Chill",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2020,
+    "tags": [
+      "national-hit",
+      "v-indie",
+      "romantic",
+      "2020s"
+    ]
   },
   {
     "id": "chill-010",
@@ -117,7 +173,14 @@
     "rarity": "PINK",
     "subgenre": "V-Indie / Chill",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2015,
+    "tags": [
+      "national-hit",
+      "v-indie",
+      "feel-good",
+      "2010s"
+    ]
   },
   {
     "id": "chill-011",
@@ -129,7 +192,13 @@
     "rarity": "PURPLE",
     "subgenre": "V-Indie / Chill",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2021,
+    "tags": [
+      "v-indie",
+      "chill",
+      "2020s"
+    ]
   },
   {
     "id": "chill-012",
@@ -141,7 +210,13 @@
     "rarity": "PURPLE",
     "subgenre": "V-Indie / Chill",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2018,
+    "tags": [
+      "v-indie",
+      "late-night",
+      "acoustic"
+    ]
   },
   {
     "id": "chill-013",
@@ -153,7 +228,13 @@
     "rarity": "GOLD",
     "subgenre": "International Chill / R&B",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2018,
+    "tags": [
+      "rnb",
+      "late-night",
+      "emotional"
+    ]
   },
   {
     "id": "chill-014",
@@ -165,7 +246,13 @@
     "rarity": "RED",
     "subgenre": "International Chill / R&B",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2022,
+    "tags": [
+      "ballad",
+      "piano",
+      "emotional"
+    ]
   },
   {
     "id": "chill-015",
@@ -177,7 +264,13 @@
     "rarity": "GOLD",
     "subgenre": "Lo-Fi / Bedroom Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2017,
+    "tags": [
+      "dream-pop",
+      "late-night",
+      "chill"
+    ]
   },
   {
     "id": "chill-016",
@@ -189,7 +282,13 @@
     "rarity": "PINK",
     "subgenre": "Lo-Fi / Bedroom Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2017,
+    "tags": [
+      "dream-pop",
+      "late-night",
+      "chill"
+    ]
   },
   {
     "id": "chill-017",
@@ -201,7 +300,13 @@
     "rarity": "RED",
     "subgenre": "International Chill / R&B",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2022,
+    "tags": [
+      "rnb",
+      "lofi",
+      "late-night"
+    ]
   },
   {
     "id": "chill-018",
@@ -213,7 +318,13 @@
     "rarity": "PURPLE",
     "subgenre": "Lo-Fi / Bedroom Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2020,
+    "tags": [
+      "lofi",
+      "bedroom-pop",
+      "late-night"
+    ]
   },
   {
     "id": "chill-019",
@@ -225,7 +336,13 @@
     "rarity": "PINK",
     "subgenre": "International Chill / R&B",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2023,
+    "tags": [
+      "jazz-pop",
+      "bossa-nova",
+      "chill"
+    ]
   },
   {
     "id": "chill-020",
@@ -237,7 +354,13 @@
     "rarity": "PINK",
     "subgenre": "International Chill / R&B",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2017,
+    "tags": [
+      "rnb",
+      "romantic",
+      "chill"
+    ]
   },
   {
     "id": "chill-021",
@@ -249,7 +372,13 @@
     "rarity": "PURPLE",
     "subgenre": "Lo-Fi / Bedroom Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2019,
+    "tags": [
+      "bedroom-pop",
+      "indie",
+      "chill"
+    ]
   },
   {
     "id": "chill-022",
@@ -261,7 +390,13 @@
     "rarity": "PINK",
     "subgenre": "Lo-Fi / Bedroom Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2022,
+    "tags": [
+      "bedroom-pop",
+      "romantic",
+      "chill"
+    ]
   },
   {
     "id": "chill-023",
@@ -273,7 +408,13 @@
     "rarity": "PURPLE",
     "subgenre": "International Chill / R&B",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2016,
+    "tags": [
+      "rnb",
+      "chill",
+      "2010s"
+    ]
   },
   {
     "id": "chill-024",
@@ -285,6 +426,12 @@
     "rarity": "PURPLE",
     "subgenre": "Lo-Fi / Bedroom Pop",
     "isBside": false,
-    "spotifyUrl": ""
+    "spotifyUrl": "",
+    "year": 2016,
+    "tags": [
+      "dream-pop",
+      "chill",
+      "2010s"
+    ]
   }
 ]
