@@ -14,7 +14,16 @@ import {
     normalizeText
 } from './utils.js';
 
-const PAGE_SIZE = 40;
+const PAGE_SIZE_DESKTOP = 40;
+const PAGE_SIZE_MOBILE = 24;
+const MOBILE_BREAKPOINT_PX = 600;
+
+function getInventoryPageSize() {
+    if (typeof window !== 'undefined' && Number.isFinite(window.innerWidth) && window.innerWidth <= MOBILE_BREAKPOINT_PX) {
+        return PAGE_SIZE_MOBILE;
+    }
+    return PAGE_SIZE_DESKTOP;
+}
 
 export class InventoryController {
     /**
@@ -107,7 +116,7 @@ export class InventoryController {
             this._syncExpandAllButton(this._filteredSongs.length);
         });
 
-        // Progressive chunked load more (+40 cards per click)
+        // Progressive chunked load more (24 cards/batch on mobile <=600px, 40 on desktop)
         this.loadMoreBtn?.addEventListener('click', () => {
             this._appendNextBatch();
         });
@@ -513,7 +522,8 @@ export class InventoryController {
             return;
         }
 
-        const nextEnd = Math.min(this._filteredSongs.length, this._renderedCount + PAGE_SIZE);
+        const pageSize = getInventoryPageSize();
+        const nextEnd = Math.min(this._filteredSongs.length, this._renderedCount + pageSize);
         const frag = document.createDocumentFragment();
         for (let i = this._renderedCount; i < nextEnd; i += 1) {
             frag.appendChild(this._createInventoryCard(this._filteredSongs[i]));

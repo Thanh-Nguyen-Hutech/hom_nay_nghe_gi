@@ -47,6 +47,7 @@ export class TcgPackController {
         this._songs = [];
 
         this._isOpening = false;
+        this._lastOpenTs = 0;
         this._openTimer = null;
         this._flipTimers = [];
 
@@ -60,6 +61,13 @@ export class TcgPackController {
         const triggerOpen = () => {
             this.openPack();
         };
+
+        if (this.packWrapperEl) {
+            this.packWrapperEl.style.touchAction = 'manipulation';
+        }
+        if (this.openPackBtn) {
+            this.openPackBtn.style.touchAction = 'manipulation';
+        }
 
         this.openPackBtn?.addEventListener('click', triggerOpen);
         this.packWrapperEl?.addEventListener('click', triggerOpen);
@@ -109,10 +117,15 @@ export class TcgPackController {
 
     openPack() {
         if (this._isOpening) return;
+        if (this.sealedStageEl && this.sealedStageEl.classList.contains('hidden')) return;
+        const now = Date.now();
+        if (now - this._lastOpenTs < 350) return;
+
         if (!Array.isArray(this._songs) || this._songs.length === 0) {
             showToast('Hòm nhạc hiện đang trống. Hãy chọn hòm khác hoặc tạo hòm tự chọn!', 'warning');
             return;
         }
+        this._lastOpenTs = now;
 
         soundEngine.unlock();
         const stateBefore = storageService.getState();
@@ -320,7 +333,7 @@ export class TcgPackController {
 
             const badgeEl = document.createElement('span');
             badgeEl.className = 'tcg-rarity-badge';
-            badgeEl.textContent = item.isPity ? '★ GOLD' : rarity;
+            badgeEl.textContent = (item.isPity || (isLastSlot && rarity === 'GOLD')) ? '★ GOLD' : rarity;
 
             footer.appendChild(subEl);
             footer.appendChild(badgeEl);
@@ -470,6 +483,7 @@ export class TcgPackController {
     resetToSealed() {
         this._clearTimers();
         this._isOpening = false;
+        this._lastOpenTs = 0;
         this._currentCards = [];
         this._currentPlaylistUrl = '';
 

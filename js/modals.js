@@ -614,7 +614,7 @@ export class ModalController {
         const streak = storageService.getDisplayStreak();
 
         let manifest = [];
-        let catalog = { byCase: {}, totalCount: 298 };
+        let catalog = { byCase: {}, totalCount: 765 };
         try {
             manifest = await dataService.loadManifest();
             catalog = await dataService.loadAllBuiltInSongs();
@@ -622,7 +622,7 @@ export class ModalController {
             // Keep safe defaults
         }
 
-        const totalBuiltIn = Math.max(1, catalog.totalCount || 298);
+        const totalBuiltIn = Math.max(1, catalog.totalCount || 765);
         const unlockedSet = new Set(state.collection);
         const unlockedCount = Math.min(unlockedSet.size, totalBuiltIn);
         const pct = Math.round((unlockedCount / totalBuiltIn) * 100);

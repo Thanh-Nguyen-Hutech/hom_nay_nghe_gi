@@ -30,7 +30,7 @@ class App {
         this.currentGachaMode = 'roulette';
         this.currentSongs = [];
         this.caseManifest = [];
-        this.totalBuiltInSongs = 298;
+        this.totalBuiltInSongs = 765;
         this._switchToken = 0;
         this._hasInitialModeRendered = false;
 
@@ -95,7 +95,8 @@ class App {
         });
         this.tradeUp = new TradeUpController({
             onOpenResult: (song, meta) => this.modals.openResultModal(song, meta),
-            onTradeUpComplete: () => this._onModeActivityRecorded()
+            onTradeUpComplete: () => this._onModeActivityRecorded(),
+            onGoOpenPack: () => this.switchGachaMode('tcgpack', { persist: true })
         });
     }
 
@@ -137,6 +138,14 @@ class App {
             this._refreshStatusUI();
         });
 
+        // Check ?custom=... share URL param synchronously before async fetches
+        const initialMode = this._processCustomUrlParam();
+        this.currentMode = initialMode;
+
+        // Activate saved Gacha Mode visibility immediately before awaiting network
+        this.switchGachaMode(storageService.getGachaMode(), { persist: false, ensureSongs: false });
+        this._refreshStatusUI();
+
         // Load case manifest
         try {
             this.caseManifest = await dataService.loadManifest();
@@ -144,14 +153,10 @@ class App {
             this.caseManifest = [];
         }
 
-        // Check ?custom=... share URL param
-        const initialMode = this._processCustomUrlParam();
-
-        // Activate saved Gacha Mode (roulette | blindbag | tcgpack | tradeup)
-        this.switchGachaMode(storageService.getGachaMode(), { persist: false });
-
-        // Activate initial case tab and render reel + blindbag + tcg + inventory
-        await this.switchMode(initialMode, { silentCustomPrompt: true });
+        // Activate initial case tab unless user already triggered a fast-click switch during fetch
+        if (this._switchToken === 0) {
+            await this.switchMode(initialMode, { silentCustomPrompt: true });
+        }
 
         // Refresh header/pity/nodup UI
         this._refreshStatusUI();
@@ -367,9 +372,9 @@ class App {
     /**
      * Switch active Gacha Arena mode (`roulette`, `blindbag`, `tcgpack`, `tradeup`).
      * @param {'roulette'|'blindbag'|'tcgpack'|'tradeup'} gachaMode
-     * @param {{ persist?: boolean }} [options={}]
+     * @param {{ persist?: boolean, ensureSongs?: boolean }} [options={}]
      */
-    switchGachaMode(gachaMode, { persist = true } = {}) {
+    async switchGachaMode(gachaMode, { persist = true, ensureSongs = true } = {}) {
         if (this.reel.isSpinning()) return;
 
         const resolved = persist
@@ -390,10 +395,19 @@ class App {
 
         if (resolved === 'tradeup') {
             this.tradeUp.refresh();
-        } else if (resolved === 'blindbag') {
-            this.blindBag.resetForCase(this.currentMode, this._getCaseMeta(this.currentMode), this.currentSongs);
-        } else if (resolved === 'tcgpack') {
-            this.tcgPack.resetForCase(this.currentMode, this._getCaseMeta(this.currentMode), this.currentSongs);
+            return;
+        }
+
+        if (resolved === 'blindbag' || resolved === 'tcgpack') {
+            if (ensureSongs && this.currentSongs.length === 0) {
+                await this.switchMode(this.currentMode, { silentCustomPrompt: true });
+                return;
+            }
+            if (resolved === 'blindbag') {
+                this.blindBag.resetForCase(this.currentMode, this._getCaseMeta(this.currentMode), this.currentSongs);
+            } else {
+                this.tcgPack.resetForCase(this.currentMode, this._getCaseMeta(this.currentMode), this.currentSongs);
+            }
         }
     }
 
@@ -793,9 +807,16 @@ class App {
     }
 }
 
-document.addEventListener('DOMContentLoaded', () => {
+const bootApp = () => {
+    if (window.__HNNG_APP_BOOTED__) return;
+    window.__HNNG_APP_BOOTED__ = true;
     const app = new App();
     app.init().catch((err) => {
         console.error('[App] Initialization error:', err);
     });
-});
+};
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bootApp, { once: true });
+} else {
+    bootApp();
+}

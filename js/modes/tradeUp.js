@@ -23,12 +23,14 @@ export class TradeUpController {
     /**
      * @param {{
      *   onOpenResult?: (song: object, meta: { isPity?: boolean, isNew?: boolean, isPreview?: boolean, skipVfx?: boolean }) => void,
-     *   onTradeUpComplete?: () => void
+     *   onTradeUpComplete?: () => void,
+     *   onGoOpenPack?: () => void
      * }} [callbacks={}]
      */
-    constructor({ onOpenResult, onTradeUpComplete } = {}) {
+    constructor({ onOpenResult, onTradeUpComplete, onGoOpenPack } = {}) {
         this.onOpenResult = onOpenResult;
         this.onTradeUpComplete = onTradeUpComplete;
+        this.onGoOpenPack = onGoOpenPack;
 
         this.sectionEl = document.getElementById('tradeUpSection');
         this.ownedSummaryEl = document.getElementById('tradeUpOwnedSummary');
@@ -37,6 +39,7 @@ export class TradeUpController {
         this.emptyStateEl = document.getElementById('tradeUpEmptyState');
         this.emptyTitleEl = document.getElementById('tradeUpEmptyTitle');
         this.emptyDescEl = document.getElementById('tradeUpEmptyDesc');
+        this.goOpenBtn = document.getElementById('tradeUpGoOpenBtn');
 
         this.slotCountEl = document.getElementById('tradeUpSlotCount');
         this.slotsGridEl = document.getElementById('tradeUpSlotsGrid');
@@ -77,6 +80,10 @@ export class TradeUpController {
 
         this.executeBtn?.addEventListener('click', () => {
             this._handleExecute();
+        });
+
+        this.goOpenBtn?.addEventListener('click', () => {
+            this.onGoOpenPack?.();
         });
     }
 

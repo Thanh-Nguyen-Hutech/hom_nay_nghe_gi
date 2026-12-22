@@ -14,12 +14,12 @@
 .gacha-mode-switcher-wrap {
     width: 100%;
     max-width: 980px;
+    min-width: 0;
     margin: 4px auto 14px;
     padding: 0 var(--container-pad);
 }
 
-.gacha-mode-switcher,
-#gachaModeSwitcher {
+.gacha-mode-switcher {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 6px;
@@ -27,6 +27,8 @@
     background: var(--bg-elevated);
     border: 1px solid var(--border-subtle);
     border-radius: var(--radius-lg);
+    min-width: 0;
+    max-width: 100%;
 }
 
 .gacha-mode-btn {
@@ -88,10 +90,10 @@
    2. MODE 2 — BLIND BAG TEAR (.blindbag-arena / #blindBagSection)
    ========================================================================== */
 
-.blindbag-arena,
-#blindBagSection {
+.blindbag-arena {
     width: calc(100% - (var(--container-pad) * 2));
     max-width: 980px;
+    min-width: 0;
     margin: 14px auto 28px;
 }
 
@@ -108,6 +110,8 @@
     border: 1px solid var(--border-default);
     border-radius: var(--radius-xl);
     overflow: hidden;
+    min-width: 0;
+    max-width: 100%;
 }
 
 /* Sealed Foil Pouch Wrapper */
@@ -222,11 +226,14 @@
 .bag-tear-track {
     position: relative;
     z-index: 8;
-    height: 36px;
-    margin: -10px 0;
+    height: 44px;
+    margin: -14px 0;
     display: flex;
     align-items: center;
     padding: 0 6px;
+    touch-action: none;
+    user-select: none;
+    cursor: grab;
     transition: opacity 240ms ease;
 }
 
@@ -345,8 +352,7 @@
     border: 2px solid var(--bag-accent);
 }
 
-.bag-case-name,
-#blindBagCaseName {
+.bag-case-name {
     margin: 10px 0 2px;
     font-size: 20px;
     font-weight: 900;
@@ -469,8 +475,7 @@
 }
 
 /* Helper Prompt & Actions Below Bag */
-.bag-helper-text,
-#bagHelperText {
+.bag-helper-text {
     margin: 0;
     font-size: 13px;
     font-weight: 600;
@@ -491,16 +496,15 @@
    3. MODE 3 — TCG BOOSTER PACK (.tcg-arena / #tcgPackSection)
    ========================================================================== */
 
-.tcg-arena,
-#tcgPackSection {
+.tcg-arena {
     width: calc(100% - (var(--container-pad) * 2));
     max-width: 1120px;
+    min-width: 0;
     margin: 14px auto 30px;
 }
 
 /* Stage 1: Sealed Metallic Booster Pack */
-.tcg-sealed-stage,
-#tcgSealedStage {
+.tcg-sealed-stage {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -511,10 +515,11 @@
         linear-gradient(180deg, #0b0f17 0%, #101623 100%);
     border: 1px solid var(--border-default);
     border-radius: var(--radius-xl);
+    min-width: 0;
+    max-width: 100%;
 }
 
-.tcg-pack-wrapper,
-#tcgPackWrapper {
+.tcg-pack-wrapper {
     --pack-accent: #ffd700;
     position: relative;
     width: 100%;
@@ -614,8 +619,7 @@
     line-height: 1;
 }
 
-.tcg-pack-title,
-#tcgPackCaseName {
+.tcg-pack-title {
     margin: 0;
     font-size: 22px;
     font-weight: 900;
@@ -649,8 +653,7 @@
 }
 
 /* Stage 2: 5-Card Flip Spread */
-.tcg-cards-stage,
-#tcgCardsStage {
+.tcg-cards-stage {
     display: flex;
     flex-direction: column;
     gap: 18px;
@@ -658,6 +661,8 @@
     background: var(--bg-elevated);
     border: 1px solid var(--border-default);
     border-radius: var(--radius-xl);
+    min-width: 0;
+    max-width: 100%;
 }
 
 .tcg-stage-header {
@@ -682,18 +687,21 @@
 }
 
 /* Responsive 5-Card Grid (Desktop: 5 cols) */
-.tcg-card-grid,
-#tcgCardGrid {
+.tcg-card-grid {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 14px;
     width: 100%;
+    min-width: 0;
+    max-width: 100%;
     padding-top: 10px;
 }
 
 /* Individual 3D Flip Card */
 .tcg-card {
     position: relative;
+    min-width: 0;
+    max-width: 100%;
     min-height: 276px;
     perspective: 1000px;
     cursor: pointer;
@@ -1174,6 +1182,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 6px;
+    min-width: 0;
 }
 
 .tcg-song-subgenre {
@@ -1257,18 +1266,20 @@
    4. MODE 4 — TRADE-UP CONTRACT CS2 (.tradeup-arena / #tradeUpSection)
    ========================================================================== */
 
-.tradeup-arena,
-#tradeUpSection {
+.tradeup-arena {
     width: calc(100% - (var(--container-pad) * 2));
     max-width: 1180px;
+    min-width: 0;
     margin: 14px auto 32px;
 }
 
 .tradeup-layout {
     display: grid;
-    grid-template-columns: 1.35fr 1fr;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
     gap: 18px;
     align-items: start;
+    min-width: 0;
+    max-width: 100%;
 }
 
 /* Left Panel: Owned Materials Inventory */
@@ -1281,6 +1292,7 @@
     flex-direction: column;
     gap: 14px;
     min-width: 0;
+    max-width: 100%;
 }
 
 .tradeup-panel-head {
@@ -1298,8 +1310,7 @@
     color: var(--text-primary);
 }
 
-.tradeup-owned-summary,
-#tradeUpOwnedSummary {
+.tradeup-owned-summary {
     display: inline-flex;
     align-items: center;
     padding: 4px 11px;
@@ -1356,20 +1367,24 @@
 }
 
 /* Scrollable Owned Songs Grid */
-.tradeup-owned-grid,
-#tradeUpOwnedGrid {
+.tradeup-owned-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 10px;
     max-height: 456px;
     overflow-y: auto;
+    overflow-x: hidden;
     padding: 2px 4px 6px 2px;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .tradeup-item {
     position: relative;
     display: flex;
     flex-direction: column;
+    min-width: 0;
+    max-width: 100%;
     padding: 0;
     text-align: left;
     background: linear-gradient(180deg, #182030 0%, #101622 100%);
@@ -1478,8 +1493,7 @@
 }
 
 /* Helpful Empty State (< 5 cards in tier) */
-.tradeup-empty-state,
-#tradeUpEmptyState {
+.tradeup-empty-state {
     grid-column: 1 / -1;
     padding: 34px 18px;
     text-align: center;
@@ -1490,6 +1504,13 @@
     flex-direction: column;
     align-items: center;
     gap: 8px;
+    min-width: 0;
+    max-width: 100%;
+}
+
+.tradeup-empty-state .btn-primary {
+    margin-top: 12px;
+    min-height: 42px;
 }
 
 .tradeup-empty-icon {
@@ -1521,6 +1542,7 @@
     flex-direction: column;
     gap: 16px;
     min-width: 0;
+    max-width: 100%;
 }
 
 .tradeup-contract-head {
@@ -1542,8 +1564,7 @@
     color: #fde68a;
 }
 
-.tradeup-slot-count,
-#tradeUpSlotCount {
+.tradeup-slot-count {
     padding: 3px 10px;
     border-radius: var(--radius-pill);
     background: rgba(245, 158, 11, 0.14);
@@ -1555,16 +1576,19 @@
 }
 
 /* 5 Material Slots */
-.tradeup-slots-grid,
-#tradeUpSlotsGrid {
+.tradeup-slots-grid {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 8px;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .tradeup-slot {
     position: relative;
     aspect-ratio: 4 / 5;
+    min-width: 0;
+    max-width: 100%;
     min-height: 82px;
     padding: 4px;
     border-radius: var(--radius-sm);
@@ -1638,8 +1662,7 @@
 }
 
 /* Live CS2 Output Probability Box */
-.tradeup-odds-box,
-#tradeUpOddsBox {
+.tradeup-odds-box {
     padding: 14px;
     border-radius: var(--radius-md);
     background: rgba(9, 11, 16, 0.72);
@@ -1647,6 +1670,8 @@
     display: flex;
     flex-direction: column;
     gap: 10px;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .tradeup-odds-head {
@@ -1688,8 +1713,7 @@
 }
 
 /* Stacked Horizontal Percentage Bar */
-.tradeup-odds-bar,
-#tradeUpOddsBar {
+.tradeup-odds-bar {
     display: flex;
     width: 100%;
     height: 10px;
@@ -1713,8 +1737,7 @@
 .tradeup-odds-segment[data-genre="focus"] { background: #10b981; }
 .tradeup-odds-segment[data-genre="custom"] { background: #d946ef; }
 
-.tradeup-odds-rows,
-#tradeUpOddsRows {
+.tradeup-odds-rows {
     display: flex;
     flex-direction: column;
     gap: 6px;
@@ -1788,11 +1811,13 @@
     border-bottom: 2px dashed rgba(245, 158, 11, 0.52);
     border-radius: var(--radius-sm);
     padding: 2px 10px;
+    min-width: 0;
+    max-width: 100%;
 }
 
-.tradeup-sign-input,
-#tradeUpSignInput {
+.tradeup-sign-input {
     width: 100%;
+    min-width: 0;
     min-height: 42px;
     border: none;
     background: transparent;
@@ -1805,8 +1830,7 @@
     outline: none;
 }
 
-.tradeup-sign-input::placeholder,
-#tradeUpSignInput::placeholder {
+.tradeup-sign-input::placeholder {
     color: var(--text-faint);
     font-size: 13px;
     font-style: italic;
@@ -1838,8 +1862,7 @@
     flex-wrap: wrap;
 }
 
-.tradeup-execute-btn,
-#executeTradeUpBtn {
+.tradeup-execute-btn {
     flex: 1 1 180px;
     min-height: 46px;
     padding: 10px 18px;
@@ -1854,22 +1877,19 @@
     transition: transform var(--transition-fast), opacity var(--transition-fast), filter var(--transition-fast);
 }
 
-.tradeup-execute-btn:hover:not(:disabled),
-#executeTradeUpBtn:hover:not(:disabled) {
+.tradeup-execute-btn:hover:not(:disabled) {
     transform: translateY(-2px);
     filter: brightness(1.06);
 }
 
-.tradeup-execute-btn:disabled,
-#executeTradeUpBtn:disabled {
+.tradeup-execute-btn:disabled {
     opacity: 0.4;
     cursor: not-allowed;
     transform: none;
     filter: grayscale(0.4);
 }
 
-.tradeup-clear-btn,
-#clearTradeUpBtn {
+.tradeup-clear-btn {
     min-height: 46px;
     padding: 10px 16px;
     border-radius: var(--radius-md);
@@ -1881,8 +1901,7 @@
     transition: background var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
 }
 
-.tradeup-clear-btn:hover,
-#clearTradeUpBtn:hover {
+.tradeup-clear-btn:hover {
     background: var(--bg-surface-hover);
     border-color: var(--border-strong);
     color: #ffffff;
@@ -1953,13 +1972,12 @@ html.lite-mode .tcg-pack-wrapper {
 }
 
 /* ==========================================================================
-   6. RESPONSIVE BREAKPOINTS (ZERO HORIZONTAL OVERFLOW AT 390PX MOBILE)
+   6. RESPONSIVE BREAKPOINTS (ZERO HORIZONTAL OVERFLOW AT 360PX - 430PX MOBILE)
    ========================================================================== */
 
 /* Tablet TCG 3+2 Spread (601px - 959px) */
 @media (min-width: 601px) and (max-width: 959px) {
-    .tcg-card-grid,
-    #tcgCardGrid {
+    .tcg-card-grid {
         grid-template-columns: repeat(6, minmax(0, 1fr));
         gap: 12px;
     }
@@ -1982,35 +2000,48 @@ html.lite-mode .tcg-pack-wrapper {
 /* Trade-Up Stacked Layout <= 900px */
 @media (max-width: 900px) {
     .tradeup-layout {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 16px;
     }
 }
 
 /* Mobile <= 600px (2x2 Switcher, Compact Pouch, 2+2+1 TCG, 2-col Trade-Up) */
 @media (max-width: 600px) {
-    .gacha-mode-switcher,
-    #gachaModeSwitcher {
+    .gacha-mode-switcher-wrap {
+        margin: 2px auto 12px;
+    }
+
+    .gacha-mode-switcher {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 6px;
         padding: 5px;
     }
 
     .gacha-mode-btn {
-        min-height: 44px;
-        padding: 8px 8px;
-        font-size: 12px;
+        min-height: 42px;
+        padding: 8px 6px;
+        font-size: 12.5px;
         gap: 5px;
+        min-width: 0;
+        max-width: 100%;
+        overflow: hidden;
+        text-overflow: ellipsis;
     }
 
     .blindbag-stage {
-        padding: 22px 12px 20px;
+        padding: 20px 12px 18px;
+        gap: 14px;
         border-radius: var(--radius-lg);
     }
 
     .blind-bag {
-        max-width: 310px;
+        max-width: min(310px, 100%);
         min-height: 344px;
+    }
+
+    .bag-reveal-card {
+        top: 28px;
+        width: min(290px, 94%);
     }
 
     .bag-bottom-half {
@@ -2018,49 +2049,61 @@ html.lite-mode .tcg-pack-wrapper {
         padding: 22px 14px 20px;
     }
 
-    .bag-case-name,
-    #blindBagCaseName {
+    .bag-case-name {
         font-size: 18px;
     }
 
     .blindbag-actions .spin-btn {
         width: 100%;
+        min-height: 44px;
     }
 
-    .tcg-sealed-stage,
-    #tcgSealedStage {
-        padding: 22px 12px 20px;
+    .tcg-sealed-stage {
+        padding: 20px 12px 18px;
         border-radius: var(--radius-lg);
     }
 
-    .tcg-pack-wrapper,
-    #tcgPackWrapper {
-        max-width: 274px;
+    .tcg-pack-wrapper {
+        max-width: min(274px, 100%);
         min-height: 356px;
     }
 
-    .tcg-cards-stage,
-    #tcgCardsStage {
+    .tcg-cards-stage {
         padding: 16px 12px 18px;
         border-radius: var(--radius-lg);
     }
 
-    .tcg-card-grid,
-    #tcgCardGrid {
+    .tcg-card-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 10px;
     }
 
     .tcg-card,
     .tcg-card-inner {
-        min-height: 248px;
+        min-height: 236px;
+    }
+
+    .tcg-card-front .card-preview {
+        padding: 7px 7px 0;
+    }
+
+    .tcg-card-front .card-details {
+        padding: 8px 8px 9px;
+    }
+
+    .tcg-song-title {
+        font-size: 12px;
+    }
+
+    .tcg-song-artist {
+        font-size: 11px;
     }
 
     /* Slot 5 Centered & Highlighted on Mobile */
     .tcg-card.is-last-slot {
         grid-column: 1 / -1;
         width: 100%;
-        max-width: 214px;
+        max-width: min(230px, 100%);
         justify-self: center;
         margin-top: 6px;
     }
@@ -2068,6 +2111,7 @@ html.lite-mode .tcg-pack-wrapper {
     .tcg-summary-bar .btn-primary,
     .tcg-summary-bar .btn-secondary {
         width: 100%;
+        min-height: 44px;
     }
 
     .tradeup-inventory-panel,
@@ -2076,27 +2120,36 @@ html.lite-mode .tcg-pack-wrapper {
         border-radius: var(--radius-md);
     }
 
+    .tradeup-tier-pills {
+        gap: 6px;
+    }
+
     .tradeup-tier-btn {
         flex: 1 1 auto;
         min-height: 42px;
         padding: 7px 10px;
-        font-size: 11px;
+        font-size: 11.5px;
+        white-space: nowrap;
     }
 
-    .tradeup-owned-grid,
-    #tradeUpOwnedGrid {
+    .tradeup-owned-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 8px;
-        max-height: 360px;
+        max-height: 380px;
+        min-width: 0;
+        max-width: 100%;
     }
 
-    .tradeup-slots-grid,
-    #tradeUpSlotsGrid {
+    .tradeup-slots-grid {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
         gap: 6px;
+        min-width: 0;
+        max-width: 100%;
     }
 
     .tradeup-slot {
-        min-height: 70px;
+        min-height: 68px;
+        min-width: 0;
     }
 
     .tradeup-actions {
@@ -2105,10 +2158,9 @@ html.lite-mode .tcg-pack-wrapper {
     }
 
     .tradeup-execute-btn,
-    #executeTradeUpBtn,
-    .tradeup-clear-btn,
-    #clearTradeUpBtn {
+    .tradeup-clear-btn {
         width: 100%;
         flex: 0 0 auto;
+        min-height: 46px;
     }
 }

@@ -978,6 +978,7 @@ button {
 .inventory-section {
     width: calc(100% - (var(--container-pad) * 2));
     max-width: var(--container-max);
+    min-width: 0;
     margin: 12px auto 56px;
     background: var(--bg-elevated);
     border: 1px solid var(--border-subtle);
@@ -1060,6 +1061,8 @@ button {
     margin-top: 16px;
     padding-top: 16px;
     border-top: 1px solid var(--border-subtle);
+    min-width: 0;
+    max-width: 100%;
 }
 
 .inventory-body.is-collapsed {
@@ -1074,11 +1077,14 @@ button {
     gap: 12px;
     flex-wrap: wrap;
     margin-bottom: 16px;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .search-box {
     position: relative;
     flex: 1 1 260px;
+    min-width: 0;
     max-width: 420px;
     display: flex;
     align-items: center;
@@ -1146,9 +1152,12 @@ button {
     align-items: center;
     gap: 8px;
     flex-wrap: wrap;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .rarity-filter-btn {
+    flex-shrink: 0;
     min-height: 38px;
     padding: 6px 13px;
     border-radius: var(--radius-pill);
@@ -1158,6 +1167,7 @@ button {
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.4px;
+    white-space: nowrap;
     transition: all var(--transition-fast);
 }
 
@@ -1260,13 +1270,15 @@ button {
     box-shadow: 0 0 12px rgba(56, 189, 248, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.14);
 }
 
-/* Compact Scrollable Viewport (Prevents ~6000px Page Stretch) */
+/* Compact Scrollable Viewport (Prevents ~6000px Page Stretch on Desktop) */
 .inventory-grid-wrap {
     position: relative;
     max-height: 540px;
     overflow-y: auto;
     padding: 4px 4px 12px 2px;
     border-radius: var(--radius-md);
+    min-width: 0;
+    max-width: 100%;
 }
 
 .inventory-grid-wrap.is-expanded {
@@ -1350,6 +1362,8 @@ button {
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 14px;
     width: 100%;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .inventory-empty {
@@ -1371,13 +1385,15 @@ button {
     position: relative;
     display: flex;
     flex-direction: column;
+    min-width: 0;
+    max-width: 100%;
     background: linear-gradient(180deg, #182030 0%, #101622 100%);
     border: 1px solid rgba(148, 163, 184, 0.18);
     border-radius: var(--radius-md);
     overflow: hidden;
     cursor: pointer;
     content-visibility: auto;
-    contain-intrinsic-size: 185px 210px;
+    contain-intrinsic-size: 0 210px;
     contain: layout style paint;
     transition: transform var(--transition-fast), border-color var(--transition-fast), background var(--transition-fast);
 }
@@ -1907,10 +1923,56 @@ button {
     }
 }
 
-/* Mobile: <= 600px (2 columns, >=42px touch targets, tidy tabs) */
+/* Mobile & Compact Tablet: <= 768px (Natural page scroll, zero flex-basis height void) */
+@media (max-width: 768px) {
+    .inventory-body {
+        margin-top: 12px;
+        padding-top: 12px;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .inventory-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        margin-bottom: 10px;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .search-box {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        min-width: 0;
+    }
+
+    .inventory-grid-wrap {
+        max-height: none;
+        overflow-y: visible;
+        overflow-x: hidden;
+        padding: 2px 0 4px;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .inventory-footer-actions {
+        display: none;
+    }
+}
+
+/* Mobile: <= 600px (2 columns, >=40px touch targets, smooth horizontal chip strips, zero voids) */
 @media (max-width: 600px) {
     .app-header {
         padding: 10px 0;
+    }
+
+    .header-actions,
+    .header-nav {
+        gap: 6px;
+        max-width: 100%;
     }
 
     .header-pill,
@@ -1923,24 +1985,26 @@ button {
 
     .audio-controls {
         min-height: 40px;
-        padding: 3px 7px;
+        padding: 3px 6px;
         gap: 5px;
         max-width: 100%;
     }
 
     .audio-btn {
-        min-width: 34px;
-        height: 34px;
+        min-width: 36px;
+        height: 36px;
         font-size: 15px;
     }
 
     .bgm-volume-slider,
     #bgmVolumeSlider {
-        width: 64px;
+        width: 60px;
     }
 
     .mode-section {
-        margin: 14px auto 10px;
+        margin: 12px auto 10px;
+        min-width: 0;
+        max-width: 100%;
     }
 
     .mode-tabs {
@@ -1950,6 +2014,8 @@ button {
         padding-bottom: 6px;
         -webkit-overflow-scrolling: touch;
         scrollbar-width: none;
+        min-width: 0;
+        max-width: 100%;
     }
 
     .mode-tabs::-webkit-scrollbar {
@@ -1963,8 +2029,15 @@ button {
         font-size: 12px;
     }
 
+    .spin-deck,
+    .controls-section {
+        margin: 14px auto 22px;
+        gap: 12px;
+    }
+
     .spin-actions {
         flex-direction: column;
+        gap: 10px;
     }
 
     .spin-btn {
@@ -1973,59 +2046,161 @@ button {
         font-size: 14px;
     }
 
+    .deck-status-bar {
+        padding: 12px;
+        gap: 12px;
+    }
+
+    #pityBar.is-guaranteed {
+        margin: 0;
+    }
+
+    .toggle-switch {
+        min-height: 40px;
+    }
+
+    .btn-micro,
+    #resetNoDupBtn {
+        min-height: 40px;
+        padding: 6px 12px;
+    }
+
     .inventory-section {
         padding: 14px 12px;
         border-radius: var(--radius-md);
+        margin-bottom: 40px;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .inventory-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .inventory-title-group {
+        min-width: 0;
+        gap: 8px;
+        flex: 1 1 auto;
+    }
+
+    .section-title {
+        font-size: 16px;
+        line-height: 1.25;
+    }
+
+    .inventory-count,
+    #inventoryCount {
+        padding: 2px 8px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .inventory-toggle-btn,
+    #toggleInventoryBtn {
+        min-height: 40px;
+        padding: 6px 12px;
+        font-size: 12px;
+        flex-shrink: 0;
+        white-space: nowrap;
+    }
+
+    .inventory-body {
+        margin-top: 12px;
+        padding-top: 12px;
+        min-width: 0;
+        max-width: 100%;
     }
 
     .inventory-toolbar {
         flex-direction: column;
         align-items: stretch;
-    }
-
-    .search-box {
+        gap: 10px;
+        margin-bottom: 10px;
+        min-width: 0;
         max-width: 100%;
     }
 
-    .rarity-filters {
-        gap: 6px;
+    .search-box {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        min-width: 0;
     }
 
-    .rarity-filter-btn {
-        min-height: 40px;
-        padding: 6px 11px;
-        font-size: 11px;
-    }
-
+    .rarity-filters,
     .subgenre-filters,
     #subgenreFilters {
+        display: flex;
         flex-wrap: nowrap;
+        align-items: center;
         overflow-x: auto;
-        margin: -4px 0 12px;
-        padding-bottom: 4px;
         -webkit-overflow-scrolling: touch;
+        gap: 8px;
+        padding: 2px 4px 6px 2px;
+        margin: 0 0 10px;
         scrollbar-width: none;
+        min-width: 0;
+        max-width: 100%;
+        width: 100%;
     }
 
+    .rarity-filters {
+        margin-bottom: 0;
+    }
+
+    .rarity-filters::-webkit-scrollbar,
     .subgenre-filters::-webkit-scrollbar,
     #subgenreFilters::-webkit-scrollbar {
         display: none;
     }
 
+    .rarity-filter-btn,
     .subgenre-filter-btn {
-        min-height: 36px;
-        padding: 5px 11px;
-        font-size: 11.5px;
+        flex: 0 0 auto;
+        flex-shrink: 0;
+        white-space: nowrap;
+        max-width: none;
+        overflow: visible;
+    }
+
+    .rarity-filter-btn {
+        min-height: 40px;
+        padding: 6px 12px;
+        font-size: 12px;
+    }
+
+    .subgenre-filter-btn {
+        min-height: 40px;
+        padding: 6px 12px;
+        font-size: 12px;
     }
 
     .inventory-grid-wrap {
-        max-height: 480px;
+        max-height: none;
+        overflow-y: visible;
+        overflow-x: hidden;
+        padding: 2px 0 4px;
+        min-width: 0;
+        max-width: 100%;
     }
 
     .inventory-grid,
     #inventory {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 10px;
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .inventory-card {
+        min-width: 0;
+        max-width: 100%;
     }
 
     .card-details {
@@ -2065,6 +2240,18 @@ button {
     .inventory-load-more-btn,
     #inventoryLoadMoreBtn {
         width: 100%;
+        min-height: 44px;
+    }
+
+    .footer-links {
+        gap: 8px 14px;
+    }
+
+    .footer-link-btn,
+    .footer-links a {
+        min-height: 40px;
+        display: inline-flex;
+        align-items: center;
     }
 
     .toast-container,

@@ -31,6 +31,7 @@ export class BlindBagController {
 
         this.sectionEl = document.getElementById('blindBagSection');
         this.bagEl = document.getElementById('blindBag');
+        this.topHalfEl = this.bagEl?.querySelector('.bag-top-half') || null;
         this.innerGlowEl = document.getElementById('bagInnerGlow');
         this.tearTrackEl = document.getElementById('bagTearTrack');
         this.tearHandleEl = document.getElementById('bagTearHandle');
@@ -49,6 +50,8 @@ export class BlindBagController {
         this._isDragging = false;
         this._isAnimating = false;
         this._activePointerId = null;
+        this._activeTouchId = null;
+        this._captureTarget = null;
         this._progress = 0;
         this._lastTickBucket = 0;
         this._rafId = null;
@@ -60,60 +63,58 @@ export class BlindBagController {
     }
 
     _bindEvents() {
-        // Pointer drag / touch swipe on tear track & handle
-        const handlePointerDown = (e) => {
-            if (this._isTorn || this._isAnimating) return;
-            if (e.button !== undefined && e.button !== 0 && e.pointerType === 'mouse') return;
+        const dragTargets = [this.tearHandleEl, this.tearTrackEl, this.topHalfEl].filter(Boolean);
+
+        // Enforce touch-action: none on tear zones so mobile browsers never hijack horizontal tear swipes
+        for (const target of dragTargets) {
+            target.style.touchAction = 'none';
+        }
+
+        const startDragAtClientX = (clientX, { pointerId = null, touchId = null, captureTarget = null } = {}) => {
             if (!this._songs || this._songs.length === 0) {
                 showToast('Hòm nhạc hiện đang trống. Hãy chọn hòm khác hoặc tạo hòm tự chọn!', 'warning');
                 return;
             }
 
-            e.preventDefault();
             soundEngine.unlock();
-
             if (!this._preparePendingRoll()) return;
 
             this._cancelAnimation();
             this._isDragging = true;
-            this._activePointerId = e.pointerId;
+            this._activePointerId = pointerId;
+            this._activeTouchId = touchId;
+            this._captureTarget = captureTarget;
             this._lastTickBucket = 0;
             this.tearHandleEl?.classList.add('is-dragging');
 
-            const captureTarget = e.currentTarget;
-            if (captureTarget && typeof captureTarget.setPointerCapture === 'function') {
+            if (pointerId !== null && captureTarget && typeof captureTarget.setPointerCapture === 'function') {
                 try {
-                    captureTarget.setPointerCapture(e.pointerId);
+                    captureTarget.setPointerCapture(pointerId);
                 } catch {
                     // Ignore capture errors on synthetic events
                 }
             }
 
-            const p = this._computeProgressFromClientX(e.clientX);
+            const p = this._computeProgressFromClientX(clientX);
             this._setProgress(p, true);
             if (p >= TEAR_COMPLETE_THRESHOLD) {
-                this._releaseDrag(captureTarget);
+                this._releaseDrag();
                 this._completeTear();
             }
         };
 
-        const handlePointerMove = (e) => {
-            if (!this._isDragging || e.pointerId !== this._activePointerId || this._isTorn) return;
-            e.preventDefault();
-
-            const p = this._computeProgressFromClientX(e.clientX);
+        const moveDragAtClientX = (clientX) => {
+            const p = this._computeProgressFromClientX(clientX);
             this._setProgress(p, true);
 
             if (p >= TEAR_COMPLETE_THRESHOLD) {
-                this._releaseDrag(e.currentTarget);
+                this._releaseDrag();
                 this._completeTear();
             }
         };
 
-        const handlePointerUpOrCancel = (e) => {
-            if (!this._isDragging || e.pointerId !== this._activePointerId) return;
-            this._releaseDrag(e.currentTarget);
-
+        const endDrag = () => {
+            this._releaseDrag();
             if (this._isTorn) return;
             if (this._progress >= TEAR_COMPLETE_THRESHOLD) {
                 this._completeTear();
@@ -122,13 +123,93 @@ export class BlindBagController {
             }
         };
 
-        for (const target of [this.tearTrackEl, this.tearHandleEl]) {
-            if (!target) continue;
+        // Pointer drag / touch swipe on handle, track & top foil strip
+        const handlePointerDown = (e) => {
+            if (this._isTorn || this._isAnimating || this._isDragging) return;
+            if (e.button !== undefined && e.button !== 0 && e.pointerType === 'mouse') return;
+
+            // Prevent #bagTearHandle -> #bagTearTrack bubbling from double-starting drag
+            e.stopPropagation();
+            e.preventDefault();
+
+            startDragAtClientX(e.clientX, {
+                pointerId: e.pointerId,
+                captureTarget: e.currentTarget
+            });
+        };
+
+        const handlePointerMove = (e) => {
+            if (!this._isDragging || e.pointerId !== this._activePointerId || this._isTorn) return;
+            e.preventDefault();
+            moveDragAtClientX(e.clientX);
+        };
+
+        const handlePointerUpOrCancel = (e) => {
+            if (!this._isDragging || e.pointerId !== this._activePointerId) return;
+            endDrag();
+        };
+
+        const handleLostCapture = (e) => {
+            if (!this._isDragging || e.pointerId !== this._activePointerId) return;
+            endDrag();
+        };
+
+        for (const target of dragTargets) {
             target.addEventListener('pointerdown', handlePointerDown);
-            target.addEventListener('pointermove', handlePointerMove);
-            target.addEventListener('pointerup', handlePointerUpOrCancel);
-            target.addEventListener('pointercancel', handlePointerUpOrCancel);
+            target.addEventListener('lostpointercapture', handleLostCapture);
         }
+
+        // Window-level move/up/cancel keeps swipe smooth even if finger drifts vertically off the 36px track
+        window.addEventListener('pointermove', handlePointerMove, { passive: false });
+        window.addEventListener('pointerup', handlePointerUpOrCancel);
+        window.addEventListener('pointercancel', handlePointerUpOrCancel);
+
+        // Mobile touch scroll-hijack guard (only prevents default while actively tearing!)
+        window.addEventListener('touchmove', (e) => {
+            if (!this._isDragging || this._isTorn) return;
+            if (e.cancelable) {
+                e.preventDefault();
+            }
+        }, { passive: false });
+
+        // Legacy Touch Events fallback when PointerEvent is unavailable
+        if (typeof window.PointerEvent === 'undefined') {
+            for (const target of dragTargets) {
+                target.addEventListener('touchstart', (e) => {
+                    if (this._isTorn || this._isAnimating || this._isDragging) return;
+                    const touch = e.changedTouches?.[0];
+                    if (!touch) return;
+                    e.stopPropagation();
+                    if (e.cancelable) e.preventDefault();
+                    startDragAtClientX(touch.clientX, { touchId: touch.identifier });
+                }, { passive: false });
+            }
+
+            window.addEventListener('touchmove', (e) => {
+                if (!this._isDragging || this._activeTouchId === null || this._isTorn) return;
+                const touch = Array.from(e.changedTouches || []).find((t) => t.identifier === this._activeTouchId);
+                if (!touch) return;
+                if (e.cancelable) e.preventDefault();
+                moveDragAtClientX(touch.clientX);
+            }, { passive: false });
+
+            const handleTouchEnd = (e) => {
+                if (!this._isDragging || this._activeTouchId === null) return;
+                const touch = Array.from(e.changedTouches || []).find((t) => t.identifier === this._activeTouchId);
+                if (!touch) return;
+                endDrag();
+            };
+            window.addEventListener('touchend', handleTouchEnd);
+            window.addEventListener('touchcancel', handleTouchEnd);
+        }
+
+        // Keyboard accessibility on scissor handle
+        this.tearHandleEl?.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                this.quickTear();
+            }
+        });
 
         // Quick Tear button
         this.quickTearBtn?.addEventListener('click', () => {
@@ -160,7 +241,7 @@ export class BlindBagController {
         });
     }
 
-    _releaseDrag(target) {
+    _releaseDrag(target = this._captureTarget) {
         if (target && this._activePointerId !== null && typeof target.releasePointerCapture === 'function') {
             try {
                 if (target.hasPointerCapture?.(this._activePointerId)) {
@@ -172,6 +253,8 @@ export class BlindBagController {
         }
         this._isDragging = false;
         this._activePointerId = null;
+        this._activeTouchId = null;
+        this._captureTarget = null;
         this.tearHandleEl?.classList.remove('is-dragging');
     }
 
@@ -271,6 +354,9 @@ export class BlindBagController {
 
     quickTear() {
         if (this._isTorn || this._isAnimating) return;
+        if (this._isDragging) {
+            this._releaseDrag();
+        }
         if (!Array.isArray(this._songs) || this._songs.length === 0) {
             showToast('Hòm nhạc hiện đang trống. Hãy chọn hòm khác hoặc tạo hòm tự chọn!', 'warning');
             return;
@@ -454,14 +540,12 @@ export class BlindBagController {
 
     resetBag() {
         this._cancelAnimation();
-        this._isDragging = false;
-        this._activePointerId = null;
+        this._releaseDrag();
         this._isTorn = false;
         this._pendingRoll = null;
         this._revealedResult = null;
         this._lastTickBucket = 0;
 
-        this.tearHandleEl?.classList.remove('is-dragging');
         this.bagEl?.classList.remove('is-torn');
         this._setProgress(0, false);
 
